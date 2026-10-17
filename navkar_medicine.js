@@ -5,21 +5,6 @@ const navkarMedicineData = [
         "Company Name": "A"
     },
     {
-        "Product Name": "FERAAY TAB",
-        "Pack": "10TAB",
-        "Company Name": "A"
-    },
-    {
-        "Product Name": "RABORAAY-D TAB",
-        "Pack": "10CAP",
-        "Company Name": "A"
-    },
-    {
-        "Product Name": "ROSURAY-ASP CAP",
-        "Pack": "15CAP",
-        "Company Name": "A"
-    },
-    {
         "Product Name": "ENZORUX FORTE",
         "Pack": "10TAB",
         "Company Name": "AARUX PHARMA"
@@ -2470,6 +2455,11 @@ const navkarMedicineData = [
         "Company Name": "ABBOTT INDIA LTD (MAGNUS)"
     },
     {
+        "Product Name": "CREON 35000",
+        "Pack": "10'S",
+        "Company Name": "ABBOTT INDIA LTD (MAGNUS)"
+    },
+    {
         "Product Name": "LINORMA T3 20MCG TAB",
         "Pack": "TAB",
         "Company Name": "ABBOTT INDIA LTD (MAGNUS)"
@@ -4191,7 +4181,7 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "SUNSTOP GOLD CREAM",
-        "Pack": "GM",
+        "Pack": "60GM",
         "Company Name": "AJANTA PHARMA (MAXCORE)"
     },
     {
@@ -5070,6 +5060,11 @@ const navkarMedicineData = [
         "Company Name": "AKUMENTIS DELCURE LIFE"
     },
     {
+        "Product Name": "DELPOCLAV ES SYRUP",
+        "Pack": "50ML",
+        "Company Name": "AKUMENTIS DELCURE LIFE"
+    },
+    {
         "Product Name": "DELPOCURE 100 DT TAB",
         "Pack": "10 TAB",
         "Company Name": "AKUMENTIS DELCURE LIFE"
@@ -5102,6 +5097,11 @@ const navkarMedicineData = [
     {
         "Product Name": "ESOLE GRANULES SACHETS",
         "Pack": "0.75GM",
+        "Company Name": "AKUMENTIS DELCURE LIFE"
+    },
+    {
+        "Product Name": "IMMUKID",
+        "Pack": "4ML",
         "Company Name": "AKUMENTIS DELCURE LIFE"
     },
     {
@@ -5295,6 +5295,11 @@ const navkarMedicineData = [
         "Company Name": "AKUMENTIS HEALTHCARE (CREATIS)"
     },
     {
+        "Product Name": "ARGENTA 8.5GM SACHET",
+        "Pack": "8.5GM",
+        "Company Name": "AKUMENTIS HEALTHCARE (CREATIS)"
+    },
+    {
         "Product Name": "CALCINEW TAB",
         "Pack": "TAB",
         "Company Name": "AKUMENTIS HEALTHCARE (CREATIS)"
@@ -5433,11 +5438,6 @@ const navkarMedicineData = [
         "Product Name": "SEACURE SR 300MG TAB",
         "Pack": "10 TAB",
         "Company Name": "AKUMENTIS HEALTHCARE (EXCELLIS)"
-    },
-    {
-        "Product Name": "ARGENTA 8.5GM SACHET",
-        "Pack": "8.5GM",
-        "Company Name": "AKUMENTIS HEALTHCARE (GRACIA)"
     },
     {
         "Product Name": "ENDOFINE TAB",
@@ -7165,11 +7165,6 @@ const navkarMedicineData = [
         "Company Name": "ALEMBIC (ENTERON)"
     },
     {
-        "Product Name": "FREEGO PEG SYP",
-        "Pack": "200ML",
-        "Company Name": "ALEMBIC (ENTERON)"
-    },
-    {
         "Product Name": "LEVOGASTROL 25MG TAB",
         "Pack": "TAB",
         "Company Name": "ALEMBIC (ENTERON)"
@@ -7557,6 +7552,11 @@ const navkarMedicineData = [
     {
         "Product Name": "EPHEDREX SYP",
         "Pack": "100ML",
+        "Company Name": "ALEMBIC (MEGACARE)"
+    },
+    {
+        "Product Name": "FREEGO PEG SYP",
+        "Pack": "200ML",
         "Company Name": "ALEMBIC (MEGACARE)"
     },
     {
@@ -9820,11 +9820,6 @@ const navkarMedicineData = [
         "Company Name": "ALKEM LAB (NEXA)"
     },
     {
-        "Product Name": "A TO Z EYE TAB",
-        "Pack": "10TAB",
-        "Company Name": "ALKEM LAB (NUVANTA)"
-    },
-    {
         "Product Name": "ALCIPRO 500MG TAB 10``S",
         "Pack": "10 TAB",
         "Company Name": "ALKEM LAB (NUVANTA)"
@@ -10445,11 +10440,6 @@ const navkarMedicineData = [
         "Company Name": "ALKEM LAB (PRIZMA)"
     },
     {
-        "Product Name": "SKINFAY BODY WASH",
-        "Pack": "175ML",
-        "Company Name": "ALKEM LAB (ULTICARE)"
-    },
-    {
         "Product Name": "DENU 60 INJ",
         "Pack": "1 PFS",
         "Company Name": "ALKEM LAB (VISTA)"
@@ -10503,6 +10493,36 @@ const navkarMedicineData = [
         "Product Name": "SEMASIZE PLUS 2.4MG INJ",
         "Pack": "INJ",
         "Company Name": "ALKEM LAB { METASMART}"
+    },
+    {
+        "Product Name": "A TO Z EYE TAB",
+        "Pack": "10TAB",
+        "Company Name": "ALKEM LAB {EYECARE}"
+    },
+    {
+        "Product Name": "ALNESOL OD 0.3% SOLUTION",
+        "Pack": "5ML",
+        "Company Name": "ALKEM LAB {EYECARE}"
+    },
+    {
+        "Product Name": "HYDRAKEM EYE DROPS 0.5%",
+        "Pack": "10ML",
+        "Company Name": "ALKEM LAB {EYECARE}"
+    },
+    {
+        "Product Name": "HYDRAKEM MAX EYE DROPS 1%",
+        "Pack": "10ML",
+        "Company Name": "ALKEM LAB {EYECARE}"
+    },
+    {
+        "Product Name": "HYSODEW EYE DROPS 0.1%",
+        "Pack": "ML",
+        "Company Name": "ALKEM LAB {EYECARE}"
+    },
+    {
+        "Product Name": "MOXAM TAB",
+        "Pack": "TAB",
+        "Company Name": "ALKEM LAB {EYECARE}"
     },
     {
         "Product Name": "CLINDAC A GEL (30GM)",
@@ -10640,8 +10660,18 @@ const navkarMedicineData = [
         "Company Name": "ALKEM LAB(DERMA ONE)"
     },
     {
+        "Product Name": "RENOCIA CYCLICAL THERAPY",
+        "Pack": "32'S",
+        "Company Name": "ALKEM LAB(DERMA ONE)"
+    },
+    {
         "Product Name": "RENOCIA TAB",
         "Pack": "TAB",
+        "Company Name": "ALKEM LAB(DERMA ONE)"
+    },
+    {
+        "Product Name": "SKINFAY BODY WASH",
+        "Pack": "175ML",
         "Company Name": "ALKEM LAB(DERMA ONE)"
     },
     {
@@ -10660,8 +10690,18 @@ const navkarMedicineData = [
         "Company Name": "ALKEM LAB(DERMA ONE)"
     },
     {
+        "Product Name": "SUNHEAL TINT SUNSCREEN",
+        "Pack": "50GM",
+        "Company Name": "ALKEM LAB(DERMA ONE)"
+    },
+    {
         "Product Name": "TOFATOP 5 MG TAB",
         "Pack": "10 TAB",
+        "Company Name": "ALKEM LAB(DERMA ONE)"
+    },
+    {
+        "Product Name": "TOFATOP OINTMENT",
+        "Pack": "30G",
         "Company Name": "ALKEM LAB(DERMA ONE)"
     },
     {
@@ -10673,11 +10713,6 @@ const navkarMedicineData = [
         "Product Name": "NEWCITA  15MG TAB",
         "Pack": "10TAB",
         "Company Name": "ALKEM LABORATORIES (ALTIS)"
-    },
-    {
-        "Product Name": "ALNESOL OD 0.3% SOLUTION",
-        "Pack": "5ML",
-        "Company Name": "ALKEM LABORATORIES LIMITED"
     },
     {
         "Product Name": "ALSITA E 10 TAB",
@@ -10775,21 +10810,6 @@ const navkarMedicineData = [
         "Company Name": "ALKEM LABORATORIES LIMITED"
     },
     {
-        "Product Name": "HYDRAKEM EYE DROPS 0.5%",
-        "Pack": "10ML",
-        "Company Name": "ALKEM LABORATORIES LIMITED"
-    },
-    {
-        "Product Name": "HYDRAKEM MAX EYE DROPS 1%",
-        "Pack": "10ML",
-        "Company Name": "ALKEM LABORATORIES LIMITED"
-    },
-    {
-        "Product Name": "HYSODEW EYE DROPS 0.1%",
-        "Pack": "ML",
-        "Company Name": "ALKEM LABORATORIES LIMITED"
-    },
-    {
         "Product Name": "JUPIROS EZ 40 TAB",
         "Pack": "10'S",
         "Company Name": "ALKEM LABORATORIES LIMITED"
@@ -10836,11 +10856,6 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "OBESEMA 1.7MG INJ",
-        "Pack": "INJ",
-        "Company Name": "ALKEM LABORATORIES LIMITED"
-    },
-    {
-        "Product Name": "OBESEMA 1MG INJ",
         "Pack": "INJ",
         "Company Name": "ALKEM LABORATORIES LIMITED"
     },
@@ -11107,11 +11122,6 @@ const navkarMedicineData = [
     {
         "Product Name": "FUNGIKEM 200MG CAP 4`S",
         "Pack": "7 CAP",
-        "Company Name": "ALKEM PHARMA (ALPHA NEX)"
-    },
-    {
-        "Product Name": "MOXAM TAB",
-        "Pack": "TAB",
         "Company Name": "ALKEM PHARMA (ALPHA NEX)"
     },
     {
@@ -11755,6 +11765,11 @@ const navkarMedicineData = [
         "Company Name": "ALKEM PHARMACEUTICALS (IMPERIA )"
     },
     {
+        "Product Name": "TSART LN 40/20 TAB",
+        "Pack": "10TAB",
+        "Company Name": "ALKEM PHARMACEUTICALS (IMPERIA )"
+    },
+    {
         "Product Name": "TSART TRIO 12.5MG TAB",
         "Pack": "10 TAB",
         "Company Name": "ALKEM PHARMACEUTICALS (IMPERIA )"
@@ -12375,6 +12390,11 @@ const navkarMedicineData = [
         "Company Name": "ALTEUS BIOGENICS PVT LTD (CILIX 2)"
     },
     {
+        "Product Name": "ENTERO R TAB",
+        "Pack": "10TAB",
+        "Company Name": "ALTEUS BIOGENICS PVT LTD (CILIX 2)"
+    },
+    {
         "Product Name": "EXEMPA SM 10/100/1000 TAB",
         "Pack": "10 TAB",
         "Company Name": "ALTEUS BIOGENICS PVT LTD (CILIX 2)"
@@ -12487,6 +12507,11 @@ const navkarMedicineData = [
     {
         "Product Name": "VILTAB 50-500",
         "Pack": "15TAB",
+        "Company Name": "ALTEUS BIOGENICS PVT LTD (CILIX 2)"
+    },
+    {
+        "Product Name": "VILTAB DM 10/100/1000 TAB",
+        "Pack": "10 TAB",
         "Company Name": "ALTEUS BIOGENICS PVT LTD (CILIX 2)"
     },
     {
@@ -12890,7 +12915,12 @@ const navkarMedicineData = [
         "Company Name": "ALTEUS BIOGENICS PVT LTD (PAXONIL)"
     },
     {
-        "Product Name": "PRO CD 5 TAB E118",
+        "Product Name": "PRIMOL SR 1 TAB",
+        "Pack": "10TAB",
+        "Company Name": "ALTEUS BIOGENICS PVT LTD (PAXONIL)"
+    },
+    {
+        "Product Name": "PRO CD 5 TAB",
         "Pack": "15TAB",
         "Company Name": "ALTEUS BIOGENICS PVT LTD (PAXONIL)"
     },
@@ -12960,6 +12990,11 @@ const navkarMedicineData = [
         "Company Name": "ALTEUS BIOGENICS PVT. LTD [TOFANOX]"
     },
     {
+        "Product Name": "CALDRAN XT TAB",
+        "Pack": "15TAB",
+        "Company Name": "ALTEUS BIOGENICS PVT. LTD [TOFANOX]"
+    },
+    {
         "Product Name": "CILAPAM LS 15",
         "Pack": "15TAB",
         "Company Name": "ALTEUS BIOGENICS PVT. LTD [TOFANOX]"
@@ -12995,8 +13030,18 @@ const navkarMedicineData = [
         "Company Name": "ALTEUS BIOGENICS PVT. LTD [TOFANOX]"
     },
     {
+        "Product Name": "DEFLAMAX 30 TAB",
+        "Pack": "10TAB",
+        "Company Name": "ALTEUS BIOGENICS PVT. LTD [TOFANOX]"
+    },
+    {
         "Product Name": "DEFLAMAX 6 MG TAB",
         "Pack": "10 TAB",
+        "Company Name": "ALTEUS BIOGENICS PVT. LTD [TOFANOX]"
+    },
+    {
+        "Product Name": "DVIVE MAX SOFTGEL CAP",
+        "Pack": "10CAP",
         "Company Name": "ALTEUS BIOGENICS PVT. LTD [TOFANOX]"
     },
     {
@@ -14485,6 +14530,16 @@ const navkarMedicineData = [
         "Company Name": "ARINNA LIFESCIENCES (ARISSA)"
     },
     {
+        "Product Name": "BRIVISSA 100 MG TAB",
+        "Pack": "10 TAB",
+        "Company Name": "ARINNA LIFESCIENCES (ARISSA)"
+    },
+    {
+        "Product Name": "BRIVISSA 25 MG TAB",
+        "Pack": "10 TAB",
+        "Company Name": "ARINNA LIFESCIENCES (ARISSA)"
+    },
+    {
         "Product Name": "BRIVISSA 50 MG TAB",
         "Pack": "10 AB",
         "Company Name": "ARINNA LIFESCIENCES (ARISSA)"
@@ -15660,6 +15715,31 @@ const navkarMedicineData = [
         "Company Name": "ARISTO PHARMA (M F 2)"
     },
     {
+        "Product Name": "ACECLO [SERA] TAB",
+        "Pack": "10 TAB",
+        "Company Name": "ARISTO PHARMA (M F 3)"
+    },
+    {
+        "Product Name": "ACECLO 100MG TAB",
+        "Pack": "15 TAB",
+        "Company Name": "ARISTO PHARMA (M F 3)"
+    },
+    {
+        "Product Name": "ACECLO PLUS TAB",
+        "Pack": "15 TAB",
+        "Company Name": "ARISTO PHARMA (M F 3)"
+    },
+    {
+        "Product Name": "ACECLO SPAS TAB",
+        "Pack": "10 TAB",
+        "Company Name": "ARISTO PHARMA (M F 3)"
+    },
+    {
+        "Product Name": "ACECLO SR 200MG TAB",
+        "Pack": "10 TAB",
+        "Company Name": "ARISTO PHARMA (M F 3)"
+    },
+    {
         "Product Name": "AEROMONT B TAB",
         "Pack": "10 TAB",
         "Company Name": "ARISTO PHARMA (M F 3)"
@@ -15836,31 +15916,6 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "ACECLO [MR] TAB",
-        "Pack": "10 TAB",
-        "Company Name": "ARISTO PHARMA (M F 4 )"
-    },
-    {
-        "Product Name": "ACECLO [SERA] TAB",
-        "Pack": "10 TAB",
-        "Company Name": "ARISTO PHARMA (M F 4 )"
-    },
-    {
-        "Product Name": "ACECLO 100MG TAB",
-        "Pack": "15 TAB",
-        "Company Name": "ARISTO PHARMA (M F 4 )"
-    },
-    {
-        "Product Name": "ACECLO PLUS TAB",
-        "Pack": "15 TAB",
-        "Company Name": "ARISTO PHARMA (M F 4 )"
-    },
-    {
-        "Product Name": "ACECLO SPAS TAB",
-        "Pack": "10 TAB",
-        "Company Name": "ARISTO PHARMA (M F 4 )"
-    },
-    {
-        "Product Name": "ACECLO SR 200MG TAB",
         "Pack": "10 TAB",
         "Company Name": "ARISTO PHARMA (M F 4 )"
     },
@@ -18190,11 +18245,6 @@ const navkarMedicineData = [
         "Company Name": "BHARAT SERUMS WOMENS HEALTH"
     },
     {
-        "Product Name": "LEUPRONEX 3.75MG",
-        "Pack": "1VIAL",
-        "Company Name": "BHARAT SERUMS WOMENS HEALTH"
-    },
-    {
         "Product Name": "MISO GYN 200 MG",
         "Pack": "10*4TAB",
         "Company Name": "BHARAT SERUMS WOMENS HEALTH"
@@ -18406,11 +18456,6 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "MIX 30 PEN",
-        "Pack": "1'S",
-        "Company Name": "BIOCON LIMITED (DIABETOLOGY) {ERIS}"
-    },
-    {
-        "Product Name": "SUNDAE PRO 1",
         "Pack": "1'S",
         "Company Name": "BIOCON LIMITED (DIABETOLOGY) {ERIS}"
     },
@@ -20625,6 +20670,11 @@ const navkarMedicineData = [
         "Company Name": "CACHET PHARMMACEUTICALS LTD"
     },
     {
+        "Product Name": "TRAXOL O DROPS",
+        "Pack": "10ML",
+        "Company Name": "CACHET PHARMMACEUTICALS LTD"
+    },
+    {
         "Product Name": "TRAXOL O DS 100 MG DRY SYRUP",
         "Pack": "30 ML",
         "Company Name": "CACHET PHARMMACEUTICALS LTD"
@@ -22620,8 +22670,8 @@ const navkarMedicineData = [
         "Company Name": "CHARAK PHARMA"
     },
     {
-        "Product Name": "SHILAJIT GOLD CAP 20",
-        "Pack": "20`S",
+        "Product Name": "SHILAJIT GOLD CAP",
+        "Pack": "20 CAP",
         "Company Name": "CHARAK PHARMA"
     },
     {
@@ -22880,6 +22930,11 @@ const navkarMedicineData = [
         "Company Name": "CIPLA LIMITED"
     },
     {
+        "Product Name": "FORACORT 400 SYNCHROBRETHE 180MD",
+        "Pack": "180MD",
+        "Company Name": "CIPLA LIMITED"
+    },
+    {
         "Product Name": "FORACORT 400/12 ROTACAPS CAP",
         "Pack": "30CAP",
         "Company Name": "CIPLA LIMITED"
@@ -22942,6 +22997,11 @@ const navkarMedicineData = [
     {
         "Product Name": "IMATIB 400MG",
         "Pack": "10TAB",
+        "Company Name": "CIPLA LIMITED"
+    },
+    {
+        "Product Name": "ITRACIP 200MG CAP",
+        "Pack": "10 CAP",
         "Company Name": "CIPLA LIMITED"
     },
     {
@@ -24125,7 +24185,7 @@ const navkarMedicineData = [
         "Company Name": "CIPLA LIMITED (RESPI 3)"
     },
     {
-        "Product Name": "GLYCOHALE F CAP 3*10",
+        "Product Name": "GLYCOHALE [F] CAP 3*10",
         "Pack": "10 CAP",
         "Company Name": "CIPLA LIMITED (RESPI 3)"
     },
@@ -24875,6 +24935,11 @@ const navkarMedicineData = [
         "Company Name": "CIPLA LIMITED GENERIC"
     },
     {
+        "Product Name": "CIPLADINE OINT",
+        "Pack": "250 GM",
+        "Company Name": "CIPLA LIMITED GENERIC"
+    },
+    {
         "Product Name": "CIPLADINE POWDER",
         "Pack": "10GM",
         "Company Name": "CIPLA LIMITED GENERIC"
@@ -25615,7 +25680,7 @@ const navkarMedicineData = [
         "Company Name": "CIPLA LIMITED SUPER SPECIALITY"
     },
     {
-        "Product Name": "ENTAVIR 1 GM",
+        "Product Name": "ENTAVIR 1GM TAB",
         "Pack": "10 TAB",
         "Company Name": "CIPLA LIMITED SUPER SPECIALITY"
     },
@@ -26890,11 +26955,6 @@ const navkarMedicineData = [
         "Company Name": "CIPLA VITALIS 3"
     },
     {
-        "Product Name": "AFREZZA 8 U CARTRIDGES INHALER",
-        "Pack": "1UNIT",
-        "Company Name": "CIPLA VITALIS 3"
-    },
-    {
         "Product Name": "BISOFIG 2.5 MG TAB",
         "Pack": "TAB",
         "Company Name": "CIPLA VITALIS 3"
@@ -27448,6 +27508,31 @@ const navkarMedicineData = [
         "Product Name": "WARF 5MG TAB",
         "Pack": "30 TAB",
         "Company Name": "CIPLA VITALIS 5"
+    },
+    {
+        "Product Name": "CLARKASTIN F TAB",
+        "Pack": "10TAB",
+        "Company Name": "CLARKIA PHARMACEUTICALS PRIVATE"
+    },
+    {
+        "Product Name": "CLARNAC SP TAB",
+        "Pack": "10TAB",
+        "Company Name": "CLARKIA PHARMACEUTICALS PRIVATE"
+    },
+    {
+        "Product Name": "ENZORBIT CAP",
+        "Pack": "10CAP",
+        "Company Name": "CLARKIA PHARMACEUTICALS PRIVATE"
+    },
+    {
+        "Product Name": "NORTISHINE TAB",
+        "Pack": "10TAB",
+        "Company Name": "CLARKIA PHARMACEUTICALS PRIVATE"
+    },
+    {
+        "Product Name": "SELENZYME Q10 TAB",
+        "Pack": "10TAB",
+        "Company Name": "CLARKIA PHARMACEUTICALS PRIVATE"
     },
     {
         "Product Name": "CNPAXET 25MG TAB",
@@ -28475,8 +28560,8 @@ const navkarMedicineData = [
         "Company Name": "CORONA REMEDIES PVT.LTD.(PIONEER)"
     },
     {
-        "Product Name": "TRICIUM PTH PF TAB 10`S",
-        "Pack": "TAB",
+        "Product Name": "TRICIUM PTH PF INJ",
+        "Pack": "INJ",
         "Company Name": "CORONA REMEDIES PVT.LTD.(PIONEER)"
     },
     {
@@ -28857,6 +28942,11 @@ const navkarMedicineData = [
     {
         "Product Name": "THYROCAB 5MG TAB",
         "Pack": "100`S",
+        "Company Name": "CORONA REMEDIES RADIANCE"
+    },
+    {
+        "Product Name": "TRICIUM PTH PF3-3 UNIT",
+        "Pack": "VIAL",
         "Company Name": "CORONA REMEDIES RADIANCE"
     },
     {
@@ -29780,6 +29870,71 @@ const navkarMedicineData = [
         "Company Name": "DALES LABS PVT LTD"
     },
     {
+        "Product Name": "CP2 HLR TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "DGCLO MR4 TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "DGCLO P TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "DGCLO RB TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "DGCLO SP TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "DGECOX 90 TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "DGECOX MR TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "DGECOX P TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "FLAMTRYP A TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "FLAMTRYP TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "PRISCAL D3 TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "RABCLO DSR CAP",
+        "Pack": "10CAP",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "SEPCAM DT TAB",
+        "Pack": "10TAB",
+        "Company Name": "DGH HEALTHCARE PVT LTD"
+    },
+    {
         "Product Name": "BONHARD D3 60K CAP",
         "Pack": "4TAB",
         "Company Name": "DMS PHARMA"
@@ -29872,11 +30027,6 @@ const navkarMedicineData = [
     {
         "Product Name": "V SMALL OD 100 MG TAB",
         "Pack": "10 TAB",
-        "Company Name": "DR REDDY`S LAB (AQURA HG)"
-    },
-    {
-        "Product Name": "VOVERAN SR 100MG TAB",
-        "Pack": "15 TAB",
         "Company Name": "DR REDDY`S LAB (AQURA HG)"
     },
     {
@@ -30475,6 +30625,11 @@ const navkarMedicineData = [
         "Company Name": "DR REDDYS LAB (DERMA)"
     },
     {
+        "Product Name": "VENUSIA BODY WASH",
+        "Pack": "300ML",
+        "Company Name": "DR REDDYS LAB (DERMA)"
+    },
+    {
         "Product Name": "ALFOO 10MG TAB",
         "Pack": "30 TAB",
         "Company Name": "DR REDDYS LAB (FUTURA LEMAX)"
@@ -30495,7 +30650,7 @@ const navkarMedicineData = [
         "Company Name": "DR REDDYS LAB (FUTURA LEMAX)"
     },
     {
-        "Product Name": "EXENA 25 MG 10TAB",
+        "Product Name": "EXENA 25 MG 10 TAB",
         "Pack": "10 TAB",
         "Company Name": "DR REDDYS LAB (FUTURA LEMAX)"
     },
@@ -30950,11 +31105,6 @@ const navkarMedicineData = [
         "Company Name": "DR REDDYS LAB (OTC)"
     },
     {
-        "Product Name": "VOVERAN TPM GEL",
-        "Pack": "30GM",
-        "Company Name": "DR REDDYS LAB (OTC)"
-    },
-    {
         "Product Name": "DAPLO SM 10+100+1000 MG TAB",
         "Pack": "10 TAB",
         "Company Name": "DR REDDYS LAB (PRIDE CMT)"
@@ -31005,7 +31155,7 @@ const navkarMedicineData = [
         "Company Name": "DR REDDYS LAB (RECURA  ACE)"
     },
     {
-        "Product Name": "REELEASE TAB",
+        "Product Name": "RELEASE TAB",
         "Pack": "6'S",
         "Company Name": "DR REDDYS LAB (RECURA  ACE)"
     },
@@ -31262,11 +31412,6 @@ const navkarMedicineData = [
     {
         "Product Name": "ECONORM SACHET",
         "Pack": "1 GM",
-        "Company Name": "DR REDDYS LAB (WINTURA)"
-    },
-    {
-        "Product Name": "MACALVIT SYP",
-        "Pack": "180ML",
         "Company Name": "DR REDDYS LAB (WINTURA)"
     },
     {
@@ -32140,11 +32285,6 @@ const navkarMedicineData = [
         "Company Name": "DR REDDYS LABORATORIES LTD"
     },
     {
-        "Product Name": "CALCIUM SANDOZ 10% INJ",
-        "Pack": "10ML",
-        "Company Name": "DR REDDYS LABORATORIES LTD"
-    },
-    {
         "Product Name": "CLAMP DROP",
         "Pack": "10ML",
         "Company Name": "DR REDDYS LABORATORIES LTD"
@@ -32285,11 +32425,6 @@ const navkarMedicineData = [
         "Company Name": "DR REDDYS LABORATORIES LTD"
     },
     {
-        "Product Name": "VOVERAN TH CAP",
-        "Pack": "10'S",
-        "Company Name": "DR REDDYS LABORATORIES LTD"
-    },
-    {
         "Product Name": "WOKRIDE CAP",
         "Pack": "CAP",
         "Company Name": "DR REDDYS LABORATORIES LTD"
@@ -32330,6 +32465,11 @@ const navkarMedicineData = [
         "Company Name": "DR REDDYS LABORATORIES LTD."
     },
     {
+        "Product Name": "TAPIO CREAM 1%",
+        "Pack": "60G",
+        "Company Name": "DR REDDYS LABORATORIES LTD."
+    },
+    {
         "Product Name": "VENUSIA ACNE MOISTURIZING GEL",
         "Pack": "60G",
         "Company Name": "DR REDDYS LABORATORIES LTD."
@@ -32347,11 +32487,6 @@ const navkarMedicineData = [
     {
         "Product Name": "BIXIFY 5MG TAB",
         "Pack": "10TAB",
-        "Company Name": "DR REDDYS RECURA TITAN"
-    },
-    {
-        "Product Name": "CITRO MACALVIT TAB",
-        "Pack": "TAB",
         "Company Name": "DR REDDYS RECURA TITAN"
     },
     {
@@ -32387,41 +32522,6 @@ const navkarMedicineData = [
     {
         "Product Name": "RAZO L CAP",
         "Pack": "10 CAP",
-        "Company Name": "DR REDDYS RECURA TITAN"
-    },
-    {
-        "Product Name": "VOVERAN 50 MG GE TAB",
-        "Pack": "15'S",
-        "Company Name": "DR REDDYS RECURA TITAN"
-    },
-    {
-        "Product Name": "VOVERAN D TAB",
-        "Pack": "10 TAB",
-        "Company Name": "DR REDDYS RECURA TITAN"
-    },
-    {
-        "Product Name": "VOVERAN EMULGEL 21GM",
-        "Pack": "21GM",
-        "Company Name": "DR REDDYS RECURA TITAN"
-    },
-    {
-        "Product Name": "VOVERAN EMULGEL 30GM",
-        "Pack": "30GM",
-        "Company Name": "DR REDDYS RECURA TITAN"
-    },
-    {
-        "Product Name": "VOVERAN EMULGEL 50GM",
-        "Pack": "50GM",
-        "Company Name": "DR REDDYS RECURA TITAN"
-    },
-    {
-        "Product Name": "VOVERAN PLUS TAB",
-        "Pack": "10 TAB",
-        "Company Name": "DR REDDYS RECURA TITAN"
-    },
-    {
-        "Product Name": "VOVERAN SR 75MG TAB",
-        "Pack": "10 TAB",
         "Company Name": "DR REDDYS RECURA TITAN"
     },
     {
@@ -32910,7 +33010,7 @@ const navkarMedicineData = [
         "Company Name": "DWD PHARMACEUTICALS LIMITED"
     },
     {
-        "Product Name": "ZEST D DROPS",
+        "Product Name": "ZEST D3 DROPS",
         "Pack": "15ML",
         "Company Name": "DWD PHARMACEUTICALS LIMITED"
     },
@@ -32920,7 +33020,7 @@ const navkarMedicineData = [
         "Company Name": "DWD PHARMACEUTICALS LIMITED"
     },
     {
-        "Product Name": "ZEST FOL",
+        "Product Name": "ZEST FOL TAB",
         "Pack": "10 TAB",
         "Company Name": "DWD PHARMACEUTICALS LIMITED"
     },
@@ -33030,12 +33130,12 @@ const navkarMedicineData = [
         "Company Name": "DWD PHARMACEUTICALS SUPRIM"
     },
     {
-        "Product Name": "GYNEDOL FORTE",
+        "Product Name": "GYNEDOL FORTE LIQ",
         "Pack": "300ML",
         "Company Name": "DWD PHARMACEUTICALS SUPRIM"
     },
     {
-        "Product Name": "GYNEDOL LIQUID 300ML",
+        "Product Name": "GYNEDOL LIQUID",
         "Pack": "300ML",
         "Company Name": "DWD PHARMACEUTICALS SUPRIM"
     },
@@ -33335,6 +33435,11 @@ const navkarMedicineData = [
         "Company Name": "EISAI  PHARMACEUTICALS INDI PV"
     },
     {
+        "Product Name": "ARICEP SR 23MG TAB",
+        "Pack": "TAB",
+        "Company Name": "EISAI  PHARMACEUTICALS INDI PV"
+    },
+    {
         "Product Name": "DAYVIGO 10MG TAB",
         "Pack": "14TAB",
         "Company Name": "EISAI  PHARMACEUTICALS INDI PV"
@@ -33560,13 +33665,13 @@ const navkarMedicineData = [
         "Company Name": "KESOL 20 SYRUP"
     },
     {
-        "Product Name": "XITOL D+ SYRUP",
-        "Pack": "60ML",
+        "Product Name": "XITOL [X] SYRUP",
+        "Pack": "100ML",
         "Company Name": "KESOL 20 SYRUP"
     },
     {
-        "Product Name": "XITOL X SYRUP3",
-        "Pack": "100ML",
+        "Product Name": "XITOL D+ SYRUP",
+        "Pack": "60ML",
         "Company Name": "KESOL 20 SYRUP"
     },
     {
@@ -33616,7 +33721,7 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "ELDAPA TRIO 500 TAB",
-        "Pack": "TAB",
+        "Pack": "10 TAB",
         "Company Name": "EL DORADO BIOTECH (PHARMA DIV)"
     },
     {
@@ -33770,13 +33875,18 @@ const navkarMedicineData = [
         "Company Name": "EL DORADO BIOTECHCPVT.(ZENITH)"
     },
     {
-        "Product Name": "ELDOPAN D CAP",
+        "Product Name": "ELDOPAN [D] CAP",
         "Pack": "10 CAP",
         "Company Name": "EL DORADO BIOTECHCPVT.(ZENITH)"
     },
     {
         "Product Name": "ELDOTEL 20 MG TAB",
         "Pack": "10 TAB",
+        "Company Name": "EL DORADO BIOTECHCPVT.(ZENITH)"
+    },
+    {
+        "Product Name": "ELDOTEL 3D 12.5/50 TAB",
+        "Pack": "10TAB",
         "Company Name": "EL DORADO BIOTECHCPVT.(ZENITH)"
     },
     {
@@ -34010,8 +34120,8 @@ const navkarMedicineData = [
         "Company Name": "EL DORADO(ZEALOUS)"
     },
     {
-        "Product Name": "DRUPCAL M TAB",
-        "Pack": "TAB",
+        "Product Name": "DRUPCAL [M] TAB",
+        "Pack": "10 TAB",
         "Company Name": "EL DORADO(ZEALOUS)"
     },
     {
@@ -34055,7 +34165,7 @@ const navkarMedicineData = [
         "Company Name": "EL DORADO(ZEALOUS)"
     },
     {
-        "Product Name": "ELDOXY LB CAP",
+        "Product Name": "ELDOXY [LB] CAP",
         "Pack": "10CAP",
         "Company Name": "EL DORADO(ZEALOUS)"
     },
@@ -34065,7 +34175,7 @@ const navkarMedicineData = [
         "Company Name": "EL DORADO(ZEALOUS)"
     },
     {
-        "Product Name": "ELPARA T TAB",
+        "Product Name": "ELPARA [T] TAB",
         "Pack": "10 TAB",
         "Company Name": "EL DORADO(ZEALOUS)"
     },
@@ -34125,13 +34235,13 @@ const navkarMedicineData = [
         "Company Name": "EL DORADO(ZEALOUS)"
     },
     {
-        "Product Name": "RAB AC CAP",
-        "Pack": "10 CAP",
+        "Product Name": "RAB [LS] CAP",
+        "Pack": "10CAP",
         "Company Name": "EL DORADO(ZEALOUS)"
     },
     {
-        "Product Name": "RAB LS CAP",
-        "Pack": "10CAP",
+        "Product Name": "RAB AC CAP",
+        "Pack": "10 CAP",
         "Company Name": "EL DORADO(ZEALOUS)"
     },
     {
@@ -35875,16 +35985,6 @@ const navkarMedicineData = [
         "Company Name": "EMCURE PHARMA (VERTEX)"
     },
     {
-        "Product Name": "GALOP 10 MG TAB",
-        "Pack": "TAB",
-        "Company Name": "EMCURE PHARMA (VERTEX)"
-    },
-    {
-        "Product Name": "GALOP 5 MG TAB",
-        "Pack": "10 TAB",
-        "Company Name": "EMCURE PHARMA (VERTEX)"
-    },
-    {
         "Product Name": "MIGITUS 10MG TAB",
         "Pack": "TAB",
         "Company Name": "EMCURE PHARMA (VERTEX)"
@@ -35947,6 +36047,16 @@ const navkarMedicineData = [
     {
         "Product Name": "GALACT GRANULES KESHAR",
         "Pack": "400GM",
+        "Company Name": "EMCURE PHARMA (XENNEX)"
+    },
+    {
+        "Product Name": "GALOP 10 MG TAB",
+        "Pack": "TAB",
+        "Company Name": "EMCURE PHARMA (XENNEX)"
+    },
+    {
+        "Product Name": "GALOP 5 MG TAB",
+        "Pack": "10 TAB",
         "Company Name": "EMCURE PHARMA (XENNEX)"
     },
     {
@@ -36333,6 +36443,11 @@ const navkarMedicineData = [
         "Product Name": "ZILARBI CT 40/12.5MG TAB",
         "Pack": "TAB",
         "Company Name": "EMCURE PHARMA CD"
+    },
+    {
+        "Product Name": "BICIRULE 5 MG TAB",
+        "Pack": "10TAB",
+        "Company Name": "EMCURE PHARMA CV DIVISION"
     },
     {
         "Product Name": "CARDACE 1.25 TAB",
@@ -37395,6 +37510,16 @@ const navkarMedicineData = [
         "Company Name": "ENTOD MEDEVA"
     },
     {
+        "Product Name": "OTOBIOTIC GL EAR DROPS",
+        "Pack": "5ML",
+        "Company Name": "ENTOD MEDEVA"
+    },
+    {
+        "Product Name": "OTOGON EAR DROPS 10ML",
+        "Pack": "10ML",
+        "Company Name": "ENTOD MEDEVA"
+    },
+    {
         "Product Name": "OTOMOXI EYE/EAR DROPS",
         "Pack": "5ML",
         "Company Name": "ENTOD MEDEVA"
@@ -37485,11 +37610,6 @@ const navkarMedicineData = [
         "Company Name": "ENTOD OPTHAMNIC"
     },
     {
-        "Product Name": "AZENATE FF NASAL SPRAY",
-        "Pack": "9.8ML",
-        "Company Name": "ENTOD OPTHAMNIC"
-    },
-    {
         "Product Name": "DEXIMON PX  EYE OINT 5GM",
         "Pack": "5GM",
         "Company Name": "ENTOD OPTHAMNIC"
@@ -37575,6 +37695,11 @@ const navkarMedicineData = [
         "Company Name": "ENTOD OPTHAMNIC"
     },
     {
+        "Product Name": "OTOGON EAR DROPS",
+        "Pack": "5ML",
+        "Company Name": "ENTOD OPTHAMNIC"
+    },
+    {
         "Product Name": "PREDPLUS EYE DROPS",
         "Pack": "10ML",
         "Company Name": "ENTOD OPTHAMNIC"
@@ -37598,6 +37723,11 @@ const navkarMedicineData = [
         "Product Name": "XALANTOD RT EYE DROPS",
         "Pack": "2.5ML",
         "Company Name": "ENTOD OPTHAMNIC"
+    },
+    {
+        "Product Name": "AZENATE FF NASAL SPRAY",
+        "Pack": "9.8ML",
+        "Company Name": "ENTOD PHARMA (GENTECK)"
     },
     {
         "Product Name": "AZENATE M NASAL SPRAY",
@@ -37927,6 +38057,11 @@ const navkarMedicineData = [
     {
         "Product Name": "OTOBIOTIC PLUS EAR DROPS",
         "Pack": "5ML",
+        "Company Name": "ENTOD SENTCK"
+    },
+    {
+        "Product Name": "OTOFUNGIN EAR DROPS 10ML",
+        "Pack": "10ML",
         "Company Name": "ENTOD SENTCK"
     },
     {
@@ -38765,6 +38900,21 @@ const navkarMedicineData = [
         "Company Name": "ERIS LIFE SCIENCES (ALTIZA)"
     },
     {
+        "Product Name": "CENOBATE 12.5 TAB",
+        "Pack": "10TAB",
+        "Company Name": "ERIS LIFE SCIENCES (ALTIZA)"
+    },
+    {
+        "Product Name": "CENOBATE 25 TAB",
+        "Pack": "10TAB",
+        "Company Name": "ERIS LIFE SCIENCES (ALTIZA)"
+    },
+    {
+        "Product Name": "CENOBATE 50 TAB",
+        "Pack": "10TAB",
+        "Company Name": "ERIS LIFE SCIENCES (ALTIZA)"
+    },
+    {
         "Product Name": "CITELEC 500",
         "Pack": "10'S",
         "Company Name": "ERIS LIFE SCIENCES (ALTIZA)"
@@ -39367,11 +39517,6 @@ const navkarMedicineData = [
     {
         "Product Name": "ALERFIX TOTAL TAB",
         "Pack": "15TAB",
-        "Company Name": "ERIS LIFE SCIENCES (NIKKOS)"
-    },
-    {
-        "Product Name": "BLUVIAL 8MG/3ML",
-        "Pack": "3ML",
         "Company Name": "ERIS LIFE SCIENCES (NIKKOS)"
     },
     {
@@ -40480,46 +40625,6 @@ const navkarMedicineData = [
         "Company Name": "ESSONITE PHARMACEUTICAL PVT"
     },
     {
-        "Product Name": "KIDODENT CAVITY SHIELD BRUSH",
-        "Pack": "1",
-        "Company Name": "ESVEE PHAMACHEM PVT LTD"
-    },
-    {
-        "Product Name": "KIDODENT KIDI TB ASTRONAUT",
-        "Pack": "GM",
-        "Company Name": "ESVEE PHAMACHEM PVT LTD"
-    },
-    {
-        "Product Name": "KIDODENT MILKY TEETH 75G (BANANA FLV)",
-        "Pack": "75GM",
-        "Company Name": "ESVEE PHAMACHEM PVT LTD"
-    },
-    {
-        "Product Name": "KIDODENT PASTE",
-        "Pack": "75G",
-        "Company Name": "ESVEE PHAMACHEM PVT LTD"
-    },
-    {
-        "Product Name": "SENSODENT [K] PASTE 125GM",
-        "Pack": "125GM",
-        "Company Name": "ESVEE PHAMACHEM PVT LTD"
-    },
-    {
-        "Product Name": "SENSODENT [K] PASTE 75GM",
-        "Pack": "75GM",
-        "Company Name": "ESVEE PHAMACHEM PVT LTD"
-    },
-    {
-        "Product Name": "SENSODENT [KF] PASTE",
-        "Pack": "125GM",
-        "Company Name": "ESVEE PHAMACHEM PVT LTD"
-    },
-    {
-        "Product Name": "SENSODENT [KF] PASTE 75GM",
-        "Pack": "75GM",
-        "Company Name": "ESVEE PHAMACHEM PVT LTD"
-    },
-    {
         "Product Name": "ARTHOLINT LINI",
         "Pack": "30 ML",
         "Company Name": "EUTHERVA MEDICAMENT LTD"
@@ -40925,144 +41030,69 @@ const navkarMedicineData = [
         "Company Name": "FDC LIMITED"
     },
     {
-        "Product Name": "HYMOIST EYE DROPS 10ML",
-        "Pack": "10ML",
-        "Company Name": "FDC LIMITED"
-    },
-    {
-        "Product Name": "IOBRIM EYE DROPS",
-        "Pack": "5ML",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "IOPAR SR CAP",
-        "Pack": "10 CAP",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "IOTIM 0.5% EYE DROPS",
-        "Pack": "5ML",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "IOTIM B EYE DROPS",
-        "Pack": "5ML",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "IOTIM PLUS EYE DROPS",
-        "Pack": "5ML",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "MOSI D EYE DROPS 10ML",
-        "Pack": "10ML",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "MOSI EYE DROPS",
-        "Pack": "5ML",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "MOSI EYE OINT",
-        "Pack": "5GM",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
         "Product Name": "MUMMUM NO1 POWDER 400GM",
         "Pack": "400GM",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "MUMMUM NO2 POWDER 400 GM",
         "Pack": "400GM",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "OCUFLUR EYE DROPS",
-        "Pack": "5ML",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "OCUVIR EYE OINT 5GM",
-        "Pack": "5GM",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "PILOCAR 2% EYE DROPS 5ML",
-        "Pack": "5ML",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "PYRICORT EYE/EAR DROPS",
-        "Pack": "10ML",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "PYRICORT EYE/EAR DROPS",
-        "Pack": "5ML",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "SIMYL MCT OIL 100ML",
         "Pack": "100ML",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "SIMYL MCT OIL 50 ML",
         "Pack": "50 ML",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "SIMYL MCT POWDER 200GM",
         "Pack": "200GM",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "SIMYL MCT POWDER 400GM",
         "Pack": "400GM",
-        "Company Name": "IOBET EYE DROPS"
-    },
-    {
-        "Product Name": "UV LUBE EYE DROPS 10 ML",
-        "Pack": "10 ML",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "ZATHRIN 100 TAB",
         "Pack": "3 TAB",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "ZEFRICH CHOCO POWDER 200GM",
         "Pack": "200GM",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "ZEFRICH MILK MASALA POWDER 200GM",
         "Pack": "200GM",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "ZIFI 100 DS SYR",
         "Pack": "50 ML",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "ZIPOD CV 100 DT TAB",
         "Pack": "TAB",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "ZO D EYE DROPS 10ML",
         "Pack": "10ML",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "ZO EYE DROPS",
         "Pack": "5ML",
-        "Company Name": "IOBET EYE DROPS"
+        "Company Name": "FDC LIMITED"
     },
     {
         "Product Name": "ELECTRAL  [LIME FLAVOUR]",
@@ -41247,11 +41277,6 @@ const navkarMedicineData = [
     {
         "Product Name": "IVIMICIN 500 MG INJ",
         "Pack": "2 ML",
-        "Company Name": "FDC LTD (LUMINA)"
-    },
-    {
-        "Product Name": "MOISOL Z EYE DROPS",
-        "Pack": "10ML",
         "Company Name": "FDC LTD (LUMINA)"
     },
     {
@@ -41575,11 +41600,6 @@ const navkarMedicineData = [
         "Company Name": "FDC LTD (SELECT)"
     },
     {
-        "Product Name": "MOISOL EYE DROPS 5ML",
-        "Pack": "5ML",
-        "Company Name": "FDC LTD (SELECT)"
-    },
-    {
         "Product Name": "PYRIMON -D EYE DROPS 10ML",
         "Pack": "10ML",
         "Company Name": "FDC LTD (SELECT)"
@@ -41870,8 +41890,8 @@ const navkarMedicineData = [
         "Company Name": "FDC LTD (VISTA)"
     },
     {
-        "Product Name": "AMODEP 5MG TAB",
-        "Pack": "15 TAB",
+        "Product Name": "AMODEP 5MG  30TAB",
+        "Pack": "30 TAB",
         "Company Name": "FDC LTD (VISTA)"
     },
     {
@@ -42055,6 +42075,101 @@ const navkarMedicineData = [
         "Company Name": "FDC LTD (VISTA)"
     },
     {
+        "Product Name": "HYMOIST EYE DROPS 10ML",
+        "Pack": "10ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "IOBET EYE DROPS",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "IOBRIM EYE DROPS",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "IOPAR SR CAP",
+        "Pack": "10 CAP",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "IOTIM 0.5% EYE DROPS",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "IOTIM B EYE DROPS",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "IOTIM PLUS EYE DROPS",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "MOISOL EYE DROPS 5ML",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "MOISOL Z EYE DROPS",
+        "Pack": "10ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "MOSI D EYE DROPS 10ML",
+        "Pack": "10ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "MOSI EYE DROPS",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "MOSI EYE OINT",
+        "Pack": "5GM",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "OCUFLUR EYE DROPS",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "OCUVIR EYE OINT 5GM",
+        "Pack": "5GM",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "PILOCAR 2% EYE DROPS 5ML",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "PYRICORT EYE/EAR DROPS",
+        "Pack": "10ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "PYRICORT EYE/EAR DROPS",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "UV LUBE EYE DROPS 10 ML",
+        "Pack": "10 ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
+        "Product Name": "ZOCON EYE DROPS",
+        "Pack": "5ML",
+        "Company Name": "FDC LTD(PIXEL)"
+    },
+    {
         "Product Name": "COTARYL 3D CREAM",
         "Pack": "50GM",
         "Company Name": "FDC LTD(ZOCON)"
@@ -42202,11 +42317,6 @@ const navkarMedicineData = [
     {
         "Product Name": "ZOCON DUSTING POWDER",
         "Pack": "100GM",
-        "Company Name": "FDC LTD(ZOCON)"
-    },
-    {
-        "Product Name": "ZOCON EYE DROPS",
-        "Pack": "5ML",
         "Company Name": "FDC LTD(ZOCON)"
     },
     {
@@ -42536,47 +42646,47 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "METFINE 3D 25/12.5 TAB",
-        "Pack": "10TAB",
+        "Pack": "10 TAB",
         "Company Name": "FINECURE PHARMACEUTICALS LTD"
     },
     {
         "Product Name": "METFINE 3D 50/12.5 TAB",
-        "Pack": "10TAB",
+        "Pack": "10 TAB",
         "Company Name": "FINECURE PHARMACEUTICALS LTD"
     },
     {
         "Product Name": "METFINE AM TAB",
-        "Pack": "TAB",
+        "Pack": "10 TAB",
+        "Company Name": "FINECURE PHARMACEUTICALS LTD"
+    },
+    {
+        "Product Name": "METFINE XL 25 TAB",
+        "Pack": "10 TAB",
+        "Company Name": "FINECURE PHARMACEUTICALS LTD"
+    },
+    {
+        "Product Name": "METFINE XL 50 TAB",
+        "Pack": "10 TAB",
         "Company Name": "FINECURE PHARMACEUTICALS LTD"
     },
     {
         "Product Name": "METFINE XL TRIO 25 TAB",
-        "Pack": "TAB",
+        "Pack": "10 TAB",
         "Company Name": "FINECURE PHARMACEUTICALS LTD"
     },
     {
         "Product Name": "METFINE XL TRIO 50 TAB",
-        "Pack": "TAB",
+        "Pack": "10 TAB",
         "Company Name": "FINECURE PHARMACEUTICALS LTD"
     },
     {
-        "Product Name": "METFINE XL-25TAB",
-        "Pack": "TAB",
+        "Product Name": "METFINE-R 25 TAB",
+        "Pack": "10 TAB",
         "Company Name": "FINECURE PHARMACEUTICALS LTD"
     },
     {
-        "Product Name": "METFINE XL-50TAB",
-        "Pack": "TAB",
-        "Company Name": "FINECURE PHARMACEUTICALS LTD"
-    },
-    {
-        "Product Name": "METFINE-R 25TAB",
-        "Pack": "TAB",
-        "Company Name": "FINECURE PHARMACEUTICALS LTD"
-    },
-    {
-        "Product Name": "METFINE-R 50TAB",
-        "Pack": "TAB",
+        "Product Name": "METFINE-R 50 TAB",
+        "Pack": "10 TAB",
         "Company Name": "FINECURE PHARMACEUTICALS LTD"
     },
     {
@@ -43160,44 +43270,49 @@ const navkarMedicineData = [
         "Company Name": "FOURRTS LAB (PREMIERE GASTRO)"
     },
     {
+        "Product Name": "SUCRAFIL O GEL 200ML",
+        "Pack": "200ML",
+        "Company Name": "FOURRTS LAB (PREMIERE GASTRO)"
+    },
+    {
         "Product Name": "SUCRAFIL SUSP 200ML",
         "Pack": "200ML",
-        "Company Name": "SUCRAFIL O GEL 200ML"
+        "Company Name": "FOURRTS LAB (PREMIERE GASTRO)"
     },
     {
         "Product Name": "SUCRAFIL TAB",
         "Pack": "10(S/P)",
-        "Company Name": "SUCRAFIL O GEL 200ML"
+        "Company Name": "FOURRTS LAB (PREMIERE GASTRO)"
     },
     {
         "Product Name": "TOCOFIL CAP",
         "Pack": "TAB",
-        "Company Name": "SUCRAFIL O GEL 200ML"
+        "Company Name": "FOURRTS LAB (PREMIERE GASTRO)"
     },
     {
         "Product Name": "TOCOFIL MAX CAP",
         "Pack": "15'S",
-        "Company Name": "SUCRAFIL O GEL 200ML"
+        "Company Name": "FOURRTS LAB (PREMIERE GASTRO)"
     },
     {
         "Product Name": "UDIMARIN 150 TAB",
         "Pack": "10 TAB",
-        "Company Name": "SUCRAFIL O GEL 200ML"
+        "Company Name": "FOURRTS LAB (PREMIERE GASTRO)"
     },
     {
         "Product Name": "UDIMARIN 300 TAB",
         "Pack": "TAB",
-        "Company Name": "SUCRAFIL O GEL 200ML"
+        "Company Name": "FOURRTS LAB (PREMIERE GASTRO)"
     },
     {
         "Product Name": "UDIMARIN SR 450 TAB",
         "Pack": "TAB",
-        "Company Name": "SUCRAFIL O GEL 200ML"
+        "Company Name": "FOURRTS LAB (PREMIERE GASTRO)"
     },
     {
         "Product Name": "UDIMARIN SUSP 100 ML",
         "Pack": "100 ML",
-        "Company Name": "SUCRAFIL O GEL 200ML"
+        "Company Name": "FOURRTS LAB (PREMIERE GASTRO)"
     },
     {
         "Product Name": "K MAC UTI SYR",
@@ -44130,6 +44245,11 @@ const navkarMedicineData = [
         "Company Name": "GALDERMA INDIA PVT LTD"
     },
     {
+        "Product Name": "BILUMA CREAM",
+        "Pack": "15GM",
+        "Company Name": "GALDERMA INDIA PVT LTD"
+    },
+    {
         "Product Name": "CETAPHIL ADVANCED DEFENSE SERUM AM 30ML",
         "Pack": "30ML",
         "Company Name": "GALDERMA INDIA PVT LTD"
@@ -44185,6 +44305,11 @@ const navkarMedicineData = [
         "Company Name": "GALDERMA INDIA PVT LTD"
     },
     {
+        "Product Name": "CETAPHIL BHR BRIGHTNESS REVEAL CREAMY CLEANSER",
+        "Pack": "100GM",
+        "Company Name": "GALDERMA INDIA PVT LTD"
+    },
+    {
         "Product Name": "CETAPHIL BHR DAY PROTECT SPF15 50GM",
         "Pack": "50GM",
         "Company Name": "GALDERMA INDIA PVT LTD"
@@ -44207,11 +44332,6 @@ const navkarMedicineData = [
     {
         "Product Name": "CETAPHIL DAILY EXFOLIATING CLEANSER 178ML",
         "Pack": "178ML",
-        "Company Name": "GALDERMA INDIA PVT LTD"
-    },
-    {
-        "Product Name": "CETAPHIL DAM ULTRA HYDRATING LOTION 50GM",
-        "Pack": "50GM",
         "Company Name": "GALDERMA INDIA PVT LTD"
     },
     {
@@ -44270,6 +44390,11 @@ const navkarMedicineData = [
         "Company Name": "GALDERMA INDIA PVT LTD"
     },
     {
+        "Product Name": "CETAPHIL MOISTURISING LOTION",
+        "Pack": "59ML",
+        "Company Name": "GALDERMA INDIA PVT LTD"
+    },
+    {
         "Product Name": "CETAPHIL MOISTURISING LOTION 236ML",
         "Pack": "236ML",
         "Company Name": "GALDERMA INDIA PVT LTD"
@@ -44277,16 +44402,6 @@ const navkarMedicineData = [
     {
         "Product Name": "CETAPHIL MOISTURISING LOTION 473ML",
         "Pack": "473ML",
-        "Company Name": "GALDERMA INDIA PVT LTD"
-    },
-    {
-        "Product Name": "CETAPHIL OILY SKIN CLEANSER 118ML",
-        "Pack": "118ML",
-        "Company Name": "GALDERMA INDIA PVT LTD"
-    },
-    {
-        "Product Name": "CETAPHIL OILY SKIN CLEANSER 59ML",
-        "Pack": "59ML",
         "Company Name": "GALDERMA INDIA PVT LTD"
     },
     {
@@ -44965,7 +45080,7 @@ const navkarMedicineData = [
         "Company Name": "GENERICS"
     },
     {
-        "Product Name": "LOMOVIN ART 40 MG",
+        "Product Name": "LOMOVIAN ART 40 MG",
         "Pack": "1*.04ML",
         "Company Name": "GENERICS"
     },
@@ -46145,6 +46260,11 @@ const navkarMedicineData = [
         "Company Name": "GLAXO SMITHKLINE [PROTEUS]"
     },
     {
+        "Product Name": "CALPOL 500MG SUSP",
+        "Pack": "60ML",
+        "Company Name": "GLAXO SMITHKLINE [PROTEUS]"
+    },
+    {
         "Product Name": "CALPOL 650 PLUS TAB",
         "Pack": "15TAB",
         "Company Name": "GLAXO SMITHKLINE [PROTEUS]"
@@ -46195,6 +46315,11 @@ const navkarMedicineData = [
         "Company Name": "GLAXO SMITHKLINE [PROTEUS]"
     },
     {
+        "Product Name": "ELTROXIN 150MCG TAB",
+        "Pack": "60TAB",
+        "Company Name": "GLAXO SMITHKLINE [PROTEUS]"
+    },
+    {
         "Product Name": "ELTROXIN 25 TAB",
         "Pack": "60TAB",
         "Company Name": "GLAXO SMITHKLINE [PROTEUS]"
@@ -46207,6 +46332,11 @@ const navkarMedicineData = [
     {
         "Product Name": "ELTROXIN 50 TAB",
         "Pack": "100TAB",
+        "Company Name": "GLAXO SMITHKLINE [PROTEUS]"
+    },
+    {
+        "Product Name": "ELTROXIN 62.5MCG TAB",
+        "Pack": "60TAB",
         "Company Name": "GLAXO SMITHKLINE [PROTEUS]"
     },
     {
@@ -46980,6 +47110,11 @@ const navkarMedicineData = [
         "Company Name": "GLENMARK (INTEGRACE)"
     },
     {
+        "Product Name": "MIFEGEST KIY",
+        "Pack": "KIT",
+        "Company Name": "GLENMARK (INTEGRACE)"
+    },
+    {
         "Product Name": "SENSUR LOTION",
         "Pack": "50ML",
         "Company Name": "GLENMARK (INTEGRACE)"
@@ -47125,11 +47260,6 @@ const navkarMedicineData = [
         "Company Name": "GLENMARK (MAJESTA)"
     },
     {
-        "Product Name": "ASCORIL D JUNIOR SYP",
-        "Pack": "60ML",
-        "Company Name": "GLENMARK (MAJESTA)"
-    },
-    {
         "Product Name": "ASCORIL FLU DROPS",
         "Pack": "15 ML",
         "Company Name": "GLENMARK (MAJESTA)"
@@ -47212,6 +47342,11 @@ const navkarMedicineData = [
     {
         "Product Name": "GUTSPERT ORAL SUSP 5 ML",
         "Pack": "5 ML",
+        "Company Name": "GLENMARK (MAJESTA)"
+    },
+    {
+        "Product Name": "NEW ASCORIL D JUNIOR SYP",
+        "Pack": "60ML",
         "Company Name": "GLENMARK (MAJESTA)"
     },
     {
@@ -48225,11 +48360,6 @@ const navkarMedicineData = [
         "Company Name": "GLENMARK PHARMACEUTICALS (HEALTHEON)"
     },
     {
-        "Product Name": "SITA OD MET 50/500 TAB",
-        "Pack": "TAB",
-        "Company Name": "GLENMARK PHARMACEUTICALS (HEALTHEON)"
-    },
-    {
         "Product Name": "ECZAS 1 GM INJ",
         "Pack": "1 VIAL",
         "Company Name": "GLENMARK PHARMACEUTICALS (RESPICARE)"
@@ -48635,6 +48765,11 @@ const navkarMedicineData = [
         "Company Name": "GOLDEN SQUARE LAB PYT LTD"
     },
     {
+        "Product Name": "MIRASHINE TAB",
+        "Pack": "10TAB",
+        "Company Name": "GOLDEN SQUARE LAB PYT LTD"
+    },
+    {
         "Product Name": "NITROSQUARE SR TAB",
         "Pack": "10 TAB",
         "Company Name": "GOLDEN SQUARE LAB PYT LTD"
@@ -48657,6 +48792,11 @@ const navkarMedicineData = [
     {
         "Product Name": "SILOSQUARE D CAP",
         "Pack": "10 CAP",
+        "Company Name": "GOLDEN SQUARE LAB PYT LTD"
+    },
+    {
+        "Product Name": "SILOSQUARE SF TAB",
+        "Pack": "10TAB",
         "Company Name": "GOLDEN SQUARE LAB PYT LTD"
     },
     {
@@ -49760,6 +49900,11 @@ const navkarMedicineData = [
         "Company Name": "H&H PHARMA ASTHETIC"
     },
     {
+        "Product Name": "AQUAHANCE SHEERTINT SUNBLOCK GEL",
+        "Pack": "40GM",
+        "Company Name": "H&H PHARMA ASTHETIC"
+    },
+    {
         "Product Name": "CUTIHANCE MEN TAB",
         "Pack": "1B0TTLE",
         "Company Name": "H&H PHARMA ASTHETIC"
@@ -50540,6 +50685,16 @@ const navkarMedicineData = [
         "Company Name": "HBC LIFESCIENCES ATRIA"
     },
     {
+        "Product Name": "VELOL XL CN 25 TAB",
+        "Pack": "10TAB",
+        "Company Name": "HBC LIFESCIENCES ATRIA"
+    },
+    {
+        "Product Name": "VELOL XL CN 50 TAB",
+        "Pack": "10TAB",
+        "Company Name": "HBC LIFESCIENCES ATRIA"
+    },
+    {
         "Product Name": "CARDIGREL 75 TAB",
         "Pack": "10 TAB",
         "Company Name": "HBC LIFESCIENCES AURA"
@@ -51255,6 +51410,11 @@ const navkarMedicineData = [
         "Company Name": "HETERO BLISS"
     },
     {
+        "Product Name": "KOFIRAX SYP",
+        "Pack": "60ML",
+        "Company Name": "HETERO BLISS"
+    },
+    {
         "Product Name": "LYCEFT PLUS 1.5 INJ",
         "Pack": "1 VAIL",
         "Company Name": "HETERO BLISS"
@@ -51342,11 +51502,6 @@ const navkarMedicineData = [
     {
         "Product Name": "BORIT SB 65",
         "Pack": "10 TAB",
-        "Company Name": "HETERO HEALTHCARE DERMA GLOW"
-    },
-    {
-        "Product Name": "HETERONOX 1% CREAM TUBE",
-        "Pack": "5 GM",
         "Company Name": "HETERO HEALTHCARE DERMA GLOW"
     },
     {
@@ -51600,8 +51755,23 @@ const navkarMedicineData = [
         "Company Name": "HETERO HEALTHCARE LTD (GENX)"
     },
     {
+        "Product Name": "H PEG POWDER",
+        "Pack": "119GM",
+        "Company Name": "HETERO HEALTHCARE LTD (GENX)"
+    },
+    {
         "Product Name": "HEADRIX TAB",
         "Pack": "2TAB",
+        "Company Name": "HETERO HEALTHCARE LTD (GENX)"
+    },
+    {
+        "Product Name": "HETERONOX 1% CREAM TUBE",
+        "Pack": "5 GM",
+        "Company Name": "HETERO HEALTHCARE LTD (GENX)"
+    },
+    {
+        "Product Name": "HETFLU AZ 7GM /15ML",
+        "Pack": "15ML",
         "Company Name": "HETERO HEALTHCARE LTD (GENX)"
     },
     {
@@ -51662,6 +51832,21 @@ const navkarMedicineData = [
     {
         "Product Name": "MOISTE CREAM 50GM",
         "Pack": "50GM",
+        "Company Name": "HETERO HEALTHCARE LTD (GENX)"
+    },
+    {
+        "Product Name": "NICOSIVE 14 TAB",
+        "Pack": "TAB",
+        "Company Name": "HETERO HEALTHCARE LTD (GENX)"
+    },
+    {
+        "Product Name": "NICOSIVE 21 TAB",
+        "Pack": "TAB",
+        "Company Name": "HETERO HEALTHCARE LTD (GENX)"
+    },
+    {
+        "Product Name": "NICOSIVE 7 TAB",
+        "Pack": "TAB",
         "Company Name": "HETERO HEALTHCARE LTD (GENX)"
     },
     {
@@ -51995,6 +52180,11 @@ const navkarMedicineData = [
         "Company Name": "HETERO HEALTHCARE LTD (ULTRA)"
     },
     {
+        "Product Name": "TASTE GOOD KARELA BISUIT",
+        "Pack": "100GM",
+        "Company Name": "HETERO HEALTHCARE LTD (ULTRA)"
+    },
+    {
         "Product Name": "CARBIACT INJ RT 100 MC",
         "Pack": "VIAL",
         "Company Name": "HETERO HEALTHCARE LTD [FRENZA]"
@@ -52012,11 +52202,6 @@ const navkarMedicineData = [
     {
         "Product Name": "FEMINORA GEL",
         "Pack": "GM",
-        "Company Name": "HETERO HEALTHCARE LTD [FRENZA]"
-    },
-    {
-        "Product Name": "H PEG POWDER",
-        "Pack": "119GM",
         "Company Name": "HETERO HEALTHCARE LTD [FRENZA]"
     },
     {
@@ -52340,6 +52525,11 @@ const navkarMedicineData = [
         "Company Name": "HETRO HEALTHCARE (AURUM)"
     },
     {
+        "Product Name": "HETRIVA 9 MG PATCH",
+        "Pack": "1PATCH",
+        "Company Name": "HETRO HEALTHCARE (AURUM)"
+    },
+    {
         "Product Name": "HEXUM MOUTH WASH",
         "Pack": "10 ML",
         "Company Name": "HETRO HEALTHCARE (AURUM)"
@@ -52550,6 +52740,11 @@ const navkarMedicineData = [
         "Company Name": "HICURE BIOTECH"
     },
     {
+        "Product Name": "ETOCURE THIO TAB",
+        "Pack": "10TAB",
+        "Company Name": "HICURE BIOTECH"
+    },
+    {
         "Product Name": "ETOCURE-90 TAB",
         "Pack": "10 TAB",
         "Company Name": "HICURE BIOTECH"
@@ -52592,6 +52787,11 @@ const navkarMedicineData = [
     {
         "Product Name": "HYME-250 TAB",
         "Pack": "6 TAB",
+        "Company Name": "HICURE BIOTECH"
+    },
+    {
+        "Product Name": "IBURIT PLUS SYRUP",
+        "Pack": "100ML",
         "Company Name": "HICURE BIOTECH"
     },
     {
@@ -52880,6 +53080,11 @@ const navkarMedicineData = [
         "Company Name": "BONNISAN DROPS"
     },
     {
+        "Product Name": "CLARINA FACE WASH",
+        "Pack": "60ML",
+        "Company Name": "BONNISAN DROPS"
+    },
+    {
         "Product Name": "CYSTONE FORTE TAB",
         "Pack": "30TAB",
         "Company Name": "BONNISAN DROPS"
@@ -52960,6 +53165,11 @@ const navkarMedicineData = [
         "Company Name": "BONNISAN DROPS"
     },
     {
+        "Product Name": "KOFLET LOZENGES (160+40)",
+        "Pack": "JAR",
+        "Company Name": "BONNISAN DROPS"
+    },
+    {
         "Product Name": "LIV 52 DROPS",
         "Pack": "60 ML",
         "Company Name": "BONNISAN DROPS"
@@ -53010,6 +53220,11 @@ const navkarMedicineData = [
         "Company Name": "BONNISAN DROPS"
     },
     {
+        "Product Name": "PILEX KIT (COMBI PACK)",
+        "Pack": "1KIT",
+        "Company Name": "BONNISAN DROPS"
+    },
+    {
         "Product Name": "PLATENZA SYRUP",
         "Pack": "100 ML",
         "Company Name": "BONNISAN DROPS"
@@ -53032,6 +53247,11 @@ const navkarMedicineData = [
     {
         "Product Name": "REOSTO TAB",
         "Pack": "30 TAB",
+        "Company Name": "BONNISAN DROPS"
+    },
+    {
+        "Product Name": "RUMALAYA ACTIVE SPRAY",
+        "Pack": "15GM",
         "Company Name": "BONNISAN DROPS"
     },
     {
@@ -53230,11 +53450,6 @@ const navkarMedicineData = [
         "Company Name": "HIMALAYA DRUG CO (ZEUS)"
     },
     {
-        "Product Name": "CLARINA FACE WASH",
-        "Pack": "60ML",
-        "Company Name": "HIMALAYA DRUG CO (ZEUS)"
-    },
-    {
         "Product Name": "GASEX SYR [ELACHI]",
         "Pack": "200ML",
         "Company Name": "HIMALAYA DRUG CO (ZEUS)"
@@ -53275,11 +53490,6 @@ const navkarMedicineData = [
         "Company Name": "HIMALAYA DRUG CO (ZEUS)"
     },
     {
-        "Product Name": "KOFLET LOZENGES (160+40)",
-        "Pack": "JAR",
-        "Company Name": "HIMALAYA DRUG CO (ZEUS)"
-    },
-    {
         "Product Name": "KOFLET LOZENGES (200+25)",
         "Pack": "JAR",
         "Company Name": "HIMALAYA DRUG CO (ZEUS)"
@@ -53307,16 +53517,6 @@ const navkarMedicineData = [
     {
         "Product Name": "NEEM CAP",
         "Pack": "60`S",
-        "Company Name": "HIMALAYA DRUG CO (ZEUS)"
-    },
-    {
-        "Product Name": "PILEX KIT (COMBI PACK)",
-        "Pack": "1KIT",
-        "Company Name": "HIMALAYA DRUG CO (ZEUS)"
-    },
-    {
-        "Product Name": "RUMALAYA ACTIVE SPRAY",
-        "Pack": "15GM",
         "Company Name": "HIMALAYA DRUG CO (ZEUS)"
     },
     {
@@ -54390,6 +54590,11 @@ const navkarMedicineData = [
         "Company Name": "ICPA  LABORATORIES LIMITED"
     },
     {
+        "Product Name": "HEXIDINE M/WASH 500ML",
+        "Pack": "500ML",
+        "Company Name": "ICPA  LABORATORIES LIMITED"
+    },
+    {
         "Product Name": "HEXIDINE M/WASH 80ML",
         "Pack": "80ML",
         "Company Name": "ICPA  LABORATORIES LIMITED"
@@ -55385,6 +55590,11 @@ const navkarMedicineData = [
         "Company Name": "INDOCO REMEDIES (WARREN ACE )"
     },
     {
+        "Product Name": "SENSOFORM DEEP ACTION",
+        "Pack": "75G",
+        "Company Name": "INDOCO REMEDIES (WARREN ACE )"
+    },
+    {
         "Product Name": "SENSOFORM GUM PAINT",
         "Pack": "25ML",
         "Company Name": "INDOCO REMEDIES (WARREN ACE )"
@@ -55420,8 +55630,28 @@ const navkarMedicineData = [
         "Company Name": "INDOCO REMEDIES (WARREN)"
     },
     {
+        "Product Name": "KIDODENT CAVITY SHIELD BRUSH",
+        "Pack": "1",
+        "Company Name": "INDOCO REMEDIES (WARREN)"
+    },
+    {
+        "Product Name": "KIDODENT KIDI TB ASTRONAUT",
+        "Pack": "GM",
+        "Company Name": "INDOCO REMEDIES (WARREN)"
+    },
+    {
         "Product Name": "KIDODENT M/WASH 150ML",
         "Pack": "150ML",
+        "Company Name": "INDOCO REMEDIES (WARREN)"
+    },
+    {
+        "Product Name": "KIDODENT MILKY TEETH 75G (BANANA FLV)",
+        "Pack": "75GM",
+        "Company Name": "INDOCO REMEDIES (WARREN)"
+    },
+    {
+        "Product Name": "KIDODENT PASTE",
+        "Pack": "75G",
         "Company Name": "INDOCO REMEDIES (WARREN)"
     },
     {
@@ -55452,6 +55682,26 @@ const navkarMedicineData = [
     {
         "Product Name": "RINSEOFF MW 150ML",
         "Pack": "150ML",
+        "Company Name": "INDOCO REMEDIES (WARREN)"
+    },
+    {
+        "Product Name": "SENSODENT [K] PASTE 125GM",
+        "Pack": "125GM",
+        "Company Name": "INDOCO REMEDIES (WARREN)"
+    },
+    {
+        "Product Name": "SENSODENT [K] PASTE 75GM",
+        "Pack": "75GM",
+        "Company Name": "INDOCO REMEDIES (WARREN)"
+    },
+    {
+        "Product Name": "SENSODENT [KF] PASTE",
+        "Pack": "125GM",
+        "Company Name": "INDOCO REMEDIES (WARREN)"
+    },
+    {
+        "Product Name": "SENSODENT [KF] PASTE 75GM",
+        "Pack": "75GM",
         "Company Name": "INDOCO REMEDIES (WARREN)"
     },
     {
@@ -57080,6 +57330,11 @@ const navkarMedicineData = [
         "Company Name": "INTAS PHARMACEUTICALS (ALAIRA)"
     },
     {
+        "Product Name": "QUIKHALE FF 250MG CAP",
+        "Pack": "40`S",
+        "Company Name": "INTAS PHARMACEUTICALS (ALAIRA)"
+    },
+    {
         "Product Name": "QUTAN SR 300 MG TAB",
         "Pack": "10 TAB",
         "Company Name": "INTAS PHARMACEUTICALS (ALAIRA)"
@@ -58355,6 +58610,11 @@ const navkarMedicineData = [
         "Company Name": "INTAS PHARMACEUTICALS (ARRON)"
     },
     {
+        "Product Name": "UNOJAK 45 TAB",
+        "Pack": "10TAB",
+        "Company Name": "INTAS PHARMACEUTICALS (ARRON)"
+    },
+    {
         "Product Name": "ACTOID 10MG CAP 10``S",
         "Pack": "TAB",
         "Company Name": "INTAS PHARMACEUTICALS (ASPIRA)"
@@ -58927,6 +59187,11 @@ const navkarMedicineData = [
     {
         "Product Name": "CALINTA 10 TAB",
         "Pack": "TAB",
+        "Company Name": "INTAS PHARMACEUTICALS (PHARMA)"
+    },
+    {
+        "Product Name": "CALINTA B12 PFS ML",
+        "Pack": "1M;",
         "Company Name": "INTAS PHARMACEUTICALS (PHARMA)"
     },
     {
@@ -61495,6 +61760,11 @@ const navkarMedicineData = [
         "Company Name": "INVIO PHARMACEUTICALS PVT LTD"
     },
     {
+        "Product Name": "LEVEFY RTU 500IV",
+        "Pack": "1VIAL",
+        "Company Name": "INVIO PHARMACEUTICALS PVT LTD"
+    },
+    {
         "Product Name": "MAGNIPRA TAB",
         "Pack": "10",
         "Company Name": "INVIO PHARMACEUTICALS PVT LTD"
@@ -62950,6 +63220,11 @@ const navkarMedicineData = [
         "Company Name": "IPCA LABORATORIES (HYCARE)"
     },
     {
+        "Product Name": "T2C TRIO 10/100/500 MG TAB",
+        "Pack": "10 TAB",
+        "Company Name": "IPCA LABORATORIES (INNOVA)"
+    },
+    {
         "Product Name": "BACILON CAP",
         "Pack": "10 CAP",
         "Company Name": "IPCA LABORATORIES (INTIMA)"
@@ -64390,11 +64665,6 @@ const navkarMedicineData = [
         "Company Name": "J.B. (NOVA DIVISION)"
     },
     {
-        "Product Name": "SPORLAC ART 1",
-        "Pack": "10CAP",
-        "Company Name": "J.B. (NOVA DIVISION)"
-    },
-    {
         "Product Name": "SPORLAC GG DROP F49",
         "Pack": "3.5ML",
         "Company Name": "J.B. (NOVA DIVISION)"
@@ -64785,11 +65055,6 @@ const navkarMedicineData = [
         "Company Name": "J.B.CHEMICALS (YUVA)"
     },
     {
-        "Product Name": "SPORLAC DG TAB",
-        "Pack": "10 TAB",
-        "Company Name": "J.B.CHEMICALS (YUVA)"
-    },
-    {
         "Product Name": "CILACAR C 10/12.5 TAB",
         "Pack": "10 TAB",
         "Company Name": "J.B.PHARMA VIVA PLUS"
@@ -64877,6 +65142,11 @@ const navkarMedicineData = [
     {
         "Product Name": "EQUIREX TAB",
         "Pack": "10TAB",
+        "Company Name": "JAGSONPAL PHARMA (FEMBON)"
+    },
+    {
+        "Product Name": "EQUIREX-X TAB",
+        "Pack": "15TAB",
         "Company Name": "JAGSONPAL PHARMA (FEMBON)"
     },
     {
@@ -65027,6 +65297,11 @@ const navkarMedicineData = [
     {
         "Product Name": "QUEEZY ER TAB",
         "Pack": "TAB",
+        "Company Name": "JAGSONPAL PHARMACEUTICALS LTD"
+    },
+    {
+        "Product Name": "SHEBIOME CAP",
+        "Pack": "10CAP",
         "Company Name": "JAGSONPAL PHARMACEUTICALS LTD"
     },
     {
@@ -65325,6 +65600,11 @@ const navkarMedicineData = [
         "Company Name": "JENBURKT PHARMACEUTICALS LTD"
     },
     {
+        "Product Name": "POWERGESIC E MR TAB",
+        "Pack": "10TAB",
+        "Company Name": "JENBURKT PHARMACEUTICALS LTD"
+    },
+    {
         "Product Name": "TRIBEN AD SHAMPOO",
         "Pack": "120ML",
         "Company Name": "JENBURKT PHARMACEUTICALS LTD"
@@ -65340,6 +65620,11 @@ const navkarMedicineData = [
         "Company Name": "JENBURKT PHARMACEUTICALS LTD"
     },
     {
+        "Product Name": "TRIBEN EAR DROPS",
+        "Pack": "10ML",
+        "Company Name": "JENBURKT PHARMACEUTICALS LTD"
+    },
+    {
         "Product Name": "CARTISAFE D TAB 10``S",
         "Pack": "TAB",
         "Company Name": "JENBURKT(NOVA)"
@@ -65350,13 +65635,13 @@ const navkarMedicineData = [
         "Company Name": "JENBURKT(NOVA)"
     },
     {
-        "Product Name": "EBERJEN CREAM",
-        "Pack": "20GM",
+        "Product Name": "EBERJEN [M] CREAM",
+        "Pack": "10GM",
         "Company Name": "JENBURKT(NOVA)"
     },
     {
-        "Product Name": "EBERJEN M CREAM",
-        "Pack": "10GM",
+        "Product Name": "EBERJEN CREAM",
+        "Pack": "20GM",
         "Company Name": "JENBURKT(NOVA)"
     },
     {
@@ -65366,6 +65651,11 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "METMIN A TAB",
+        "Pack": "10TAB",
+        "Company Name": "JENBURKT(NOVA)"
+    },
+    {
+        "Product Name": "NERVIJEN [P] CAP",
         "Pack": "10TAB",
         "Company Name": "JENBURKT(NOVA)"
     },
@@ -65382,11 +65672,6 @@ const navkarMedicineData = [
     {
         "Product Name": "NERVIJEN DP 75 CAP",
         "Pack": "15CAP",
-        "Company Name": "JENBURKT(NOVA)"
-    },
-    {
-        "Product Name": "NERVIJEN P CAP",
-        "Pack": "10TAB",
         "Company Name": "JENBURKT(NOVA)"
     },
     {
@@ -65425,6 +65710,11 @@ const navkarMedicineData = [
         "Company Name": "JENBURKT(NOVA)"
     },
     {
+        "Product Name": "TRIBEN [B] CREAM",
+        "Pack": "20GM",
+        "Company Name": "JENBURKT(NOVA)"
+    },
+    {
         "Product Name": "TRIBEN [XT] CREAM",
         "Pack": "15GM",
         "Company Name": "JENBURKT(NOVA)"
@@ -65432,11 +65722,6 @@ const navkarMedicineData = [
     {
         "Product Name": "TRIBEN AD",
         "Pack": "75 ML",
-        "Company Name": "JENBURKT(NOVA)"
-    },
-    {
-        "Product Name": "TRIBEN B CREAM",
-        "Pack": "20GM",
         "Company Name": "JENBURKT(NOVA)"
     },
     {
@@ -65865,7 +66150,7 @@ const navkarMedicineData = [
         "Company Name": "JUGGAT PHARMA LTD"
     },
     {
-        "Product Name": "DOLODART SUSP",
+        "Product Name": "DOLODART DS  SUSP",
         "Pack": "60ML",
         "Company Name": "JUGGAT PHARMA LTD"
     },
@@ -67035,6 +67320,11 @@ const navkarMedicineData = [
         "Company Name": "KLM LABORATORIES COSMO"
     },
     {
+        "Product Name": "ZYDIP C CREAM",
+        "Pack": "20GM",
+        "Company Name": "KLM LABORATORIES COSMO"
+    },
+    {
         "Product Name": "ZYDIP LOTION 100ML",
         "Pack": "100ML",
         "Company Name": "KLM LABORATORIES COSMO"
@@ -67048,6 +67338,11 @@ const navkarMedicineData = [
         "Product Name": "COSMOQ BRIGHTENING SERUM",
         "Pack": "30 ML",
         "Company Name": "KLM LABORATORIES COSMO Q"
+    },
+    {
+        "Product Name": "EXTEND FORTE TAB",
+        "Pack": "TAB",
+        "Company Name": "KLM LABORATORIES DERMA"
     },
     {
         "Product Name": "EXTEND HAIR TABA69",
@@ -67200,6 +67495,11 @@ const navkarMedicineData = [
         "Company Name": "KLM LABORATORIES PED"
     },
     {
+        "Product Name": "SOFIBAR BODY WASH 100ML",
+        "Pack": "100ML",
+        "Company Name": "KLM LABORATORIES PED"
+    },
+    {
         "Product Name": "SOFIBAR SYNDET BAR",
         "Pack": "75GM",
         "Company Name": "KLM LABORATORIES PED"
@@ -67295,11 +67595,6 @@ const navkarMedicineData = [
         "Company Name": "KLM LABORATORIES PED"
     },
     {
-        "Product Name": "ZYDIP C CREAM",
-        "Pack": "20GM",
-        "Company Name": "KLM LABORATORIES PED"
-    },
-    {
         "Product Name": "CETALORE M 10MG TAB",
         "Pack": "TAB",
         "Company Name": "KLM LABORATORIES PHARMA"
@@ -67307,11 +67602,6 @@ const navkarMedicineData = [
     {
         "Product Name": "CETALORE SYRUP",
         "Pack": "60ML",
-        "Company Name": "KLM LABORATORIES PHARMA"
-    },
-    {
-        "Product Name": "EXTEND FORTE TAB",
-        "Pack": "TAB",
         "Company Name": "KLM LABORATORIES PHARMA"
     },
     {
@@ -67357,11 +67647,6 @@ const navkarMedicineData = [
     {
         "Product Name": "OXIDOX CAP",
         "Pack": "TAB",
-        "Company Name": "KLM LABORATORIES PHARMA"
-    },
-    {
-        "Product Name": "SOFIBAR BODY WASH 100ML",
-        "Pack": "100ML",
         "Company Name": "KLM LABORATORIES PHARMA"
     },
     {
@@ -68185,11 +68470,6 @@ const navkarMedicineData = [
         "Company Name": "LA RENON (LAMBET-GAMMA)"
     },
     {
-        "Product Name": "BREPIREN - 1 TAB",
-        "Pack": "10TAB",
-        "Company Name": "LA RENON (LAMBET-GAMMA)"
-    },
-    {
         "Product Name": "CERTAMIN TAB",
         "Pack": "10 TAB",
         "Company Name": "LA RENON (LAMBET-GAMMA)"
@@ -68212,11 +68492,6 @@ const navkarMedicineData = [
     {
         "Product Name": "DAMIR TAB",
         "Pack": "15TAB",
-        "Company Name": "LA RENON (LAMBET-GAMMA)"
-    },
-    {
-        "Product Name": "DESVEREN CZ 100/0.5 TAB",
-        "Pack": "10TAB",
         "Company Name": "LA RENON (LAMBET-GAMMA)"
     },
     {
@@ -68300,27 +68575,17 @@ const navkarMedicineData = [
         "Company Name": "LA RENON (LAMBET-GAMMA)"
     },
     {
-        "Product Name": "BREPIREN 0.5 TAB",
+        "Product Name": "ZOBEFLUX IT 20 TAB",
         "Pack": "10TAB",
-        "Company Name": "LA RENON HEALTH CARE (CAM2/URO"
+        "Company Name": "LA RENON (LAMBET-GAMMA)"
     },
     {
-        "Product Name": "BREPIREN-2 TAB",
+        "Product Name": "ZOBEFLUX L 20 TAB",
         "Pack": "10TAB",
-        "Company Name": "LA RENON HEALTH CARE (CAM2/URO"
-    },
-    {
-        "Product Name": "CENOBAREN 12.5 TAB",
-        "Pack": "10TAB",
-        "Company Name": "LA RENON HEALTH CARE (CAM2/URO"
+        "Company Name": "LA RENON (LAMBET-GAMMA)"
     },
     {
         "Product Name": "SMOOBIX-10 TAB",
-        "Pack": "10TAB",
-        "Company Name": "LA RENON HEALTH CARE (CAM2/URO"
-    },
-    {
-        "Product Name": "ZOBEFLUX IT 20 TAB",
         "Pack": "10TAB",
         "Company Name": "LA RENON HEALTH CARE (CAM2/URO"
     },
@@ -68330,13 +68595,13 @@ const navkarMedicineData = [
         "Company Name": "LA RENON HEALTH CARE (CNS)"
     },
     {
-        "Product Name": "BREPIREN-3 TAB",
-        "Pack": "10TAB",
+        "Product Name": "CIROZE 200 TAB",
+        "Pack": "TAB",
         "Company Name": "LA RENON HEALTH CARE (CNS)"
     },
     {
-        "Product Name": "CIROZE 200 TAB",
-        "Pack": "TAB",
+        "Product Name": "CIROZE INJ",
+        "Pack": "VAIL",
         "Company Name": "LA RENON HEALTH CARE (CNS)"
     },
     {
@@ -68353,16 +68618,6 @@ const navkarMedicineData = [
         "Product Name": "QUETIGRESS SR 200 TAB",
         "Pack": "10'S",
         "Company Name": "LA RENON HEALTH CARE (CNS)"
-    },
-    {
-        "Product Name": "ZOBEFLUX L 20 TAB",
-        "Pack": "10TAB",
-        "Company Name": "LA RENON HEALTH CARE (CNS)"
-    },
-    {
-        "Product Name": "BREPIREN-4 TAB",
-        "Pack": "10TAB",
-        "Company Name": "LA RENON HEALTH CARE (KIRRUS)"
     },
     {
         "Product Name": "NEXAFLUX TAB",
@@ -68390,7 +68645,17 @@ const navkarMedicineData = [
         "Company Name": "LA RENON HEALTH CARE (LAUREUS-ALFA)"
     },
     {
+        "Product Name": "CENOBAREN 12.5 TAB",
+        "Pack": "10TAB",
+        "Company Name": "LA RENON HEALTH CARE (LAUREUS-ALFA)"
+    },
+    {
         "Product Name": "CENOBAREN 25 TAB",
+        "Pack": "10TAB",
+        "Company Name": "LA RENON HEALTH CARE (LAUREUS-ALFA)"
+    },
+    {
+        "Product Name": "CENOBAREN 50 TAB",
         "Pack": "10TAB",
         "Company Name": "LA RENON HEALTH CARE (LAUREUS-ALFA)"
     },
@@ -68482,6 +68747,11 @@ const navkarMedicineData = [
     {
         "Product Name": "SUMASELF NASAL SPRAY",
         "Pack": "BOTT",
+        "Company Name": "LA RENON HEALTH CARE (LAUREUS-ALFA)"
+    },
+    {
+        "Product Name": "THICHOREN ET 400/4 MG TAB",
+        "Pack": "10TAB",
         "Company Name": "LA RENON HEALTH CARE (LAUREUS-ALFA)"
     },
     {
@@ -68815,7 +69085,27 @@ const navkarMedicineData = [
         "Company Name": "LA RENON HELATH CARE LAUREATE"
     },
     {
-        "Product Name": "CENOBAREN 50 TAB",
+        "Product Name": "BREPIREN 0.5 TAB",
+        "Pack": "10TAB",
+        "Company Name": "LA RENON HELATH CARE LAUREUS"
+    },
+    {
+        "Product Name": "BREPIREN 1 TAB",
+        "Pack": "10TAB",
+        "Company Name": "LA RENON HELATH CARE LAUREUS"
+    },
+    {
+        "Product Name": "BREPIREN-2 TAB",
+        "Pack": "10TAB",
+        "Company Name": "LA RENON HELATH CARE LAUREUS"
+    },
+    {
+        "Product Name": "BREPIREN-3 TAB",
+        "Pack": "10TAB",
+        "Company Name": "LA RENON HELATH CARE LAUREUS"
+    },
+    {
+        "Product Name": "BREPIREN-4 TAB",
         "Pack": "10TAB",
         "Company Name": "LA RENON HELATH CARE LAUREUS"
     },
@@ -68857,6 +69147,11 @@ const navkarMedicineData = [
     {
         "Product Name": "DESVEREN 50MG TAB",
         "Pack": "TAB",
+        "Company Name": "LA RENON HELATH CARE LAUREUS"
+    },
+    {
+        "Product Name": "DESVEREN CZ 100/0.5 TAB",
+        "Pack": "10TAB",
         "Company Name": "LA RENON HELATH CARE LAUREUS"
     },
     {
@@ -68941,7 +69236,7 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "NUHENZ D TAB",
-        "Pack": "10 TAB",
+        "Pack": "15 TAB",
         "Company Name": "LA RENON HELATH CARE LAUREUS"
     },
     {
@@ -69042,11 +69337,6 @@ const navkarMedicineData = [
     {
         "Product Name": "THICHOREN AC 8MG TAB",
         "Pack": "TAB",
-        "Company Name": "LA RENON HELATH CARE LAUREUS"
-    },
-    {
-        "Product Name": "THICHOREN ET 400/4 MG TAB",
-        "Pack": "10TAB",
         "Company Name": "LA RENON HELATH CARE LAUREUS"
     },
     {
@@ -69743,6 +70033,16 @@ const navkarMedicineData = [
         "Product Name": "ZUROPRAZ D CAP",
         "Pack": "10 CAP",
         "Company Name": "LA RENON LACTUS BETA"
+    },
+    {
+        "Product Name": "AMANTAGRESS 100 TAB",
+        "Pack": "10TAB",
+        "Company Name": "LA RENON LAMBENT APLHA"
+    },
+    {
+        "Product Name": "AMANTAGRESS ER 129 TAB",
+        "Pack": "10TAB",
+        "Company Name": "LA RENON LAMBENT APLHA"
     },
     {
         "Product Name": "CIRROSAM 400 TAB",
@@ -73620,6 +73920,11 @@ const navkarMedicineData = [
         "Company Name": "LUPIN (RESPIRA PULMONIS)"
     },
     {
+        "Product Name": "VILFURO G CAP",
+        "Pack": "10 CAP",
+        "Company Name": "LUPIN (RESPIRA PULMONIS)"
+    },
+    {
         "Product Name": "VMS SYRUP 200ML",
         "Pack": "200ML",
         "Company Name": "LUPIN (RESPIRA PULMONIS)"
@@ -73830,8 +74135,8 @@ const navkarMedicineData = [
         "Company Name": "LUPIN MAXTER"
     },
     {
-        "Product Name": "CEFF 250 (15X10C)",
-        "Pack": "1 TAB",
+        "Product Name": "CEFF 250 CAP",
+        "Pack": "10 CAP",
         "Company Name": "LUPIN MAXTER"
     },
     {
@@ -74042,11 +74347,6 @@ const navkarMedicineData = [
     {
         "Product Name": "PROTERA-L CAP",
         "Pack": "15CAP",
-        "Company Name": "LUPIN MAXTER"
-    },
-    {
-        "Product Name": "RESNER NT TAB",
-        "Pack": "10 TAB",
         "Company Name": "LUPIN MAXTER"
     },
     {
@@ -74915,7 +75215,17 @@ const navkarMedicineData = [
         "Company Name": "LUPIN NEW ENDEAVOUR"
     },
     {
+        "Product Name": "RESNER NT TAB",
+        "Pack": "10 TAB",
+        "Company Name": "LUPIN NEW ENDEAVOUR"
+    },
+    {
         "Product Name": "RESNER PLUS TAB",
+        "Pack": "10 TAB",
+        "Company Name": "LUPIN NEW ENDEAVOUR"
+    },
+    {
+        "Product Name": "RESNER TAB",
         "Pack": "10 TAB",
         "Company Name": "LUPIN NEW ENDEAVOUR"
     },
@@ -75077,11 +75387,6 @@ const navkarMedicineData = [
     {
         "Product Name": "GLUCONORM-G PLUS 3 TAB",
         "Pack": "15TAB",
-        "Company Name": "LUPIN NEW METABOLICS"
-    },
-    {
-        "Product Name": "HUMINSULIN 50/50 CART 100IU",
-        "Pack": "5*3ML",
         "Company Name": "LUPIN NEW METABOLICS"
     },
     {
@@ -75520,6 +75825,11 @@ const navkarMedicineData = [
         "Company Name": "LUPIN NEW MINDNEXT"
     },
     {
+        "Product Name": "LOVAX OD 600MG 10X10T",
+        "Pack": "1 tab",
+        "Company Name": "LUPIN NEW MINDNEXT"
+    },
+    {
         "Product Name": "LUPIBAC ER 30 MG TAB",
         "Pack": "10 TAB",
         "Company Name": "LUPIN NEW MINDNEXT"
@@ -75726,6 +76036,11 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "SIGNOFLAM TAB",
+        "Pack": "10TAB",
+        "Company Name": "LUPIN NEW NEXTRA"
+    },
+    {
+        "Product Name": "SIGNOFLAM TC TAB",
         "Pack": "10TAB",
         "Company Name": "LUPIN NEW NEXTRA"
     },
@@ -76715,8 +77030,8 @@ const navkarMedicineData = [
         "Company Name": "LUPIN PHARMA (RESPIRA SPECIALITY)"
     },
     {
-        "Product Name": "FLUTIFLO 10 ML",
-        "Pack": "1 TAB",
+        "Product Name": "FLUTIFLO SPRAY",
+        "Pack": "10ML",
         "Company Name": "LUPIN PHARMA (RESPIRA SPECIALITY)"
     },
     {
@@ -76790,8 +77105,8 @@ const navkarMedicineData = [
         "Company Name": "LUPIN PHARMA (RESPIRA SPECIALITY)"
     },
     {
-        "Product Name": "TIOMATE TRANSCAPS 15C (DPI)",
-        "Pack": "1 TAB",
+        "Product Name": "TIOMATE TRANSCAPS (DPI)",
+        "Pack": "30CAP",
         "Company Name": "LUPIN PHARMA (RESPIRA SPECIALITY)"
     },
     {
@@ -76805,8 +77120,8 @@ const navkarMedicineData = [
         "Company Name": "LUPIN PHARMA (RESPIRA SPECIALITY)"
     },
     {
-        "Product Name": "VASOSURE TAB (10X10 T )",
-        "Pack": "1 TAB",
+        "Product Name": "VASOSURE TAB",
+        "Pack": "10 TAB",
         "Company Name": "LUPIN PHARMA (RESPIRA SPECIALITY)"
     },
     {
@@ -77210,13 +77525,13 @@ const navkarMedicineData = [
         "Company Name": "LUPIN STELLAR"
     },
     {
-        "Product Name": "TICABID 60MG TAB 10X10T",
-        "Pack": "1 TAB",
+        "Product Name": "TICABID 60 TAB",
+        "Pack": "10 TAB",
         "Company Name": "LUPIN STELLAR"
     },
     {
-        "Product Name": "TICABID 90MG (10X10) TABLET",
-        "Pack": "1 TAB",
+        "Product Name": "TICABID 90 TAB",
+        "Pack": "10 TAB",
         "Company Name": "LUPIN STELLAR"
     },
     {
@@ -77667,6 +77982,11 @@ const navkarMedicineData = [
     {
         "Product Name": "TEDIMAC 200 TAB",
         "Pack": "6TAB",
+        "Company Name": "MACLEODS (GENCARE)"
+    },
+    {
+        "Product Name": "TENDOMAC FORTE TAB",
+        "Pack": "TAB",
         "Company Name": "MACLEODS (GENCARE)"
     },
     {
@@ -79070,6 +79390,16 @@ const navkarMedicineData = [
         "Company Name": "MACLEODS (PHARMA)"
     },
     {
+        "Product Name": "SG MAC 1.7MG INJ",
+        "Pack": "1VIAL",
+        "Company Name": "MACLEODS (PHARMA)"
+    },
+    {
+        "Product Name": "SG MAC 2.4MG INJ",
+        "Pack": "1VIAL",
+        "Company Name": "MACLEODS (PHARMA)"
+    },
+    {
         "Product Name": "TELMIDUCE 20 TAB",
         "Pack": "10 TAB",
         "Company Name": "MACLEODS (PHARMA)"
@@ -79877,6 +80207,11 @@ const navkarMedicineData = [
     {
         "Product Name": "SITA OD MET 50/1000 TAB",
         "Pack": "10 TAB",
+        "Company Name": "MACLEODS (PROCARE - AHT)"
+    },
+    {
+        "Product Name": "SITA OD MET 50/500 TAB",
+        "Pack": "TAB",
         "Company Name": "MACLEODS (PROCARE - AHT)"
     },
     {
@@ -80755,11 +81090,6 @@ const navkarMedicineData = [
         "Company Name": "MACLEODS PHARMACEUTICALS (PHARMA)"
     },
     {
-        "Product Name": "AMLOVAS AT 50 TAB",
-        "Pack": "15 TAB",
-        "Company Name": "MACLEODS PHARMACEUTICALS (PHARMA)"
-    },
-    {
         "Product Name": "AMLOVAS T 40 TAB",
         "Pack": "10TAB",
         "Company Name": "MACLEODS PHARMACEUTICALS (PHARMA)"
@@ -80832,6 +81162,16 @@ const navkarMedicineData = [
     {
         "Product Name": "LIZOMAC DS SYP",
         "Pack": "30 ML",
+        "Company Name": "LACTEVA GRANULES"
+    },
+    {
+        "Product Name": "LONGITRATE 2.6 TAB",
+        "Pack": "30TAB",
+        "Company Name": "LACTEVA GRANULES"
+    },
+    {
+        "Product Name": "LONGITRATE 6.4 TAB",
+        "Pack": "30TAB",
         "Company Name": "LACTEVA GRANULES"
     },
     {
@@ -80977,11 +81317,6 @@ const navkarMedicineData = [
     {
         "Product Name": "ALRISTA SR TAB",
         "Pack": "10 TAB",
-        "Company Name": "MACLEODS PROCARE HD"
-    },
-    {
-        "Product Name": "AMLOVAS AT 25 TAB",
-        "Pack": "15 TAB",
         "Company Name": "MACLEODS PROCARE HD"
     },
     {
@@ -81440,7 +81775,7 @@ const navkarMedicineData = [
         "Company Name": "MAGNACHEM PHARMACEUTICAL'S LTD"
     },
     {
-        "Product Name": "SUCCIDOX 200 TAB+",
+        "Product Name": "SUCCIDOX 200 TAB",
         "Pack": "10TAB",
         "Company Name": "MAGNACHEM PHARMACEUTICAL'S LTD"
     },
@@ -83280,6 +83615,11 @@ const navkarMedicineData = [
         "Company Name": "MANKIND PHARMA (FUTURE)"
     },
     {
+        "Product Name": "NUROKIND GOLD SUSP",
+        "Pack": "100ML",
+        "Company Name": "MANKIND PHARMA (FUTURE)"
+    },
+    {
         "Product Name": "NUROKIND GOLD SUSPENSION",
         "Pack": "200ML",
         "Company Name": "MANKIND PHARMA (FUTURE)"
@@ -83702,6 +84042,11 @@ const navkarMedicineData = [
     {
         "Product Name": "SITADAY GM 2 TAB",
         "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA (GRAVITAS)"
+    },
+    {
+        "Product Name": "SITADAY M 100/500 TAB",
+        "Pack": "15 TAB",
         "Company Name": "MANKIND PHARMA (GRAVITAS)"
     },
     {
@@ -84732,6 +85077,11 @@ const navkarMedicineData = [
     {
         "Product Name": "VONALONG 20 TAB",
         "Pack": "TAB",
+        "Company Name": "BANDY SYP"
+    },
+    {
+        "Product Name": "VONALONG HP KIT",
+        "Pack": "6TAB",
         "Company Name": "BANDY SYP"
     },
     {
@@ -86360,6 +86710,16 @@ const navkarMedicineData = [
         "Company Name": "MANKIND PHARMA {VISTAR}"
     },
     {
+        "Product Name": "GLYKIND 40 TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA {VISTAR}"
+    },
+    {
+        "Product Name": "GLYKIND 80 TAB",
+        "Pack": "15TAB",
+        "Company Name": "MANKIND PHARMA {VISTAR}"
+    },
+    {
         "Product Name": "GLYKIND M  XR 60MG TAB",
         "Pack": "TAB",
         "Company Name": "MANKIND PHARMA {VISTAR}"
@@ -86417,6 +86777,11 @@ const navkarMedicineData = [
     {
         "Product Name": "MAHACEF 200 DRY SYRUP",
         "Pack": "60ML",
+        "Company Name": "MANKIND PHARMA {VISTAR}"
+    },
+    {
+        "Product Name": "MAHACEF 200 DRY SYRUP 30ML",
+        "Pack": "30ML",
         "Company Name": "MANKIND PHARMA {VISTAR}"
     },
     {
@@ -87210,6 +87575,16 @@ const navkarMedicineData = [
         "Company Name": "MAYPHARM LIFESCINCES PVT LTD"
     },
     {
+        "Product Name": "VELVYN BABY LOTION",
+        "Pack": "400ML",
+        "Company Name": "MAYPHARM LIFESCINCES PVT LTD"
+    },
+    {
+        "Product Name": "VELVYN BABY LOTION 80ML",
+        "Pack": "80ML",
+        "Company Name": "MAYPHARM LIFESCINCES PVT LTD"
+    },
+    {
         "Product Name": "VENTOLAST 60 ML SYP",
         "Pack": "60 ML",
         "Company Name": "MAYPHARM LIFESCINCES PVT LTD"
@@ -87257,6 +87632,11 @@ const navkarMedicineData = [
     {
         "Product Name": "MATRUFOL TAB",
         "Pack": "10 TAB",
+        "Company Name": "MB CHEMICAL PVT.LTD."
+    },
+    {
+        "Product Name": "MECLISURE SR TAB",
+        "Pack": "10TAB",
         "Company Name": "MB CHEMICAL PVT.LTD."
     },
     {
@@ -87740,6 +88120,16 @@ const navkarMedicineData = [
         "Company Name": "MED MANOR (GLORIA)"
     },
     {
+        "Product Name": "SPADE [AP] TAB",
+        "Pack": "10 TAB",
+        "Company Name": "MED MANOR (GLORIA)"
+    },
+    {
+        "Product Name": "SPADE [D] TAB",
+        "Pack": "10 TAB",
+        "Company Name": "MED MANOR (GLORIA)"
+    },
+    {
         "Product Name": "ZINCOMED TAB",
         "Pack": "15 TAB",
         "Company Name": "MED MANOR (GLORIA)"
@@ -87750,18 +88140,13 @@ const navkarMedicineData = [
         "Company Name": "MED MANOR (MED SUN)"
     },
     {
-        "Product Name": "SPADE [AP] TAB",
-        "Pack": "10 TAB",
-        "Company Name": "MED MANOR (MED SUN)"
-    },
-    {
-        "Product Name": "SPADE [D] TAB",
-        "Pack": "10 TAB",
-        "Company Name": "MED MANOR (MED SUN)"
-    },
-    {
         "Product Name": "ACNEREX FACE WASH 125ML",
         "Pack": "125ML",
+        "Company Name": "MED MANOR (PHARMA)"
+    },
+    {
+        "Product Name": "B LIV FORTE TAB",
+        "Pack": "10TAB",
         "Company Name": "MED MANOR (PHARMA)"
     },
     {
@@ -88201,7 +88586,7 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "SACHET",
-        "Pack": "505",
+        "Pack": "305",
         "Company Name": "MEDIBLESS"
     },
     {
@@ -88610,6 +88995,11 @@ const navkarMedicineData = [
         "Company Name": "MEDIGAP PHARMA PRIVAT LIMITED"
     },
     {
+        "Product Name": "GAPYLAC DT TAB",
+        "Pack": "10TAB",
+        "Company Name": "MEDIGAP PHARMA PRIVAT LIMITED"
+    },
+    {
         "Product Name": "LEVOGAP [M] SUSP",
         "Pack": "60 ML",
         "Company Name": "MEDIGAP PHARMA PRIVAT LIMITED"
@@ -89000,6 +89390,11 @@ const navkarMedicineData = [
         "Company Name": "MEDITUNE PHARMA"
     },
     {
+        "Product Name": "ACLIFER [XT] TAB",
+        "Pack": "10 TAB",
+        "Company Name": "MEDIXER LIFE SCIENCE"
+    },
+    {
         "Product Name": "ACLIFER XT SYRUP",
         "Pack": "200ML",
         "Company Name": "MEDIXER LIFE SCIENCE"
@@ -89010,8 +89405,8 @@ const navkarMedicineData = [
         "Company Name": "MEDIXER LIFE SCIENCE"
     },
     {
-        "Product Name": "ACLIFER XT TAB",
-        "Pack": "10 TAB",
+        "Product Name": "APTIFEN [MR] TAB",
+        "Pack": "10TAB",
         "Company Name": "MEDIXER LIFE SCIENCE"
     },
     {
@@ -89125,18 +89520,23 @@ const navkarMedicineData = [
         "Company Name": "PRICOX MR TAB"
     },
     {
-        "Product Name": "PRORICH CHOCH",
+        "Product Name": "PRORICH CHOCH POWDER",
         "Pack": "200GM",
         "Company Name": "PRICOX MR TAB"
     },
     {
-        "Product Name": "PRORICH KESAR ELAICHI 250 GM",
+        "Product Name": "PRORICH KESAR ELAICHI POWDER",
         "Pack": "250 GM",
         "Company Name": "PRICOX MR TAB"
     },
     {
         "Product Name": "SATMOX CV TAB",
         "Pack": "10 TAB",
+        "Company Name": "PRICOX MR TAB"
+    },
+    {
+        "Product Name": "TRIVICAL [XT] TAB",
+        "Pack": "15TAB",
         "Company Name": "PRICOX MR TAB"
     },
     {
@@ -90463,11 +90863,6 @@ const navkarMedicineData = [
         "Product Name": "A RET 0.1% GEL 20GM",
         "Pack": "20GM",
         "Company Name": "MENARINI SHALAKAS (DERMA)"
-    },
-    {
-        "Product Name": "CLOBETAMIL G CREAM 25GM",
-        "Pack": "25GM",
-        "Company Name": "MERCK LTD (GH TRADE)"
     },
     {
         "Product Name": "CARBOPHAGE G1 TAB",
@@ -91805,6 +92200,11 @@ const navkarMedicineData = [
         "Company Name": "MICRO LAB (CARSYON DIABETIC)"
     },
     {
+        "Product Name": "DIAPRIDE MS2 TAB",
+        "Pack": "10TAB",
+        "Company Name": "MICRO LAB (CARSYON DIABETIC)"
+    },
+    {
         "Product Name": "TURBOVAS 10MG TAB",
         "Pack": "TAB",
         "Company Name": "MICRO LAB (CARSYON DIABETIC)"
@@ -92412,6 +92812,11 @@ const navkarMedicineData = [
     {
         "Product Name": "LUTIVIT NF CAP",
         "Pack": "TAB",
+        "Company Name": "MICRO LAB (MICRO VISION)"
+    },
+    {
+        "Product Name": "MISOPT EYE DROPS 10ML",
+        "Pack": "10ML",
         "Company Name": "MICRO LAB (MICRO VISION)"
     },
     {
@@ -93210,19 +93615,24 @@ const navkarMedicineData = [
         "Company Name": "MSN LABORATORIES LTD"
     },
     {
+        "Product Name": "TOLVAT 30 TAB",
+        "Pack": "4 TAB",
+        "Company Name": "MSN LABORATORIES LTD"
+    },
+    {
+        "Product Name": "LEVILEX SOLUTION",
+        "Pack": "100 ML",
+        "Company Name": "MSN LABORATORIES LTD (CNS)"
+    },
+    {
         "Product Name": "SEMABEST 2MG INJ",
         "Pack": "1 PFS",
-        "Company Name": "MSN LABORATORIES LTD"
+        "Company Name": "MSN LABORATORIES LTD (OMM)"
     },
     {
         "Product Name": "SEMABEST 4MG INJ",
         "Pack": "3ML",
-        "Company Name": "MSN LABORATORIES LTD"
-    },
-    {
-        "Product Name": "TOLVAT 30 TAB",
-        "Pack": "4 TAB",
-        "Company Name": "MSN LABORATORIES LTD"
+        "Company Name": "MSN LABORATORIES LTD (OMM)"
     },
     {
         "Product Name": "DAPONE SM 500 TAB",
@@ -93640,7 +94050,7 @@ const navkarMedicineData = [
         "Company Name": "NAVIL LABORATORIES"
     },
     {
-        "Product Name": "NAVIGLOBIN-P SUSP.",
+        "Product Name": "NAVIGLOBIN-P SUSP",
         "Pack": "200 ML",
         "Company Name": "NAVIL LABORATORIES"
     },
@@ -94435,12 +94845,12 @@ const navkarMedicineData = [
         "Company Name": "NOVAE HEALTHCARE"
     },
     {
-        "Product Name": "NHSAR 40 TAB",
+        "Product Name": "NHSAR 40 H TAB",
         "Pack": "10 TAB",
         "Company Name": "NOVAE HEALTHCARE"
     },
     {
-        "Product Name": "NHSAR H 40 TAB",
+        "Product Name": "NHSAR 40 TAB",
         "Pack": "10 TAB",
         "Company Name": "NOVAE HEALTHCARE"
     },
@@ -94675,9 +95085,84 @@ const navkarMedicineData = [
         "Company Name": "NOVARTIS INDIA LTD."
     },
     {
+        "Product Name": "CALCIUM SANDOZ 10% INJ",
+        "Pack": "10ML",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "CITRO MACALVIT TAB",
+        "Pack": "TAB",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "MACALVIT SYP",
+        "Pack": "180ML",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "VOVERAN 50 MG GE TAB",
+        "Pack": "15'S",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "VOVERAN D TAB",
+        "Pack": "10 TAB",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "VOVERAN EMULGEL 21GM",
+        "Pack": "21GM",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "VOVERAN EMULGEL 30GM",
+        "Pack": "30GM",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "VOVERAN EMULGEL 50GM",
+        "Pack": "50GM",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "VOVERAN PLUS TAB",
+        "Pack": "10 TAB",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "VOVERAN SR 100MG TAB",
+        "Pack": "15 TAB",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "VOVERAN SR 75MG TAB",
+        "Pack": "10 TAB",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "VOVERAN TH CAP",
+        "Pack": "10'S",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
+        "Product Name": "VOVERAN TPM GEL",
+        "Pack": "30GM",
+        "Company Name": "NOVARTIS INDIA MAIN DIVISION"
+    },
+    {
         "Product Name": "CERTICAN 0.5 TAB",
         "Pack": "10 TAB",
         "Company Name": "NOVARTIS PHARMA"
+    },
+    {
+        "Product Name": "MINIPRESS XL 2.5 TAB",
+        "Pack": "30 TAB",
+        "Company Name": "NOVATRIS INDIA LIMITED"
+    },
+    {
+        "Product Name": "MINIPRESS XL 5 TAB",
+        "Pack": "30 TAB",
+        "Company Name": "NOVATRIS INDIA LIMITED"
     },
     {
         "Product Name": "TEGRITAL 100MG TAB",
@@ -95097,6 +95582,11 @@ const navkarMedicineData = [
     {
         "Product Name": "APTAMIL PREMIUM [1] RIF",
         "Pack": "400GM",
+        "Company Name": "NUTRICIA INTERNATIONAL PVT LTD"
+    },
+    {
+        "Product Name": "DEXOLAC NO.2 [REFILL]",
+        "Pack": "1.2KG",
         "Company Name": "NUTRICIA INTERNATIONAL PVT LTD"
     },
     {
@@ -95525,6 +96015,16 @@ const navkarMedicineData = [
         "Company Name": "OLCARE LABORATORIES"
     },
     {
+        "Product Name": "CORIVIN DS TAB",
+        "Pack": "10TAB",
+        "Company Name": "OLCARE LABORATORIES"
+    },
+    {
+        "Product Name": "EVAFIT CC CHEW TAB",
+        "Pack": "10TAB",
+        "Company Name": "OLCARE LABORATORIES"
+    },
+    {
         "Product Name": "LU-FUNG CREAM",
         "Pack": "30GM",
         "Company Name": "OLCARE LABORATORIES"
@@ -95532,6 +96032,11 @@ const navkarMedicineData = [
     {
         "Product Name": "LU-FUNG LOTION",
         "Pack": "15ML",
+        "Company Name": "OLCARE LABORATORIES"
+    },
+    {
+        "Product Name": "NOZAL SL LOTION",
+        "Pack": "100ML",
         "Company Name": "OLCARE LABORATORIES"
     },
     {
@@ -95697,11 +96202,6 @@ const navkarMedicineData = [
     {
         "Product Name": "GIFT HANSAPLAST 1PC",
         "Pack": "1 PC",
-        "Company Name": "OTHERS"
-    },
-    {
-        "Product Name": "ROZITAZ GOLD 10 MG CAP",
-        "Pack": "10 TAB",
         "Company Name": "OTHERS"
     },
     {
@@ -96460,16 +96960,6 @@ const navkarMedicineData = [
         "Company Name": "PFIZER LTD (CRITICAL CARE)"
     },
     {
-        "Product Name": "MINIPRESS XL 2.5 TAB",
-        "Pack": "30 TAB",
-        "Company Name": "PFIZER LTD (RESPI VMS DIVISION)"
-    },
-    {
-        "Product Name": "MINIPRESS XL 5 TAB",
-        "Pack": "30 TAB",
-        "Company Name": "PFIZER LTD (RESPI VMS DIVISION)"
-    },
-    {
         "Product Name": "TARGIT H 40MG TAB",
         "Pack": "TAB",
         "Company Name": "PFIZER LTD (RESPI VMS DIVISION)"
@@ -96872,6 +97362,11 @@ const navkarMedicineData = [
     {
         "Product Name": "NUROMAC-OD TAB",
         "Pack": "10 TAB",
+        "Company Name": "PHARMAC PHARMA DIVISION"
+    },
+    {
+        "Product Name": "OXXOCAL CRL TAB",
+        "Pack": "10TAB",
         "Company Name": "PHARMAC PHARMA DIVISION"
     },
     {
@@ -98045,6 +98540,11 @@ const navkarMedicineData = [
         "Company Name": "PINION HELATHCARE"
     },
     {
+        "Product Name": "PINOFER-BG TAB",
+        "Pack": "10TAB",
+        "Company Name": "PINION HELATHCARE"
+    },
+    {
         "Product Name": "PINOMOL 10`S TAB",
         "Pack": "10 TAB",
         "Company Name": "PINION HELATHCARE"
@@ -98905,6 +99405,21 @@ const navkarMedicineData = [
         "Company Name": "PREMIER NUTRACEUTICALS"
     },
     {
+        "Product Name": "DTL TAB",
+        "Pack": "10TAB",
+        "Company Name": "PREMIER NUTRACEUTICALS"
+    },
+    {
+        "Product Name": "IRROCHEL Z TAB",
+        "Pack": "TAB",
+        "Company Name": "PREMIER NUTRACEUTICALS"
+    },
+    {
+        "Product Name": "PRORAC C 1000MG TAB",
+        "Pack": "5 TAB",
+        "Company Name": "PREMIER NUTRACEUTICALS"
+    },
+    {
         "Product Name": "PRORAC PLUS CREAM",
         "Pack": "20GM",
         "Company Name": "PREMIER NUTRACEUTICALS"
@@ -99137,6 +99652,11 @@ const navkarMedicineData = [
     {
         "Product Name": "BETAMIL GM CREAM 30GM",
         "Pack": "30GM",
+        "Company Name": "PROCTER & GAMBLE HEALTH LTD."
+    },
+    {
+        "Product Name": "CLOBETAMIL G CREAM 25GM",
+        "Pack": "25GM",
         "Company Name": "PROCTER & GAMBLE HEALTH LTD."
     },
     {
@@ -99425,6 +99945,11 @@ const navkarMedicineData = [
         "Company Name": "R.V.LIFESCIENCES"
     },
     {
+        "Product Name": "CELIN DZ TAB",
+        "Pack": "10 TAB",
+        "Company Name": "R.V.LIFESCIENCES"
+    },
+    {
         "Product Name": "SEPTRAN DS TAB",
         "Pack": "TAB",
         "Company Name": "R.V.LIFESCIENCES"
@@ -99516,6 +100041,11 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "EMPARAAY TAB",
+        "Pack": "10TAB",
+        "Company Name": "RAAY NEO PHARMA PVT LTD"
+    },
+    {
+        "Product Name": "FERAAY TAB",
         "Pack": "10TAB",
         "Company Name": "RAAY NEO PHARMA PVT LTD"
     },
@@ -99690,6 +100220,11 @@ const navkarMedicineData = [
         "Company Name": "RAAY NEO PHARMA PVT LTD"
     },
     {
+        "Product Name": "RABORAAY-D TAB",
+        "Pack": "10CAP",
+        "Company Name": "RAAY NEO PHARMA PVT LTD"
+    },
+    {
         "Product Name": "ROSURAAY 10",
         "Pack": "15TAB",
         "Company Name": "RAAY NEO PHARMA PVT LTD"
@@ -99707,6 +100242,11 @@ const navkarMedicineData = [
     {
         "Product Name": "ROSURAAY F TAB",
         "Pack": "15TAB",
+        "Company Name": "RAAY NEO PHARMA PVT LTD"
+    },
+    {
+        "Product Name": "ROSURAY-ASP CAP",
+        "Pack": "15CAP",
         "Company Name": "RAAY NEO PHARMA PVT LTD"
     },
     {
@@ -100607,6 +101147,11 @@ const navkarMedicineData = [
     {
         "Product Name": "NEUGABA ER 75 TAB",
         "Pack": "TAB",
+        "Company Name": "RANBAXY LAB (PHARMACARE)"
+    },
+    {
+        "Product Name": "NEZACT OX IN",
+        "Pack": "UNIT",
         "Company Name": "RANBAXY LAB (PHARMACARE)"
     },
     {
@@ -102695,6 +103240,11 @@ const navkarMedicineData = [
         "Company Name": "RPG LIFE SCIENCE (ORION)"
     },
     {
+        "Product Name": "EXINIA 25MG TAB",
+        "Pack": "7TAB",
+        "Company Name": "RPG LIFE SCIENCE (ORION)"
+    },
+    {
         "Product Name": "EXINIA T 25MG TAB",
         "Pack": "10'S",
         "Company Name": "RPG LIFE SCIENCE (ORION)"
@@ -102765,6 +103315,11 @@ const navkarMedicineData = [
         "Company Name": "RPG LIFE SCIENCE (ORION)"
     },
     {
+        "Product Name": "ROZITAZ GOLD 10 MG CAP",
+        "Pack": "10 TAB",
+        "Company Name": "RPG LIFE SCIENCE (ORION)"
+    },
+    {
         "Product Name": "ROZITAZ GOLD 20 MG",
         "Pack": "10 TAB",
         "Company Name": "RPG LIFE SCIENCE (ORION)"
@@ -102807,6 +103362,21 @@ const navkarMedicineData = [
     {
         "Product Name": "TAMFLO DFZ CAP",
         "Pack": "10 CAP",
+        "Company Name": "RPG LIFE SCIENCE (ORION)"
+    },
+    {
+        "Product Name": "TICADIUM  90MG TAB",
+        "Pack": "10TAB",
+        "Company Name": "RPG LIFE SCIENCE (ORION)"
+    },
+    {
+        "Product Name": "TICADIUM 60MG TAB",
+        "Pack": "10TAB",
+        "Company Name": "RPG LIFE SCIENCE (ORION)"
+    },
+    {
+        "Product Name": "TRISEMA 2MG INJ",
+        "Pack": "3ML",
         "Company Name": "RPG LIFE SCIENCE (ORION)"
     },
     {
@@ -104180,6 +104750,56 @@ const navkarMedicineData = [
         "Company Name": "SHINE PHARMACEUTICALS LIMITED"
     },
     {
+        "Product Name": "AMLOZ 2.5MG TAB",
+        "Pack": "30 TAB",
+        "Company Name": "SHREYA LIFE SCIENCE {METAVAS}"
+    },
+    {
+        "Product Name": "AMLOZ 3D TAB",
+        "Pack": "10TAB",
+        "Company Name": "SHREYA LIFE SCIENCE {METAVAS}"
+    },
+    {
+        "Product Name": "AMLOZ 5MG TAB",
+        "Pack": "30 TAB",
+        "Company Name": "SHREYA LIFE SCIENCE {METAVAS}"
+    },
+    {
+        "Product Name": "AMLOZ AT 25MG TAB",
+        "Pack": "14 TAB",
+        "Company Name": "SHREYA LIFE SCIENCE {METAVAS}"
+    },
+    {
+        "Product Name": "AMLOZ L TAB 10`S",
+        "Pack": "10 TAB",
+        "Company Name": "SHREYA LIFE SCIENCE {METAVAS}"
+    },
+    {
+        "Product Name": "AMLOZ TS TAB 10`S",
+        "Pack": "TAB",
+        "Company Name": "SHREYA LIFE SCIENCE {METAVAS}"
+    },
+    {
+        "Product Name": "ASPISOL 150MG TAB",
+        "Pack": "30 TAB",
+        "Company Name": "SHREYA LIFE SCIENCE {METAVAS}"
+    },
+    {
+        "Product Name": "ASPISOL 75MG TAB",
+        "Pack": "30 TAB",
+        "Company Name": "SHREYA LIFE SCIENCE {METAVAS}"
+    },
+    {
+        "Product Name": "GLYCIFIT 1000 TAB",
+        "Pack": "10TAB",
+        "Company Name": "SHREYA LIFE SCIENCE {METAVAS}"
+    },
+    {
+        "Product Name": "GLYCIFIT 500 TAB",
+        "Pack": "10TAB",
+        "Company Name": "SHREYA LIFE SCIENCE {METAVAS}"
+    },
+    {
         "Product Name": "BENEFICIALE CAP",
         "Pack": "15 CAP",
         "Company Name": "SHREYA LIFE SCIENCES (ACUCARE)"
@@ -104415,48 +105035,8 @@ const navkarMedicineData = [
         "Company Name": "SHREYA LIFE SCIENCES (AMADEUS)"
     },
     {
-        "Product Name": "AMLOZ 2.5MG TAB",
-        "Pack": "30 TAB",
-        "Company Name": "SHREYA LIFE SCIENCES (BIOLIFE)"
-    },
-    {
-        "Product Name": "AMLOZ 3D TAB",
-        "Pack": "10TAB",
-        "Company Name": "SHREYA LIFE SCIENCES (BIOLIFE)"
-    },
-    {
-        "Product Name": "AMLOZ 5MG TAB",
-        "Pack": "30 TAB",
-        "Company Name": "SHREYA LIFE SCIENCES (BIOLIFE)"
-    },
-    {
-        "Product Name": "AMLOZ AT 25MG TAB",
-        "Pack": "14 TAB",
-        "Company Name": "SHREYA LIFE SCIENCES (BIOLIFE)"
-    },
-    {
         "Product Name": "AMLOZ AT 50MG TAB",
         "Pack": "14 TAB",
-        "Company Name": "SHREYA LIFE SCIENCES (BIOLIFE)"
-    },
-    {
-        "Product Name": "AMLOZ L TAB 10`S",
-        "Pack": "10 TAB",
-        "Company Name": "SHREYA LIFE SCIENCES (BIOLIFE)"
-    },
-    {
-        "Product Name": "AMLOZ TS TAB 10`S",
-        "Pack": "TAB",
-        "Company Name": "SHREYA LIFE SCIENCES (BIOLIFE)"
-    },
-    {
-        "Product Name": "ASPISOL 150MG TAB",
-        "Pack": "30 TAB",
-        "Company Name": "SHREYA LIFE SCIENCES (BIOLIFE)"
-    },
-    {
-        "Product Name": "ASPISOL 75MG TAB",
-        "Pack": "30 TAB",
         "Company Name": "SHREYA LIFE SCIENCES (BIOLIFE)"
     },
     {
@@ -104468,6 +105048,16 @@ const navkarMedicineData = [
         "Product Name": "MINICYCLINE CAP",
         "Pack": "10 TAB",
         "Company Name": "SHREYA LIFE SCIENCES (BIOLIFE)"
+    },
+    {
+        "Product Name": "AMLOVAS AT 25 TAB",
+        "Pack": "15 TAB",
+        "Company Name": "SHREYA LIFE SCIENCES PVT. LTD."
+    },
+    {
+        "Product Name": "AMLOVAS AT 50 TAB",
+        "Pack": "15 TAB",
+        "Company Name": "SHREYA LIFE SCIENCES PVT. LTD."
     },
     {
         "Product Name": "AZITAZ 500 TAB",
@@ -104490,13 +105080,8 @@ const navkarMedicineData = [
         "Company Name": "SHREYA LIFE SCIENCES PVT. LTD."
     },
     {
-        "Product Name": "GLYCIFIT 1000 TAB",
-        "Pack": "10TAB",
-        "Company Name": "SHREYA LIFE SCIENCES PVT. LTD."
-    },
-    {
-        "Product Name": "GLYCIFIT 500 TAB",
-        "Pack": "10TAB",
+        "Product Name": "LULISPRD CREAM 20G",
+        "Pack": "20G",
         "Company Name": "SHREYA LIFE SCIENCES PVT. LTD."
     },
     {
@@ -105125,6 +105710,11 @@ const navkarMedicineData = [
         "Company Name": "SOL DERMA CURA DIVISION"
     },
     {
+        "Product Name": "GLYMAX SOAP 125GM",
+        "Pack": "125GM",
+        "Company Name": "SOL DERMA CURA DIVISION"
+    },
+    {
         "Product Name": "KOZISOL FACE WASH 100 ML",
         "Pack": "100 ML",
         "Company Name": "SOL DERMA CURA DIVISION"
@@ -105213,6 +105803,71 @@ const navkarMedicineData = [
         "Product Name": "X SCAR GEL 15 GM",
         "Pack": "15 GM",
         "Company Name": "SOL DERMA CURA DIVISION"
+    },
+    {
+        "Product Name": "ACECLER SP TAB",
+        "Pack": "10TAB",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "ASCOLIV Z CAP",
+        "Pack": "10CAP",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "BILASOL M TAB",
+        "Pack": "10TAB",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "GERMIFAST DS CAP",
+        "Pack": "10CAP",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "INVICEF 200 TAB",
+        "Pack": "10TAB",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "KUFCIP DX SYRUP",
+        "Pack": "100ML",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "KUFCIP X SYRUP",
+        "Pack": "100ML",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "OXYCURE 625 TAB",
+        "Pack": "10TAB",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "PANTOCORE 40 TAB",
+        "Pack": "10TAB",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "PANTOCORE DSR CAP",
+        "Pack": "10CAP",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "RABIEE DSR CAP",
+        "Pack": "10CAP",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "TAXIMED 200 TAB",
+        "Pack": "1TAB",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
+    },
+    {
+        "Product Name": "V CAL CAP",
+        "Pack": "10CAP",
+        "Company Name": "SOL INVICTUS LABORATORIES PVT LTD."
     },
     {
         "Product Name": "NSOCAL-D3 TAB",
@@ -105945,6 +106600,11 @@ const navkarMedicineData = [
         "Company Name": "SUN PHARMA (AVIOR)"
     },
     {
+        "Product Name": "GIMLIAND 5G SACHET",
+        "Pack": "5G",
+        "Company Name": "SUN PHARMA (AVIOR)"
+    },
+    {
         "Product Name": "IROVEL 150MG TAB",
         "Pack": "TAB",
         "Company Name": "SUN PHARMA (AVIOR)"
@@ -106220,6 +106880,11 @@ const navkarMedicineData = [
         "Company Name": "SUN PHARMA (INCA LIFE SCIENCE)"
     },
     {
+        "Product Name": "RELUEASE TAB",
+        "Pack": "10TAB",
+        "Company Name": "SUN PHARMA (INCA LIFE SCIENCE)"
+    },
+    {
         "Product Name": "CAFTA EYE DROPS",
         "Pack": "5ML",
         "Company Name": "SUN PHARMA (MILMET)"
@@ -106480,8 +107145,28 @@ const navkarMedicineData = [
         "Company Name": "SUN PHARMA (RADIANT)"
     },
     {
+        "Product Name": "AB PHYLINE CAP",
+        "Pack": "10CAP",
+        "Company Name": "SUN PHARMA (RESPIRISE)"
+    },
+    {
         "Product Name": "AB PHYLLINE E TAB",
         "Pack": "10TAB",
+        "Company Name": "SUN PHARMA (RESPIRISE)"
+    },
+    {
+        "Product Name": "AB PHYLLINE SR 200MG TAB 10`S",
+        "Pack": "10 TAB",
+        "Company Name": "SUN PHARMA (RESPIRISE)"
+    },
+    {
+        "Product Name": "BESVIL G 100MG CAP",
+        "Pack": "30CAP",
+        "Company Name": "SUN PHARMA (RESPIRISE)"
+    },
+    {
+        "Product Name": "BESVIL G 200MG CAP",
+        "Pack": "30CAP",
         "Company Name": "SUN PHARMA (RESPIRISE)"
     },
     {
@@ -106510,14 +107195,14 @@ const navkarMedicineData = [
         "Company Name": "SUN PHARMA (RESPIRISE)"
     },
     {
-        "Product Name": "BESVIL G 100MG CAP",
-        "Pack": "30CAP",
-        "Company Name": "SUN PHARMA (SENORA)"
+        "Product Name": "NINTENA 100 TAB",
+        "Pack": "10'S",
+        "Company Name": "SUN PHARMA (RESPIRISE)"
     },
     {
-        "Product Name": "BESVIL G 200MG CAP",
-        "Pack": "30CAP",
-        "Company Name": "SUN PHARMA (SENORA)"
+        "Product Name": "NINTENA 150 TAB",
+        "Pack": "10'S",
+        "Company Name": "SUN PHARMA (RESPIRISE)"
     },
     {
         "Product Name": "EGOLIX  200MG TAB",
@@ -107620,16 +108305,6 @@ const navkarMedicineData = [
         "Company Name": "SUN PHARMA (SYNERGY)"
     },
     {
-        "Product Name": "AB PHYLINE CAP",
-        "Pack": "10CAP",
-        "Company Name": "SUN PHARMA BHIWANDI FAST MOVING"
-    },
-    {
-        "Product Name": "AB PHYLLINE SR 200MG TAB 10`S",
-        "Pack": "10 TAB",
-        "Company Name": "SUN PHARMA BHIWANDI FAST MOVING"
-    },
-    {
         "Product Name": "ACAMPROL TAB 6``S",
         "Pack": "TAB",
         "Company Name": "SUN PHARMA BHIWANDI FAST MOVING"
@@ -108140,7 +108815,7 @@ const navkarMedicineData = [
         "Company Name": "SUN PHARMA BHIWANDI FAST MOVING"
     },
     {
-        "Product Name": "ISITE AF TAB",
+        "Product Name": "ISITE [AF] TAB",
         "Pack": "10 TAB",
         "Company Name": "SUN PHARMA BHIWANDI FAST MOVING"
     },
@@ -108592,16 +109267,6 @@ const navkarMedicineData = [
     {
         "Product Name": "NEXITO PLUS TAB",
         "Pack": "15TAB",
-        "Company Name": "LEVIPIL XR 500MG TAB"
-    },
-    {
-        "Product Name": "NINTENA 100 TAB",
-        "Pack": "10'S",
-        "Company Name": "LEVIPIL XR 500MG TAB"
-    },
-    {
-        "Product Name": "NINTENA 150 TAB",
-        "Pack": "10'S",
         "Company Name": "LEVIPIL XR 500MG TAB"
     },
     {
@@ -109191,7 +109856,7 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "SUSTEN 100MG INJ",
-        "Pack": "1ML",
+        "Pack": "1 ML",
         "Company Name": "OXETOL 450 TAB"
     },
     {
@@ -109621,7 +110286,7 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "MINOZ 100MG TAB",
-        "Pack": "TAB",
+        "Pack": "10TAB",
         "Company Name": "DAPEFY 10 MG TAB"
     },
     {
@@ -111870,7 +112535,7 @@ const navkarMedicineData = [
         "Company Name": "TOPISAL 6% LOTION"
     },
     {
-        "Product Name": "TOPISAL 6% OINT",
+        "Product Name": "TOPISAL 6% OINT .",
         "Pack": "30GM",
         "Company Name": "TOPISAL 6% LOTION"
     },
@@ -113030,7 +113695,7 @@ const navkarMedicineData = [
         "Company Name": "TORRENT PHARMA (AZUCA)"
     },
     {
-        "Product Name": "AZULIX MF FORTE 2 TA",
+        "Product Name": "AZULIX MF FORTE 2 TAB",
         "Pack": "15 TAB",
         "Company Name": "TORRENT PHARMA (AZUCA)"
     },
@@ -113885,12 +114550,12 @@ const navkarMedicineData = [
         "Company Name": "TORRENT PHARMA (CV-LIFE)"
     },
     {
-        "Product Name": "APIXATOR 2.5 MG TAB",
+        "Product Name": "APIXATOR 2.5 TAB",
         "Pack": "10 TAB",
         "Company Name": "TORRENT PHARMA (DELTA)"
     },
     {
-        "Product Name": "APIXATOR 5 MG TAB",
+        "Product Name": "APIXATOR 5 TAB",
         "Pack": "10 TAB",
         "Company Name": "TORRENT PHARMA (DELTA)"
     },
@@ -114385,13 +115050,13 @@ const navkarMedicineData = [
         "Company Name": "TORRENT PHARMA (MIND)"
     },
     {
-        "Product Name": "ANTIDEP 25MG TAB 10`S",
-        "Pack": "TAB",
+        "Product Name": "ANTIDEP 25MG TAB",
+        "Pack": "10 TAB",
         "Company Name": "TORRENT PHARMA (NEURON)"
     },
     {
-        "Product Name": "ANTIDEP 75MG TAB 10`S",
-        "Pack": "TAB",
+        "Product Name": "ANTIDEP 75MG TAB",
+        "Pack": "10 TAB",
         "Company Name": "TORRENT PHARMA (NEURON)"
     },
     {
@@ -114790,6 +115455,16 @@ const navkarMedicineData = [
         "Company Name": "PRUVICT 1MG TAB"
     },
     {
+        "Product Name": "UPADACOL 15 TAB",
+        "Pack": "10'S",
+        "Company Name": "PRUVICT 1MG TAB"
+    },
+    {
+        "Product Name": "UPADACOL 30 TAB",
+        "Pack": "10TAB",
+        "Company Name": "PRUVICT 1MG TAB"
+    },
+    {
         "Product Name": "UPADACOL 45 TAB",
         "Pack": "10TAB",
         "Company Name": "PRUVICT 1MG TAB"
@@ -115017,6 +115692,16 @@ const navkarMedicineData = [
     {
         "Product Name": "TELSAR AMH 80 TAB",
         "Pack": "TAB",
+        "Company Name": "DILZEM 60MG TAB"
+    },
+    {
+        "Product Name": "TELSAR BISO 2.5 MG TAB",
+        "Pack": "10 TAB",
+        "Company Name": "DILZEM 60MG TAB"
+    },
+    {
+        "Product Name": "TELSAR BISO 5 MG TAB",
+        "Pack": "10 TAB",
         "Company Name": "DILZEM 60MG TAB"
     },
     {
@@ -115480,6 +116165,11 @@ const navkarMedicineData = [
         "Company Name": "TORRENT PHARMA (QUANTA)"
     },
     {
+        "Product Name": "SEMBOLIC INJ 5MG/1ML",
+        "Pack": "1ML",
+        "Company Name": "TORRENT PHARMA (QUANTA)"
+    },
+    {
         "Product Name": "TELDAY [AM] TAB",
         "Pack": "15 TAB",
         "Company Name": "TORRENT PHARMA (QUANTA)"
@@ -115707,11 +116397,6 @@ const navkarMedicineData = [
     {
         "Product Name": "TRACNIL SF TAB+",
         "Pack": "10TAB",
-        "Company Name": "TORRENT PHARMA (SPARSH)"
-    },
-    {
-        "Product Name": "UPADACOL 15 TAB",
-        "Pack": "10'S",
         "Company Name": "TORRENT PHARMA (SPARSH)"
     },
     {
@@ -116300,8 +116985,13 @@ const navkarMedicineData = [
         "Company Name": "TORRENT PHARMA (VISTA)"
     },
     {
-        "Product Name": "SITAXA GM IR 50/2/500 TAB",
-        "Pack": "10TAB",
+        "Product Name": "SPORLAC ART 1",
+        "Pack": "10CAP",
+        "Company Name": "TORRENT PHARMA (VISTA)"
+    },
+    {
+        "Product Name": "SPORLAC DG TAB",
+        "Pack": "10 TAB",
         "Company Name": "TORRENT PHARMA (VISTA)"
     },
     {
@@ -117380,6 +118070,11 @@ const navkarMedicineData = [
         "Company Name": "TORRENT PHARMACEUTICALS LTD"
     },
     {
+        "Product Name": "SEMBOLIC INJ 5/1ML REUSABLE PEN",
+        "Pack": "1ML",
+        "Company Name": "TORRENT PHARMACEUTICALS LTD"
+    },
+    {
         "Product Name": "SITAXA GM IR 50/1/1000 TAB",
         "Pack": "TAB",
         "Company Name": "TORRENT PHARMACEUTICALS LTD"
@@ -117392,6 +118087,11 @@ const navkarMedicineData = [
     {
         "Product Name": "SITAXA GM IR 50/2/1000 TAB",
         "Pack": "TAB",
+        "Company Name": "TORRENT PHARMACEUTICALS LTD"
+    },
+    {
+        "Product Name": "SITAXA GM IR 50/2/500 TAB",
+        "Pack": "10TAB",
         "Company Name": "TORRENT PHARMACEUTICALS LTD"
     },
     {
@@ -117432,16 +118132,6 @@ const navkarMedicineData = [
     {
         "Product Name": "TELSAR AM 80 TAB",
         "Pack": "10'S",
-        "Company Name": "TORRENT PHARMACEUTICALS LTD"
-    },
-    {
-        "Product Name": "TELSAR BISO 2.5 MG TAB",
-        "Pack": "10 TAB",
-        "Company Name": "TORRENT PHARMACEUTICALS LTD"
-    },
-    {
-        "Product Name": "TELSAR BISO 5 MG TAB",
-        "Pack": "10 TAB",
         "Company Name": "TORRENT PHARMACEUTICALS LTD"
     },
     {
@@ -117522,11 +118212,6 @@ const navkarMedicineData = [
     {
         "Product Name": "UNIENZYME MPS TAB",
         "Pack": "15 TAB",
-        "Company Name": "TORRENT PHARMACEUTICALS LTD"
-    },
-    {
-        "Product Name": "UPADACOL 30 TAB",
-        "Pack": "10TAB",
         "Company Name": "TORRENT PHARMACEUTICALS LTD"
     },
     {
@@ -118400,12 +119085,12 @@ const navkarMedicineData = [
         "Company Name": "UNICHEM LAB (VITUS)"
     },
     {
-        "Product Name": "ESOCOAT 40 TAB",
+        "Product Name": "ESOCOAT [D] TAB",
         "Pack": "10TAB",
         "Company Name": "UNIDS HEALTHCARE PVT LTD"
     },
     {
-        "Product Name": "ESOCOAT D TAB",
+        "Product Name": "ESOCOAT 40 TAB",
         "Pack": "10TAB",
         "Company Name": "UNIDS HEALTHCARE PVT LTD"
     },
@@ -118525,7 +119210,7 @@ const navkarMedicineData = [
         "Company Name": "UNIVERSAL MEDICARE (CHC/OTC)"
     },
     {
-        "Product Name": "E COD MG CAP",
+        "Product Name": "E COD PLUS CAP",
         "Pack": "10 CAP",
         "Company Name": "UNIVERSAL MEDICARE (CHC/OTC)"
     },
@@ -118535,8 +119220,8 @@ const navkarMedicineData = [
         "Company Name": "UNIVERSAL MEDICARE (CHC/OTC)"
     },
     {
-        "Product Name": "ECOD PLUS 15'S",
-        "Pack": "15 TAB",
+        "Product Name": "ECOD PLUS TAB",
+        "Pack": "30 TAB",
         "Company Name": "UNIVERSAL MEDICARE (CHC/OTC)"
     },
     {
@@ -118552,6 +119237,11 @@ const navkarMedicineData = [
     {
         "Product Name": "MEGA FREEFLEX Q TAB",
         "Pack": "10TAB",
+        "Company Name": "UNIVERSAL MEDICARE (CHC/OTC)"
+    },
+    {
+        "Product Name": "MEGA FREEFLEX TAB",
+        "Pack": "TAB",
         "Company Name": "UNIVERSAL MEDICARE (CHC/OTC)"
     },
     {
@@ -120770,6 +121460,11 @@ const navkarMedicineData = [
         "Company Name": "VERSE LIFESCIENCES"
     },
     {
+        "Product Name": "HUMIGLIM M1 SITA 50/1000 1",
+        "Pack": "10TAB",
+        "Company Name": "VERSE LIFESCIENCES"
+    },
+    {
         "Product Name": "HUMIGLIM M1 SITA 500/50 TAB",
         "Pack": "10TAB",
         "Company Name": "VERSE LIFESCIENCES"
@@ -120777,6 +121472,11 @@ const navkarMedicineData = [
     {
         "Product Name": "HUMIGLIM M1 TAB",
         "Pack": "15TAB",
+        "Company Name": "VERSE LIFESCIENCES"
+    },
+    {
+        "Product Name": "HUMIGLIM M2 SITA 50/1000 1",
+        "Pack": "10TAB",
         "Company Name": "VERSE LIFESCIENCES"
     },
     {
@@ -121015,9 +121715,29 @@ const navkarMedicineData = [
         "Company Name": "VETLANDA HEALTHCARE PVT LTD"
     },
     {
+        "Product Name": "AVPEX-P TAB",
+        "Pack": "10TAB",
+        "Company Name": "VGS HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "FERRIPEX TAB",
+        "Pack": "10TAB",
+        "Company Name": "VGS HEALTHCARE PVT LTD"
+    },
+    {
+        "Product Name": "RABIFLIK DSR TAB",
+        "Pack": "10TAB",
+        "Company Name": "VGS HEALTHCARE PVT LTD"
+    },
+    {
         "Product Name": "VICCO NARAYANI CREAM 30GM",
         "Pack": "30GM",
         "Company Name": "VICCO LABORATORIES"
+    },
+    {
+        "Product Name": "BCALVIC [XT] TAB",
+        "Pack": "15 TAB",
+        "Company Name": "VICTORY GLOBAL CARE PVT LTD"
     },
     {
         "Product Name": "BIG QH 300 TAB",
@@ -121380,6 +122100,11 @@ const navkarMedicineData = [
         "Company Name": "WALLACE PHARMA (LIFESTYLE)"
     },
     {
+        "Product Name": "LUBRIJOINT OD TAB 30`S",
+        "Pack": "30`S",
+        "Company Name": "WALLACE PHARMA (LIFESTYLE)"
+    },
+    {
         "Product Name": "OXCQ 400MG TAB",
         "Pack": "10'TAB",
         "Company Name": "WALLACE PHARMA (LIFESTYLE)"
@@ -121535,6 +122260,11 @@ const navkarMedicineData = [
         "Company Name": "WALLACE PHARMA (PHARMA)"
     },
     {
+        "Product Name": "PERSOL AC 2.5% GEL 30GM",
+        "Pack": "30GM",
+        "Company Name": "WALLACE PHARMA (RIVELA)"
+    },
+    {
         "Product Name": "PERSOL AC 5% GEL 30GM",
         "Pack": "30GM",
         "Company Name": "WALLACE PHARMA (RIVELA)"
@@ -121557,6 +122287,11 @@ const navkarMedicineData = [
     {
         "Product Name": "FUSIWAL OINT 5GM",
         "Pack": "5GM",
+        "Company Name": "WALLACE PHARMACEUTICALS LTD"
+    },
+    {
+        "Product Name": "LUBRIJOINT PLUS TAB 60`S",
+        "Pack": "60`S",
         "Company Name": "WALLACE PHARMACEUTICALS LTD"
     },
     {
@@ -122550,6 +123285,11 @@ const navkarMedicineData = [
         "Company Name": "WIN MEDICARE (THERAPEUTICS)"
     },
     {
+        "Product Name": "NABAL CHOCOLATE",
+        "Pack": "400GM",
+        "Company Name": "WIN MEDICARE (THERAPEUTICS)"
+    },
+    {
         "Product Name": "NUSOWIN ADULT POW CHOC",
         "Pack": "200 GM",
         "Company Name": "WIN MEDICARE (THERAPEUTICS)"
@@ -122652,6 +123392,11 @@ const navkarMedicineData = [
     {
         "Product Name": "GROVIVA CHOCH 1KG",
         "Pack": "1KG",
+        "Company Name": "WIN MEDICARE SIGNUTRA"
+    },
+    {
+        "Product Name": "GROVIVA GG VANILA 7*(1.5GM)",
+        "Pack": "1.5GM",
         "Company Name": "WIN MEDICARE SIGNUTRA"
     },
     {
@@ -123440,6 +124185,11 @@ const navkarMedicineData = [
         "Company Name": "ZOETIS SANV (VET)"
     },
     {
+        "Product Name": "COSFEN CREAM",
+        "Pack": "30GM",
+        "Company Name": "ZORVIA HEALTHCARE (FORCE 1)"
+    },
+    {
         "Product Name": "COSKLOT 250 TAB",
         "Pack": "10TAB",
         "Company Name": "ZORVIA HEALTHCARE (FORCE 1)"
@@ -123585,6 +124335,11 @@ const navkarMedicineData = [
         "Company Name": "ZORVIA HEALTHCARE (FORCE 1)"
     },
     {
+        "Product Name": "JECTOCOS LIPO SUSPENSION",
+        "Pack": "150ML",
+        "Company Name": "ZORVIA HEALTHCARE (FORCE 1)"
+    },
+    {
         "Product Name": "JECTOCOS LIPO TAB",
         "Pack": "TAB",
         "Company Name": "ZORVIA HEALTHCARE (FORCE 1)"
@@ -123645,6 +124400,11 @@ const navkarMedicineData = [
         "Company Name": "ZORVIA HEALTHCARE (FORCE 1)"
     },
     {
+        "Product Name": "PREGTAL CAP",
+        "Pack": "15CAP",
+        "Company Name": "ZORVIA HEALTHCARE (FORCE 1)"
+    },
+    {
         "Product Name": "PROLOP INJ",
         "Pack": "INJ",
         "Company Name": "ZORVIA HEALTHCARE (FORCE 1)"
@@ -123682,6 +124442,11 @@ const navkarMedicineData = [
     {
         "Product Name": "SOFITOL LIQUID (SF) 200ML",
         "Pack": "200ML",
+        "Company Name": "ZORVIA HEALTHCARE (FORCE 1)"
+    },
+    {
+        "Product Name": "THINLA 5K INJ",
+        "Pack": "1VIAL",
         "Company Name": "ZORVIA HEALTHCARE (FORCE 1)"
     },
     {
@@ -123816,6 +124581,11 @@ const navkarMedicineData = [
     },
     {
         "Product Name": "FORZEROL BUD 0.5MG RESPULES",
+        "Pack": "5*2ML",
+        "Company Name": "ZORVIA HEALTHCARE (FORCE 2)"
+    },
+    {
+        "Product Name": "FORZEROL BUD 1MG RESPULES",
         "Pack": "5*2ML",
         "Company Name": "ZORVIA HEALTHCARE (FORCE 2)"
     },
@@ -123960,6 +124730,11 @@ const navkarMedicineData = [
         "Company Name": "ZORVIA HEALTHCARE (FORCE 2)"
     },
     {
+        "Product Name": "ZORVIHALER TAB",
+        "Pack": "10TAB",
+        "Company Name": "ZORVIA HEALTHCARE (FORCE 2)"
+    },
+    {
         "Product Name": "ZORVIN 0.31 MG RESPULES",
         "Pack": "5*2.5ML",
         "Company Name": "ZORVIA HEALTHCARE (FORCE 2)"
@@ -123992,6 +124767,11 @@ const navkarMedicineData = [
     {
         "Product Name": "CELRIM TZ 1.125G INJ",
         "Pack": "VIAL",
+        "Company Name": "ZORVIA HEALTHCARE LTD (ZORVI 3)"
+    },
+    {
+        "Product Name": "COSFEN CAP",
+        "Pack": "2 CAP",
         "Company Name": "ZORVIA HEALTHCARE LTD (ZORVI 3)"
     },
     {
@@ -124622,6 +125402,11 @@ const navkarMedicineData = [
     {
         "Product Name": "MONTEFEX TAB",
         "Pack": "10 TAB",
+        "Company Name": "ZUVENTUS (FLORINA DIV )"
+    },
+    {
+        "Product Name": "NETROMAX 150 INJ",
+        "Pack": "1ML",
         "Company Name": "ZUVENTUS (FLORINA DIV )"
     },
     {
@@ -126660,11 +127445,6 @@ const navkarMedicineData = [
         "Company Name": "RAMITORVA CAP"
     },
     {
-        "Product Name": "MIFEGEST KIY",
-        "Pack": "KIT",
-        "Company Name": "ZYDUS PHARMA (CND)"
-    },
-    {
         "Product Name": "NASOCLEAR COUGHGO 2D+1N 10ML",
         "Pack": "10ML",
         "Company Name": "ZYDUS PHARMA (CND)"
@@ -126762,6 +127542,11 @@ const navkarMedicineData = [
     {
         "Product Name": "SITAGLYN M 50/500 TAB",
         "Pack": "10 TAB",
+        "Company Name": "ZYDUS PHARMA (DISCOVERY)"
+    },
+    {
+        "Product Name": "SUGAMET MC 500MG TAB",
+        "Pack": "TAB",
         "Company Name": "ZYDUS PHARMA (DISCOVERY)"
     },
     {
@@ -126870,7 +127655,12 @@ const navkarMedicineData = [
         "Company Name": "ZYDUS PHARMA (MEDICA)"
     },
     {
-        "Product Name": "ALTERME INJ PEN",
+        "Product Name": "ALTERME 5MG INJ",
+        "Pack": "1ML",
+        "Company Name": "ZYDUS PHARMA (NUTRIVA)MAHAVIR"
+    },
+    {
+        "Product Name": "ALTERME PEN",
         "Pack": "3ML",
         "Company Name": "ZYDUS PHARMA (NUTRIVA)MAHAVIR"
     },
@@ -127422,6 +128212,11 @@ const navkarMedicineData = [
     {
         "Product Name": "NUPATCH 200MG PATCH 1`S",
         "Pack": "1`S",
+        "Company Name": "ZYDUS PHARMACEUTICALS LTD ACD"
+    },
+    {
+        "Product Name": "OCID RAFT SF SUSP",
+        "Pack": "200ML",
         "Company Name": "ZYDUS PHARMACEUTICALS LTD ACD"
     },
     {

@@ -425,13 +425,18 @@ const productData = [
         "Company Name": "AJANTA PHARMA LTD"
     },
     {
-        "Product Name": "BESIFLAM SUSP",
-        "Pack": "60ML",
+        "Product Name": "ATORSTIN CV 10 CAP",
+        "Pack": "10CAP",
         "Company Name": "AJANTA PHARMA LTD"
     },
     {
-        "Product Name": "BESIFLAM TABS (IBU+PARA)",
-        "Pack": "1X15T",
+        "Product Name": "ATORSTIN CV 20 CAP",
+        "Pack": "10CAP",
+        "Company Name": "AJANTA PHARMA LTD"
+    },
+    {
+        "Product Name": "BESIFLAM SUSP",
+        "Pack": "60ML",
         "Company Name": "AJANTA PHARMA LTD"
     },
     {
@@ -442,6 +447,11 @@ const productData = [
     {
         "Product Name": "BILATOP M SUSP",
         "Pack": "60ML",
+        "Company Name": "AJANTA PHARMA LTD"
+    },
+    {
+        "Product Name": "CINAFREE PLUS TAB",
+        "Pack": "10TAB",
         "Company Name": "AJANTA PHARMA LTD"
     },
     {
@@ -500,11 +510,6 @@ const productData = [
         "Company Name": "AJANTA PHARMA LTD"
     },
     {
-        "Product Name": "ECHINORM GRANULES",
-        "Pack": "1GM",
-        "Company Name": "AJANTA PHARMA LTD"
-    },
-    {
         "Product Name": "EVIDIA-10 TAB",
         "Pack": "10TAB",
         "Company Name": "AJANTA PHARMA LTD"
@@ -512,6 +517,11 @@ const productData = [
     {
         "Product Name": "EVIDIA-M 500 TAB",
         "Pack": "10TAB",
+        "Company Name": "AJANTA PHARMA LTD"
+    },
+    {
+        "Product Name": "GENIBONE SYRUP",
+        "Pack": "200ML",
         "Company Name": "AJANTA PHARMA LTD"
     },
     {
@@ -572,11 +582,6 @@ const productData = [
     {
         "Product Name": "MELACARE SOFT LOTION 100ML",
         "Pack": "1X100ML",
-        "Company Name": "AJANTA PHARMA LTD"
-    },
-    {
-        "Product Name": "MUGARD DG GEL",
-        "Pack": "20GM",
         "Company Name": "AJANTA PHARMA LTD"
     },
     {
@@ -725,11 +730,6 @@ const productData = [
         "Company Name": "AJANTA PHARMA LTD"
     },
     {
-        "Product Name": "VONOZAN 20MG TAB",
-        "Pack": "10TAB",
-        "Company Name": "AJANTA PHARMA LTD"
-    },
-    {
         "Product Name": "AJALINCTUS DX SYP",
         "Pack": "100ML",
         "Company Name": "AJANTA PHARMA LTD GENCARE"
@@ -750,6 +750,16 @@ const productData = [
         "Company Name": "AJANTA PHARMA LTD GENCARE"
     },
     {
+        "Product Name": "BESIFLAM TABS (IBU+PARA)",
+        "Pack": "1X15T",
+        "Company Name": "AJANTA PHARMA LTD GENCARE"
+    },
+    {
+        "Product Name": "ECHINORM GRANULES",
+        "Pack": "1GM",
+        "Company Name": "AJANTA PHARMA LTD GENCARE"
+    },
+    {
         "Product Name": "FOLIVIA TAB 5MG",
         "Pack": "30TAB",
         "Company Name": "AJANTA PHARMA LTD GENCARE"
@@ -757,6 +767,11 @@ const productData = [
     {
         "Product Name": "JUNIOR APLANSO TAB 15MG",
         "Pack": "15TAB",
+        "Company Name": "AJANTA PHARMA LTD GENCARE"
+    },
+    {
+        "Product Name": "MUGARD DG GEL",
+        "Pack": "20GM",
         "Company Name": "AJANTA PHARMA LTD GENCARE"
     },
     {
@@ -782,6 +797,11 @@ const productData = [
     {
         "Product Name": "PALOMBA P CAPS",
         "Pack": "10CAP",
+        "Company Name": "AJANTA PHARMA LTD GENCARE"
+    },
+    {
+        "Product Name": "VONOZAN 20MG TAB",
+        "Pack": "10TAB",
         "Company Name": "AJANTA PHARMA LTD GENCARE"
     },
     {
@@ -1720,6 +1740,11 @@ const productData = [
         "Company Name": "ALKEM"
     },
     {
+        "Product Name": "PLAYGARD MORE PLAY+ ULTRA THIN 3PCS",
+        "Pack": "3PCS",
+        "Company Name": "ALKEM"
+    },
+    {
         "Product Name": "POWERFLAM INJECTION",
         "Pack": "INJ",
         "Company Name": "ALKEM"
@@ -2240,6 +2265,11 @@ const productData = [
         "Company Name": "AMERICAN REMEDIES HEALTHCARE PVT.LTD."
     },
     {
+        "Product Name": "HPDOL-5MG TABS",
+        "Pack": "1X10T",
+        "Company Name": "AMERICAN REMEDIES HEALTHCARE PVT.LTD."
+    },
+    {
         "Product Name": "KCL INJ 10ML",
         "Pack": "10 ML",
         "Company Name": "AMERICAN REMEDIES HEALTHCARE PVT.LTD."
@@ -2510,11 +2540,6 @@ const productData = [
         "Company Name": "ARISTO LABORATORIES PVT.LTD."
     },
     {
-        "Product Name": "NIMODOL PLUS TABS (GOLDEN PVC)",
-        "Pack": "1X10T",
-        "Company Name": "ARISTO LABORATORIES PVT.LTD."
-    },
-    {
         "Product Name": "ORIXIME-100 DS 30ML SYP",
         "Pack": "1X30ML",
         "Company Name": "ARISTO LABORATORIES PVT.LTD."
@@ -2548,6 +2573,41 @@ const productData = [
         "Product Name": "RABITOP DSR CAPS",
         "Pack": "1X10C",
         "Company Name": "ARISTO LABORATORIES PVT.LTD."
+    },
+    {
+        "Product Name": "ARISTOGYL SUSP",
+        "Pack": "60ML",
+        "Company Name": "ARISTO LABORATORIES PVT.LTD. (GX2)"
+    },
+    {
+        "Product Name": "ARISTOPOD 100 DRY SYRUP",
+        "Pack": "30ML",
+        "Company Name": "ARISTO LABORATORIES PVT.LTD. (GX2)"
+    },
+    {
+        "Product Name": "ARISTOPOD 200 TAB",
+        "Pack": "10TAB",
+        "Company Name": "ARISTO LABORATORIES PVT.LTD. (GX2)"
+    },
+    {
+        "Product Name": "ARISTOPOD 50 DRY SYRUP",
+        "Pack": "30ML",
+        "Company Name": "ARISTO LABORATORIES PVT.LTD. (GX2)"
+    },
+    {
+        "Product Name": "LINZALIFE 600 TAB",
+        "Pack": "10TAB",
+        "Company Name": "ARISTO LABORATORIES PVT.LTD. (GX2)"
+    },
+    {
+        "Product Name": "NIMODOL PLUS TABS (GOLDEN PVC)",
+        "Pack": "1X10T",
+        "Company Name": "ARISTO LABORATORIES PVT.LTD. (GX2)"
+    },
+    {
+        "Product Name": "SACUGUD 100 TAB",
+        "Pack": "14TAB",
+        "Company Name": "ARISTO LABORATORIES PVT.LTD. (GX2)"
     },
     {
         "Product Name": "AB GAUZE 10016MT",
@@ -6825,6 +6885,11 @@ const productData = [
         "Company Name": "DR.MOREPEN LABORATORIES LTD"
     },
     {
+        "Product Name": "CALCIQUICK 500 TAB",
+        "Pack": "15TAB",
+        "Company Name": "DR.MOREPEN LABORATORIES LTD"
+    },
+    {
         "Product Name": "CALCIQUICK-D3 SACHETS (ORANGE)",
         "Pack": "1X1GM",
         "Company Name": "DR.MOREPEN LABORATORIES LTD"
@@ -7480,8 +7545,8 @@ const productData = [
         "Company Name": "ELDER PHARMACEUTICALS LTD"
     },
     {
-        "Product Name": "BISODER 5MG TABS",
-        "Pack": "1X10T",
+        "Product Name": "BISODER 5MG TAB",
+        "Pack": "1X10TAB",
         "Company Name": "ELDER PHARMACEUTICALS LTD"
     },
     {
@@ -8985,6 +9050,11 @@ const productData = [
         "Company Name": "EUROCARE"
     },
     {
+        "Product Name": "LULICARE CREAM 10GM",
+        "Pack": "10 GM",
+        "Company Name": "EUROCARE"
+    },
+    {
         "Product Name": "LULICARE CREAM 30GM",
         "Pack": "1X30GM",
         "Company Name": "EUROCARE"
@@ -9490,6 +9560,11 @@ const productData = [
         "Company Name": "FLEMINGO PRODUCTS"
     },
     {
+        "Product Name": "FLA KNEE STABILIZER MEDIUM",
+        "Pack": "PC",
+        "Company Name": "FLEMINGO PRODUCTS"
+    },
+    {
         "Product Name": "FLA KNEE STABLSR",
         "Pack": "1",
         "Company Name": "FLEMINGO PRODUCTS"
@@ -9795,7 +9870,7 @@ const productData = [
         "Company Name": "GEN"
     },
     {
-        "Product Name": "PEN STOCK FOR FREE",
+        "Product Name": "PEN STOCK FOR FREE1",
         "Pack": "-",
         "Company Name": "GENECA NATURALS"
     },
@@ -10022,6 +10097,11 @@ const productData = [
     {
         "Product Name": "EVEE 400MG CAPS",
         "Pack": "1X10C",
+        "Company Name": "GENERAL COMPANIES"
+    },
+    {
+        "Product Name": "EYERICOOL EYE DROP",
+        "Pack": "10ML",
         "Company Name": "GENERAL COMPANIES"
     },
     {
@@ -10267,16 +10347,6 @@ const productData = [
     {
         "Product Name": "UTL BOOKLET",
         "Pack": "-",
-        "Company Name": "GENERAL COMPANIES"
-    },
-    {
-        "Product Name": "V L COLD RUB",
-        "Pack": "1X10GM",
-        "Company Name": "GENERAL COMPANIES"
-    },
-    {
-        "Product Name": "V L.COLD RUB",
-        "Pack": "1X5GM",
         "Company Name": "GENERAL COMPANIES"
     },
     {
@@ -10870,6 +10940,11 @@ const productData = [
         "Company Name": "HEALING PHARMA"
     },
     {
+        "Product Name": "ANGEDIL 5 TAB",
+        "Pack": "30TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
         "Product Name": "ANTIOXIDANT CAP",
         "Pack": "30CAP",
         "Company Name": "HEALING PHARMA"
@@ -11025,6 +11100,11 @@ const productData = [
         "Company Name": "HEALING PHARMA"
     },
     {
+        "Product Name": "BENZO AD 2.5 GEL",
+        "Pack": "15GM",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
         "Product Name": "BETABLOCK XL 25 TAB",
         "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
@@ -11047,6 +11127,11 @@ const productData = [
     {
         "Product Name": "BILASTIHEAL M TAB",
         "Pack": "1X10TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
+        "Product Name": "BISOCOR T 2.5/40 TAB",
+        "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
     },
     {
@@ -11585,12 +11670,22 @@ const productData = [
         "Company Name": "HEALING PHARMA"
     },
     {
+        "Product Name": "EMPASMART 10 TAB",
+        "Pack": "10TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
         "Product Name": "EMPASMART LINA 10/5 TAB",
         "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
     },
     {
         "Product Name": "EMPASMART-LINA 25/5 TAB",
+        "Pack": "10TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
+        "Product Name": "EMPASMART-MET 12.5/500 TAB",
         "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
     },
@@ -11722,6 +11817,11 @@ const productData = [
     {
         "Product Name": "FLUCONAZ-200 TAB",
         "Pack": "1X4TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
+        "Product Name": "FLUPEXOL M TAB",
+        "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
     },
     {
@@ -12265,6 +12365,11 @@ const productData = [
         "Company Name": "HEALING PHARMA"
     },
     {
+        "Product Name": "HEALTROXIN 150MCG",
+        "Pack": "1X120TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
         "Product Name": "HEALTROXIN 25 MCG",
         "Pack": "120TAB",
         "Company Name": "HEALING PHARMA"
@@ -12410,12 +12515,12 @@ const productData = [
         "Company Name": "HEALING PHARMA"
     },
     {
-        "Product Name": "HPDOL-5MG TABS",
-        "Pack": "1X10T",
+        "Product Name": "HQCHEAL 200 TAB",
+        "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
     },
     {
-        "Product Name": "HQCHEAL 200 TAB",
+        "Product Name": "HQCHEAL 400 TAB",
         "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
     },
@@ -12447,6 +12552,11 @@ const productData = [
     {
         "Product Name": "IMELIN 500 TAB",
         "Pack": "10TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
+        "Product Name": "IMMUNOSPORIN 100 CAP",
+        "Pack": "10CAP",
         "Company Name": "HEALING PHARMA"
     },
     {
@@ -12505,6 +12615,11 @@ const productData = [
         "Company Name": "HEALING PHARMA"
     },
     {
+        "Product Name": "LEFUHEAL 10",
+        "Pack": "10TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
         "Product Name": "LEFUHEAL-20",
         "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
@@ -12542,6 +12657,11 @@ const productData = [
     {
         "Product Name": "LIGNOHEAL 2% GEL",
         "Pack": "1X30GM",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
+        "Product Name": "LINASMART M 2.5/500 TAB",
+        "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
     },
     {
@@ -12855,6 +12975,16 @@ const productData = [
         "Company Name": "HEALING PHARMA"
     },
     {
+        "Product Name": "NINBROSIS 100 CAP",
+        "Pack": "10CAP",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
+        "Product Name": "NINBROSIS 150 CAP",
+        "Pack": "10CAP",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
         "Product Name": "NORIFLO-TZ TABS (BUMPER)",
         "Pack": "1X10T",
         "Company Name": "HEALING PHARMA"
@@ -12882,6 +13012,11 @@ const productData = [
     {
         "Product Name": "OFLOHEAL D EYE DROP",
         "Pack": "1X10ML",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
+        "Product Name": "OLANA 10 TAB",
+        "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
     },
     {
@@ -12942,6 +13077,11 @@ const productData = [
     {
         "Product Name": "OVER ALL TAB",
         "Pack": "1X21TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
+        "Product Name": "OXANTRA 300 TAB",
+        "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
     },
     {
@@ -13215,6 +13355,11 @@ const productData = [
         "Company Name": "HEALING PHARMA"
     },
     {
+        "Product Name": "RIVASMART 2.5 TAB",
+        "Pack": "14TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
         "Product Name": "RIVASMART-10",
         "Pack": "1X14TAB",
         "Company Name": "HEALING PHARMA"
@@ -13326,6 +13471,16 @@ const productData = [
     },
     {
         "Product Name": "SITASMART DAPA 50/10TAB",
+        "Pack": "10TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
+        "Product Name": "SITASMART GM 2 TAB",
+        "Pack": "10TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
+        "Product Name": "SITASMART GM 501 TAB",
         "Pack": "10TAB",
         "Company Name": "HEALING PHARMA"
     },
@@ -13645,6 +13800,11 @@ const productData = [
         "Company Name": "HEALING PHARMA"
     },
     {
+        "Product Name": "VORIPRO 200 TAB",
+        "Pack": "4TAB",
+        "Company Name": "HEALING PHARMA"
+    },
+    {
         "Product Name": "X HEAL CALLYSOFT LOTION",
         "Pack": "100ML",
         "Company Name": "HEALING PHARMA"
@@ -13792,6 +13952,11 @@ const productData = [
     {
         "Product Name": "HEALING COUGH & COLD TABS",
         "Pack": "1X10T",
+        "Company Name": "HEALING PHARMA MALAMAL"
+    },
+    {
+        "Product Name": "HEALING MAGNETIC BORAD GAME",
+        "Pack": "1PC",
         "Company Name": "HEALING PHARMA MALAMAL"
     },
     {
@@ -14526,7 +14691,7 @@ const productData = [
     },
     {
         "Product Name": "D-PROTITAS 220GM POWDER",
-        "Pack": "1X200GM",
+        "Pack": "220GM",
         "Company Name": "INTAS"
     },
     {
@@ -15425,6 +15590,11 @@ const productData = [
         "Company Name": "JOHNLEE PHARMACEUTICALS"
     },
     {
+        "Product Name": "TORSIMID 20 TAB",
+        "Pack": "10TAB",
+        "Company Name": "JOHNLEE PHARMACEUTICALS"
+    },
+    {
         "Product Name": "TORSIMID S 20/50 TAB",
         "Pack": "10 TAB",
         "Company Name": "JOHNLEE PHARMACEUTICALS"
@@ -15457,6 +15627,11 @@ const productData = [
     {
         "Product Name": "VILDALIP-50 TAB",
         "Pack": "15TAB",
+        "Company Name": "JOHNLEE PHARMACEUTICALS"
+    },
+    {
+        "Product Name": "VOKEM 0.2 (BL) TAB",
+        "Pack": "10TAB",
         "Company Name": "JOHNLEE PHARMACEUTICALS"
     },
     {
@@ -16170,7 +16345,12 @@ const productData = [
         "Company Name": "LABORATE AQUA LAB"
     },
     {
-        "Product Name": "AQ-OF EYE DROP",
+        "Product Name": "AQMOX-D EYE DROP",
+        "Pack": "10ML",
+        "Company Name": "LABORATE AQUA LAB"
+    },
+    {
+        "Product Name": "AQ-OF EYE DROP+",
         "Pack": "10ML",
         "Company Name": "LABORATE AQUA LAB"
     },
@@ -17910,6 +18090,16 @@ const productData = [
         "Company Name": "LABORATE PHARMA"
     },
     {
+        "Product Name": "AIRVEL BLOCK (JASMINE) 75GM",
+        "Pack": "75GM",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "AIRVEL BLOCK (SANDAL)75GM",
+        "Pack": "75GM",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
         "Product Name": "AIRVEL POUCH (BERRY BLOSSOM)",
         "Pack": "10GM",
         "Company Name": "LEEFORD COSMACIA"
@@ -17980,6 +18170,11 @@ const productData = [
         "Company Name": "LEEFORD COSMACIA"
     },
     {
+        "Product Name": "ALITE HAIR REMOVAL CREAM (ROSE) 60GM",
+        "Pack": "60GM",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
         "Product Name": "ALITE HAIR REMOVAL SPRAY",
         "Pack": "200ML",
         "Company Name": "LEEFORD COSMACIA"
@@ -18015,6 +18210,11 @@ const productData = [
         "Company Name": "LEEFORD COSMACIA"
     },
     {
+        "Product Name": "ENSHINE HAIR SERUM",
+        "Pack": "110ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
         "Product Name": "ENSHINE KIDS TOOTHBRUSH",
         "Pack": "1PC",
         "Company Name": "LEEFORD COSMACIA"
@@ -18025,23 +18225,38 @@ const productData = [
         "Company Name": "LEEFORD COSMACIA"
     },
     {
+        "Product Name": "ENSHINE LICE CLEAR SHAMPOO",
+        "Pack": "50ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
         "Product Name": "ENSHINE SENSITIVITY TOOTHPASTE",
         "Pack": "100GM",
         "Company Name": "LEEFORD COSMACIA"
     },
     {
-        "Product Name": "ENSHINE TOOTHPASTE",
-        "Pack": "1X100GM",
+        "Product Name": "ENSHINE TOTAL EXPERT TOOTHPASTE",
+        "Pack": "100GM",
         "Company Name": "LEEFORD COSMACIA"
     },
     {
-        "Product Name": "ENSHINE TOOTHPASTE 50GM",
-        "Pack": "1X50GM",
+        "Product Name": "ENSHINE WHITENING TOOTHPASTE",
+        "Pack": "100GM",
         "Company Name": "LEEFORD COSMACIA"
     },
     {
         "Product Name": "ENSHINE XPERT PROTECTION TOOTHBRUSH",
         "Pack": "1PC",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "FUNTIME CONDOM (CHOC) 3PCS",
+        "Pack": "3PCS",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "FUNTIME CONDOM (RICH COFFEE)3PCS",
+        "Pack": "3PCS",
         "Company Name": "LEEFORD COSMACIA"
     },
     {
@@ -18100,6 +18315,26 @@ const productData = [
         "Company Name": "LEEFORD COSMACIA"
     },
     {
+        "Product Name": "MEGLOW BODY LOTION (ALOEVERA)",
+        "Pack": "150ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MEGLOW BODY LOTION (ALV & VIT E)",
+        "Pack": "150ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MEGLOW BODY LOTION (PEACH)",
+        "Pack": "150ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MEGLOW BODY LOTION (SHEA BUTTER)",
+        "Pack": "150ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
         "Product Name": "MEGLOW FAIRNESS CREAM (M)",
         "Pack": "30GM",
         "Company Name": "LEEFORD COSMACIA"
@@ -18107,6 +18342,11 @@ const productData = [
     {
         "Product Name": "MEGLOW FAIRNESS CREAM (W)",
         "Pack": "15GM",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MEGLOW FAIRNESS CREAM (W) 30GM",
+        "Pack": "30GM",
         "Company Name": "LEEFORD COSMACIA"
     },
     {
@@ -18135,8 +18375,53 @@ const productData = [
         "Company Name": "LEEFORD COSMACIA"
     },
     {
+        "Product Name": "MEGLOW MAKEUP REMOVING WIPES",
+        "Pack": "25PCS",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
         "Product Name": "MEGLOW REFRESHING BATHING BAR",
         "Pack": "75GM",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MEGLOW ROSE WATER",
+        "Pack": "100ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MEGLOW SKIN REFRESHING WIPES",
+        "Pack": "25PCS",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MEGLOW SUNSCREEN LOTION SPF 30",
+        "Pack": "50ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MEGLOW SUNSCREEN LOTION SPF 50",
+        "Pack": "50ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MOSAWAY CREAM",
+        "Pack": "50GM",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MOSAWAY ROLL ON",
+        "Pack": "10ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "MOSAWAY ROOM SPRAY",
+        "Pack": "100ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "QUIK RELIF ANTIBACTERIAL BANDAGE",
+        "Pack": "200PCS",
         "Company Name": "LEEFORD COSMACIA"
     },
     {
@@ -18157,6 +18442,26 @@ const productData = [
     {
         "Product Name": "QUIK RELIF INHALER",
         "Pack": "0.5GM",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "ROCK ON DEO (ELEGANCE)",
+        "Pack": "150ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "ROCK ON DEO (IMPULSE)",
+        "Pack": "150ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "ROCK ON DEO (INFINITY)",
+        "Pack": "150ML",
+        "Company Name": "LEEFORD COSMACIA"
+    },
+    {
+        "Product Name": "ROCK ON DEO (INTENSE)",
+        "Pack": "150ML",
         "Company Name": "LEEFORD COSMACIA"
     },
     {
@@ -18212,6 +18517,11 @@ const productData = [
     {
         "Product Name": "DIPLOMAX PLUS OINT",
         "Pack": "30GM",
+        "Company Name": "LEEFORD HEALTHCARE LTD"
+    },
+    {
+        "Product Name": "ENSHINE TOOTHPASTE 50GM",
+        "Pack": "1X50GM",
         "Company Name": "LEEFORD HEALTHCARE LTD"
     },
     {
@@ -18285,6 +18595,11 @@ const productData = [
         "Company Name": "LEEFORD HEALTHCARE LTD"
     },
     {
+        "Product Name": "LEEKUF SYP 100ML",
+        "Pack": "100ML",
+        "Company Name": "LEEFORD HEALTHCARE LTD"
+    },
+    {
         "Product Name": "LEEKUF TAB",
         "Pack": "10 TAB",
         "Company Name": "LEEFORD HEALTHCARE LTD"
@@ -18297,6 +18612,11 @@ const productData = [
     {
         "Product Name": "METAPOL 50 XL TAB",
         "Pack": "10TAB",
+        "Company Name": "LEEFORD HEALTHCARE LTD"
+    },
+    {
+        "Product Name": "MINOLAST LC KID SYP",
+        "Pack": "60ML",
         "Company Name": "LEEFORD HEALTHCARE LTD"
     },
     {
@@ -18332,6 +18652,11 @@ const productData = [
     {
         "Product Name": "ORTHO AID ROLL ON 50ML",
         "Pack": "50ML",
+        "Company Name": "LEEFORD HEALTHCARE LTD"
+    },
+    {
+        "Product Name": "PREGABANYL ET TAB",
+        "Pack": "10TAB",
         "Company Name": "LEEFORD HEALTHCARE LTD"
     },
     {
@@ -18810,6 +19135,11 @@ const productData = [
         "Company Name": "LEEFORD HEALTHCARE LTD."
     },
     {
+        "Product Name": "ENSHINE TOOTHPASTE",
+        "Pack": "1X100GM",
+        "Company Name": "LEEFORD HEALTHCARE LTD."
+    },
+    {
         "Product Name": "ESOMEFOL-DSR CAPS",
         "Pack": "1X10C",
         "Company Name": "LEEFORD HEALTHCARE LTD."
@@ -19215,12 +19545,12 @@ const productData = [
         "Company Name": "LEEFORD HEALTHCARE LTD."
     },
     {
-        "Product Name": "METAPOL-25-AM TABS",
+        "Product Name": "METAPOL-25 XL TAB",
         "Pack": "1X10T",
         "Company Name": "LEEFORD HEALTHCARE LTD."
     },
     {
-        "Product Name": "METAPOL-XL 25 TAB",
+        "Product Name": "METAPOL-25-AM TABS",
         "Pack": "1X10T",
         "Company Name": "LEEFORD HEALTHCARE LTD."
     },
@@ -20070,6 +20400,171 @@ const productData = [
         "Company Name": "LIFE WEAR"
     },
     {
+        "Product Name": "LUPIN BLANKET",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN BLUPLAST CASSEROLE 15000ML",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN BOTTLE",
+        "Pack": "-",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN BRUSH",
+        "Pack": "-",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN CANAZOLE CASSEROL",
+        "Pack": "1PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN CASSEROLE",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN CUPON",
+        "Pack": "1PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN DINNER SET (GLOWLOOK)",
+        "Pack": "1PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN DOHAR",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN EAR BUDS",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN FOLDING STOOL",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN HEADPHONE",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN INDUCTION",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN KADAI",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN LAPTOP BAG",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN LED LIGHT BULB",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN LUPICAL BOTTLE",
+        "Pack": "1",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN LUX COZI",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN NATRAJ WRITING KIT",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN NOTEBOOK",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN RAZEOR",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN SHIPPER",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN SPEAKER LANDMARK",
+        "Pack": "PCS",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN SPEAKER WIRELESS WITH MIC",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN STEEL GLASS SET",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN TAWA",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN THERMOMETER",
+        "Pack": "-",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN TIFFIN",
+        "Pack": "-",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN TORCH",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN TOWEL",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN UMBRELLA",
+        "Pack": "100",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN VACCUM CLEANER",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
+        "Product Name": "LUPIN WATER CAMPER",
+        "Pack": "PC",
+        "Company Name": "LUPIN GIFT"
+    },
+    {
         "Product Name": "ACEMIZ 100MG TABS",
         "Pack": "1X10T",
         "Company Name": "LUPIN LIFESCIENCES LIMITED"
@@ -20680,6 +21175,11 @@ const productData = [
         "Company Name": "LUPIN LIFESCIENCES LIMITED"
     },
     {
+        "Product Name": "LUPIHIST LS SYP",
+        "Pack": "100ML",
+        "Company Name": "LUPIN LIFESCIENCES LIMITED"
+    },
+    {
         "Product Name": "LUPIHIST SYRUP",
         "Pack": "1X100M",
         "Company Name": "LUPIN LIFESCIENCES LIMITED"
@@ -20705,178 +21205,13 @@ const productData = [
         "Company Name": "LUPIN LIFESCIENCES LIMITED"
     },
     {
-        "Product Name": "LUPIN BLANKET",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN BLUPLAST CASSEROLE 15000ML",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN BOTTLE",
-        "Pack": "-",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN BRUSH",
-        "Pack": "-",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN CANAZOLE CASSEROL",
-        "Pack": "1PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN CASSEROLE",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
         "Product Name": "LUPIN CHYAWANPRASH",
         "Pack": "1KG",
         "Company Name": "LUPIN LIFESCIENCES LIMITED"
     },
     {
-        "Product Name": "LUPIN CUPON",
-        "Pack": "1PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN DINNER SET (GLOWLOOK)",
-        "Pack": "1PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN DOHAR",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN EAR BUDS",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN FOLDING STOOL",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN HEADPHONE",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN INDUCTION",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN KADAI",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN LAPTOP BAG",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN LED LIGHT BULB",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN LUPICAL BOTTLE",
-        "Pack": "1",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN LUX COZI",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN NATRAJ WRITING KIT",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN NOTEBOOK",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
         "Product Name": "LUPIN OMEGA 3 6 7& 9SG CAP",
         "Pack": "60CAP",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN RAZEOR",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN SHIPPER",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN SPEAKER LANDMARK",
-        "Pack": "PCS",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN SPEAKER WIRELESS WITH MIC",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN STEEL GLASS SET",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN TAWA",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN THERMOMETER",
-        "Pack": "-",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN TIFFIN",
-        "Pack": "-",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN TORCH",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN TOWEL",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN UMBRELLA",
-        "Pack": "100",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN VACCUM CLEANER",
-        "Pack": "PC",
-        "Company Name": "LUPIN LIFESCIENCES LIMITED"
-    },
-    {
-        "Product Name": "LUPIN WATER CAMPER",
-        "Pack": "PC",
         "Company Name": "LUPIN LIFESCIENCES LIMITED"
     },
     {
@@ -21275,11 +21610,6 @@ const productData = [
         "Company Name": "MANIKIND PHARMA"
     },
     {
-        "Product Name": "MAGNAKOF LS SYP 100ML",
-        "Pack": "1X100ML",
-        "Company Name": "MANIKIND PHARMA"
-    },
-    {
         "Product Name": "MAHAGESIC MR TAB",
         "Pack": "10TAB",
         "Company Name": "MANIKIND PHARMA"
@@ -21287,11 +21617,6 @@ const productData = [
     {
         "Product Name": "MAHAGESIC SP TAB",
         "Pack": "10TAB",
-        "Company Name": "MANIKIND PHARMA"
-    },
-    {
-        "Product Name": "VOMIOVER MD4 TAB",
-        "Pack": "10 TAB",
         "Company Name": "MANIKIND PHARMA"
     },
     {
@@ -21835,6 +22160,41 @@ const productData = [
         "Company Name": "MANKIND PHARMA (HEALTHCARE)"
     },
     {
+        "Product Name": "AMIKIND 250 INJ",
+        "Pack": "2ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "AMIKIND 500 INJ",
+        "Pack": "2ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "AMLOBIG 5 TAB",
+        "Pack": "15TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "AMLOBIG AT TAB",
+        "Pack": "15TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "AZIKIND 250 TAB",
+        "Pack": "6TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "AZIKIND 500MG TAB",
+        "Pack": "3 TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "BILABLESS 20 TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
         "Product Name": "BRUTACROSS  200 TAB",
         "Pack": "1X10TAB",
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
@@ -21855,6 +22215,11 @@ const productData = [
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
+        "Product Name": "BRUTACROSS CV 200 TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
         "Product Name": "CEFABLAST 250 TAB",
         "Pack": "1X10TAB",
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
@@ -21862,6 +22227,11 @@ const productData = [
     {
         "Product Name": "CEFABLAST 500 TAB",
         "Pack": "1X10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "CEFACLASS 100 DRY SYP",
+        "Pack": "30ML",
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
@@ -21880,8 +22250,88 @@ const productData = [
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
+        "Product Name": "CEFACLASS O TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "CETRIKIND TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "CIPROZOL 500 TAB (ALU-ALU)",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "CLOSTAR-GM CREAM (NF)",
+        "Pack": "16GM",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "COLDKIND PLUS DS SUSP",
+        "Pack": "60ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "COLDKIND PLUS SUSP",
+        "Pack": "60ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "DENTAFLAM TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "DERMIYES-RF CREAM",
+        "Pack": "15GM",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "DOLOBRAKE-SP TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "DOXYKIND LB CAP",
+        "Pack": "10CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
         "Product Name": "FUL-AID GOLD CAPS",
         "Pack": "1X10C",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "FUNGIFORCE 200 TAB",
+        "Pack": "2TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "FUNGIFORCE ITRA 100 CAP",
+        "Pack": "10CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "FUNGIFORCE ITRA 200 CAP",
+        "Pack": "10CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "FUNGIFORCE-150 TABS",
+        "Pack": "1X2T",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "FUNGIKIND-GM CREAM",
+        "Pack": "20GM",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "GASTROBLESS MPS SUSP",
+        "Pack": "170ML",
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
@@ -21910,8 +22360,33 @@ const productData = [
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
+        "Product Name": "LIPICROSS GOLD 10 CAP",
+        "Pack": "10CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "LIPICROSS GOLD 20 CAP",
+        "Pack": "10CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "LIPICROSS-A 10 CAP",
+        "Pack": "10CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "LIPICROSS-A 20 CAP",
+        "Pack": "10CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
         "Product Name": "LULIHIGH CREAM 10GM",
         "Pack": "10GM",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "LULIHIGH CREAM 30GM",
+        "Pack": "30GM",
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
@@ -21925,8 +22400,38 @@ const productData = [
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
+        "Product Name": "MAGNAKOF LS SYP 100ML",
+        "Pack": "1X100ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHACAL D3 60K CAP",
+        "Pack": "4CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHACAL D3 RTD SOL",
+        "Pack": "5ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHAGESIC GEL",
+        "Pack": "30GM",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
         "Product Name": "MAHAGESIC P TAB",
         "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHAGESIC P TAB (BLISTER)",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHAGESIC SPRAY",
+        "Pack": "55GM",
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
@@ -21935,8 +22440,58 @@ const productData = [
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
+        "Product Name": "MAHAMOX CV 625 TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHAMOX CV DROP",
+        "Pack": "10ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHAMOX CV DRY SYP",
+        "Pack": "30ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHAMOX CV DUO DRY SYP",
+        "Pack": "30ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHAMOX-500 CAP",
+        "Pack": "10CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHAZIN-M SUSP",
+        "Pack": "30ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "MAHAZIN-M TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
         "Product Name": "MANKINDS PROTEIN PWD CHOC 200 GM",
         "Pack": "200 GM",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "METOHART-XL 25 TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "METOHART-XL 50 TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "NIMEKIND GREEN TAB",
+        "Pack": "15TAB",
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
@@ -21952,6 +22507,61 @@ const productData = [
     {
         "Product Name": "NORADAY TZ NF TAB",
         "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "OLMESTRONG 20MGTAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "OLMESTRONG-AM 20MGTAB",
+        "Pack": "1X15TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "OLMESTRONG-H 20 TAB",
+        "Pack": "15TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "OMIPURE 20 CAP",
+        "Pack": "20CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "PANTAFAST 40 TAB",
+        "Pack": "10TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "PANTAFAST DSR CAP (ALU-ALU)",
+        "Pack": "10CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "PARAKIND -500 TAB",
+        "Pack": "15TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "PARAKIND-650MG TABS",
+        "Pack": "1X15T",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "RABITRUMP-DSR CAP",
+        "Pack": "10CAP",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "SITAKRAFT 50 TAB",
+        "Pack": "15TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "SITAKRAFT M 500 TAB",
+        "Pack": "15TAB",
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
@@ -21980,8 +22590,23 @@ const productData = [
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
+        "Product Name": "VOMIOVER MD4 TAB",
+        "Pack": "10 TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
         "Product Name": "VOMIOVER SY 30ML",
         "Pack": "30ML",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "ZENKIND 200 TAB",
+        "Pack": "10 TAB",
+        "Company Name": "MANKIND PHARMA LTD.(PRIME)"
+    },
+    {
+        "Product Name": "ZENKIND-M SUSP",
+        "Pack": "60ML",
         "Company Name": "MANKIND PHARMA LTD.(PRIME)"
     },
     {
@@ -23280,6 +23905,11 @@ const productData = [
         "Company Name": "NARENDRA MARKETING"
     },
     {
+        "Product Name": "DROTAMIRF-M TAB",
+        "Pack": "10TAB",
+        "Company Name": "NARENDRA MARKETING"
+    },
+    {
         "Product Name": "DUPATEC + ORAL SOLUTION",
         "Pack": "100ML",
         "Company Name": "NARENDRA MARKETING"
@@ -23420,6 +24050,11 @@ const productData = [
         "Company Name": "NARENDRA MARKETING"
     },
     {
+        "Product Name": "GLUCOSE C ORANGE (NM)",
+        "Pack": "100GM",
+        "Company Name": "NARENDRA MARKETING"
+    },
+    {
         "Product Name": "GLUCOSE D ORANGE (NM) 100GM",
         "Pack": "1X100GM",
         "Company Name": "NARENDRA MARKETING"
@@ -23437,6 +24072,11 @@ const productData = [
     {
         "Product Name": "GRILENCTAZ + DX SYP",
         "Pack": "100ML",
+        "Company Name": "NARENDRA MARKETING"
+    },
+    {
+        "Product Name": "MIRFI AZ PLUS SYP",
+        "Pack": "200ML",
         "Company Name": "NARENDRA MARKETING"
     },
     {
@@ -23580,6 +24220,11 @@ const productData = [
         "Company Name": "NARENDRA MARKETING"
     },
     {
+        "Product Name": "SAVOLIN ANTISEPTIC LIQUID",
+        "Pack": "100ML",
+        "Company Name": "NARENDRA MARKETING"
+    },
+    {
         "Product Name": "SHEVASH CREAM",
         "Pack": "1X60GM",
         "Company Name": "NARENDRA MARKETING"
@@ -23607,6 +24252,16 @@ const productData = [
     {
         "Product Name": "SUN SENSE SUN SCREEN LOTION",
         "Pack": "50GM",
+        "Company Name": "NARENDRA MARKETING"
+    },
+    {
+        "Product Name": "TRIGGER RED BLAM 10GM",
+        "Pack": "10GM",
+        "Company Name": "NARENDRA MARKETING"
+    },
+    {
+        "Product Name": "TRIGGER RED BLAM 20GM",
+        "Pack": "20GM",
         "Company Name": "NARENDRA MARKETING"
     },
     {
@@ -25165,11 +25820,6 @@ const productData = [
         "Company Name": "OSWAL PHARMACEUTICALS"
     },
     {
-        "Product Name": "AIR POKET FOR FREE",
-        "Pack": "1",
-        "Company Name": "OTHERS"
-    },
-    {
         "Product Name": "METRONIDAZOLE 200MG TAB",
         "Pack": "10TAB",
         "Company Name": "PARTH"
@@ -25185,17 +25835,12 @@ const productData = [
         "Company Name": "PARTH"
     },
     {
-        "Product Name": "KESHKANTI K.M.PROTIN H.C.",
+        "Product Name": "PAT KESHKANTI K.M.PROTIN H.C.",
         "Pack": "180ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "KESHKANTI REETHA H.C.",
-        "Pack": "180ML",
-        "Company Name": "PATANJALI COMPANY"
-    },
-    {
-        "Product Name": "LEMON HONEY F/W 60ML",
+        "Product Name": "PAT LEMON HONEY F/W 60ML",
         "Pack": "60ML",
         "Company Name": "PATANJALI COMPANY"
     },
@@ -25400,6 +26045,11 @@ const productData = [
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
+        "Product Name": "DICLOVAG 100 SR TAB",
+        "Pack": "15TAB",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
         "Product Name": "EMAGLIFLOZIN 25TAB",
         "Pack": "10TAB",
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
@@ -25407,6 +26057,11 @@ const productData = [
     {
         "Product Name": "ENTEROGEM SUSP 10ML",
         "Pack": "1X5ML",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
+        "Product Name": "EVENROSE 500 CAP",
+        "Pack": "15CAP",
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
@@ -25432,6 +26087,11 @@ const productData = [
     {
         "Product Name": "GIFT STAYFREE",
         "Pack": "-",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
+        "Product Name": "GRISOVAC 500MG TAB",
+        "Pack": "10TAB",
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
@@ -25480,6 +26140,11 @@ const productData = [
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
+        "Product Name": "MOODFEEL 100 TAB",
+        "Pack": "10TAB",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
         "Product Name": "MOXISTAT 400 TAB",
         "Pack": "5TAB",
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
@@ -25500,8 +26165,23 @@ const productData = [
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
+        "Product Name": "MYTREXATE 10 TAB",
+        "Pack": "10TAB",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
         "Product Name": "NAPROZEN S TAB",
         "Pack": "2TAB",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
+        "Product Name": "NEFISTAR RETARD 10",
+        "Pack": "15TAB",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
+        "Product Name": "NEFISTAR RETARD 30",
+        "Pack": "15TAB",
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
@@ -25540,6 +26220,11 @@ const productData = [
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
+        "Product Name": "PANCREOTE 10000 CAP",
+        "Pack": "1X10CAP",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
         "Product Name": "POTAVAC 200ML SOLUTION",
         "Pack": "200ML",
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
@@ -25550,13 +26235,13 @@ const productData = [
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
-        "Product Name": "SENSODIUM TOOTHBRUSH",
-        "Pack": "-",
+        "Product Name": "RESPRINATE T 2 TAB",
+        "Pack": "10TAB",
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
-        "Product Name": "SILVAMOR 15GM GEL",
-        "Pack": "15GM",
+        "Product Name": "SENSODIUM TOOTHBRUSH",
+        "Pack": "-",
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
@@ -25610,6 +26295,21 @@ const productData = [
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
+        "Product Name": "THYROSE 88 TAB",
+        "Pack": "120TAB",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
+        "Product Name": "TICABREL 60 TAB",
+        "Pack": "14TAB",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
+        "Product Name": "TOLVATAS 15 TAB",
+        "Pack": "4TAB",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
         "Product Name": "UBIK-Q10 CAPS",
         "Pack": "1X10T",
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
@@ -25617,6 +26317,11 @@ const productData = [
     {
         "Product Name": "VALPROVAL SYRUP",
         "Pack": "200ML",
+        "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
+    },
+    {
+        "Product Name": "WARFEX 5 TAB",
+        "Pack": "10TAB",
         "Company Name": "PREVEGO HEALTHCARE & RESEARCH  PVT.LTD."
     },
     {
@@ -28590,6 +29295,16 @@ const productData = [
         "Company Name": "SMART ECO"
     },
     {
+        "Product Name": "CILNIPECO TRIO TAB",
+        "Pack": "10TAB",
+        "Company Name": "SMART ECO"
+    },
+    {
+        "Product Name": "CLINIPECO M 25 TAB",
+        "Pack": "15TAB",
+        "Company Name": "SMART ECO"
+    },
+    {
         "Product Name": "CLOPIECO 75 TAB",
         "Pack": "15TAB",
         "Company Name": "SMART ECO"
@@ -30080,7 +30795,7 @@ const productData = [
         "Company Name": "SMART ICONIC LAB"
     },
     {
-        "Product Name": "SMARTAID 25MM SURGICAL TAPEF26",
+        "Product Name": "SMARTAID 25MM SURGICAL TAPE",
         "Pack": "25MM",
         "Company Name": "SMART ICONIC LAB"
     },
@@ -30230,6 +30945,16 @@ const productData = [
         "Company Name": "SMART ICONIC LAB"
     },
     {
+        "Product Name": "SMARTAID LS BELT (XL)",
+        "Pack": "PC",
+        "Company Name": "SMART ICONIC LAB"
+    },
+    {
+        "Product Name": "SMARTAID LS BELT UNIVERSAL",
+        "Pack": "PC",
+        "Company Name": "SMART ICONIC LAB"
+    },
+    {
         "Product Name": "SMARTAID NEBULIZER KIT",
         "Pack": "1PC",
         "Company Name": "SMART ICONIC LAB"
@@ -30261,6 +30986,11 @@ const productData = [
     },
     {
         "Product Name": "STONBURN SYRUP",
+        "Pack": "200ML",
+        "Company Name": "SMART ICONIC LAB"
+    },
+    {
+        "Product Name": "STONSTRIKE B6 SUSP",
         "Pack": "200ML",
         "Company Name": "SMART ICONIC LAB"
     },
@@ -30372,6 +31102,21 @@ const productData = [
     {
         "Product Name": "TINYFACE FEEDING BOTTLE 250ML",
         "Pack": "250ML",
+        "Company Name": "SMART ICONIC LAB"
+    },
+    {
+        "Product Name": "TINYFACE LITE FEEDING BOTTLE 125ML",
+        "Pack": "125ML",
+        "Company Name": "SMART ICONIC LAB"
+    },
+    {
+        "Product Name": "TINYFACE LITE FEEDING BOTTLE 250ML",
+        "Pack": "250ML",
+        "Company Name": "SMART ICONIC LAB"
+    },
+    {
+        "Product Name": "TINYFACE LITE NIPPLE-M",
+        "Pack": "PC",
         "Company Name": "SMART ICONIC LAB"
     },
     {
@@ -30670,6 +31415,11 @@ const productData = [
         "Company Name": "ALKAFRESH SODA EFFERVESCENT"
     },
     {
+        "Product Name": "CALCIPUNCH XT TAB",
+        "Pack": "15TAB",
+        "Company Name": "ALKAFRESH SODA EFFERVESCENT"
+    },
+    {
         "Product Name": "CALCIWAY 800 DROPS",
         "Pack": "30ML",
         "Company Name": "ALKAFRESH SODA EFFERVESCENT"
@@ -30777,11 +31527,6 @@ const productData = [
     {
         "Product Name": "CHLORMIST COOL EYE DROPS",
         "Pack": "10ML",
-        "Company Name": "ALKAFRESH SODA EFFERVESCENT"
-    },
-    {
-        "Product Name": "CILNIPECO TRIO TAB",
-        "Pack": "10TAB",
         "Company Name": "ALKAFRESH SODA EFFERVESCENT"
     },
     {
@@ -32295,6 +33040,11 @@ const productData = [
         "Company Name": "RIGHTPICK SUNSCREEN SPF-55"
     },
     {
+        "Product Name": "SMART LAB OFFICE CHAIR",
+        "Pack": "PC",
+        "Company Name": "RIGHTPICK SUNSCREEN SPF-55"
+    },
+    {
         "Product Name": "SMARTBREATH ADV VAPO RUB 10ML",
         "Pack": "10ML",
         "Company Name": "RIGHTPICK SUNSCREEN SPF-55"
@@ -32530,6 +33280,11 @@ const productData = [
         "Company Name": "SMART WAY WELLNESS"
     },
     {
+        "Product Name": "AIDWAY CORN CAP",
+        "Pack": "1PC",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
         "Product Name": "AIDWAY CREPE BANDAGE 10CMX4M",
         "Pack": "PC",
         "Company Name": "SMART WAY WELLNESS"
@@ -32547,6 +33302,11 @@ const productData = [
     {
         "Product Name": "AIDWAY REAGULAR BANDAGE",
         "Pack": "200PC",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
+        "Product Name": "AIDWAY SURGICAL TAP 25MM",
+        "Pack": "25MM",
         "Company Name": "SMART WAY WELLNESS"
     },
     {
@@ -32675,6 +33435,11 @@ const productData = [
         "Company Name": "SMART WAY WELLNESS"
     },
     {
+        "Product Name": "BLUSHWAY WET WIPES",
+        "Pack": "12PCS",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
         "Product Name": "BODYFAB POWDER 500GM",
         "Pack": "1X500GM",
         "Company Name": "SMART WAY WELLNESS"
@@ -32697,6 +33462,11 @@ const productData = [
     {
         "Product Name": "BUDESURV LS RESPULES",
         "Pack": "2ML",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
+        "Product Name": "CALCIDASH B12 SUSP.200ML",
+        "Pack": "1X200ML",
         "Company Name": "SMART WAY WELLNESS"
     },
     {
@@ -32760,6 +33530,11 @@ const productData = [
         "Company Name": "SMART WAY WELLNESS"
     },
     {
+        "Product Name": "CLOSCORE 5X CREAM",
+        "Pack": "15GM",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
         "Product Name": "CLOTRITREAT DUSTING POW.100GM",
         "Pack": "1X100GM",
         "Company Name": "SMART WAY WELLNESS"
@@ -32780,6 +33555,16 @@ const productData = [
         "Company Name": "SMART WAY WELLNESS"
     },
     {
+        "Product Name": "CODIFRESH LC SYP 100ML",
+        "Pack": "100ML",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
+        "Product Name": "CODIQUICK DX SYP 100ML",
+        "Pack": "100ML",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
         "Product Name": "COLDTREAT FORTE SUSP",
         "Pack": "60ML",
         "Company Name": "SMART WAY WELLNESS"
@@ -32797,6 +33582,11 @@ const productData = [
     {
         "Product Name": "COLDTREAT PRO TAB",
         "Pack": "1X10TAB",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
+        "Product Name": "COLDTREAT SUSP.60ML",
+        "Pack": "1X60ML",
         "Company Name": "SMART WAY WELLNESS"
     },
     {
@@ -32860,6 +33650,11 @@ const productData = [
         "Company Name": "SMART WAY WELLNESS"
     },
     {
+        "Product Name": "DICLOSPIN RELIEF TAB",
+        "Pack": "10TAB",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
         "Product Name": "DICLOSPIN STRONG GEL 30GM",
         "Pack": "1X30GM",
         "Company Name": "SMART WAY WELLNESS"
@@ -32920,6 +33715,11 @@ const productData = [
         "Company Name": "SMART WAY WELLNESS"
     },
     {
+        "Product Name": "ENZYBLISS DIGESTIVE ENZYME",
+        "Pack": "200ML",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
         "Product Name": "ETODASH 120 TAB",
         "Pack": "10TAB",
         "Company Name": "SMART WAY WELLNESS"
@@ -32936,6 +33736,11 @@ const productData = [
     },
     {
         "Product Name": "ETODASH P TAB",
+        "Pack": "1X10TAB",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
+        "Product Name": "ETODASH TH TAB",
         "Pack": "1X10TAB",
         "Company Name": "SMART WAY WELLNESS"
     },
@@ -33097,6 +33902,11 @@ const productData = [
     {
         "Product Name": "ITROCAP 200 TEN CAP",
         "Pack": "1X10CAP",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
+        "Product Name": "JOINTWELD K2-7 SOFTGEL",
+        "Pack": "1X15C",
         "Company Name": "SMART WAY WELLNESS"
     },
     {
@@ -33340,6 +34150,11 @@ const productData = [
         "Company Name": "SMART WAY WELLNESS"
     },
     {
+        "Product Name": "MOXYSHIFT 500 CAP",
+        "Pack": "10CAP",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
         "Product Name": "MULTIBLIST SOFT CAPS",
         "Pack": "1X15C",
         "Company Name": "SMART WAY WELLNESS"
@@ -33425,6 +34240,11 @@ const productData = [
         "Company Name": "SMART WAY WELLNESS"
     },
     {
+        "Product Name": "PANTOFRESH 40 TAB",
+        "Pack": "15TAB",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
         "Product Name": "PANTOFRESH DSR CAP",
         "Pack": "1X10",
         "Company Name": "SMART WAY WELLNESS"
@@ -33432,6 +34252,11 @@ const productData = [
     {
         "Product Name": "PANTOFRESH LS CAP",
         "Pack": "1X10CAP",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
+        "Product Name": "PLATFRESH TAB",
+        "Pack": "15TAB",
         "Company Name": "SMART WAY WELLNESS"
     },
     {
@@ -33446,6 +34271,11 @@ const productData = [
     },
     {
         "Product Name": "PREGAFAB 75 CAP",
+        "Pack": "10CAP",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
+        "Product Name": "PREGAFAB D 75/20 CAP",
         "Pack": "10CAP",
         "Company Name": "SMART WAY WELLNESS"
     },
@@ -33590,6 +34420,11 @@ const productData = [
         "Company Name": "SMART WAY WELLNESS"
     },
     {
+        "Product Name": "RESPIMIST D SYP 100ML",
+        "Pack": "100ML",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
         "Product Name": "RESPIRUB INHALER",
         "Pack": "1UNIT",
         "Company Name": "SMART WAY WELLNESS"
@@ -33632,6 +34467,16 @@ const productData = [
     {
         "Product Name": "SCABITREAT SOAP 75GM",
         "Pack": "1X75GM",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
+        "Product Name": "SMARTWAY RICE 5KG",
+        "Pack": "5KG",
+        "Company Name": "SMART WAY WELLNESS"
+    },
+    {
+        "Product Name": "SMARYWAY VOYAZER STOOL",
+        "Pack": "PC",
         "Company Name": "SMART WAY WELLNESS"
     },
     {
@@ -33945,7 +34790,7 @@ const productData = [
         "Company Name": "STERIS HEALTHCARE"
     },
     {
-        "Product Name": "INDOMETHAS-75 CAP",
+        "Product Name": "INDOMETHAS SR-75 CAP",
         "Pack": "1X10T",
         "Company Name": "STERIS HEALTHCARE"
     },
@@ -34097,11 +34942,6 @@ const productData = [
     {
         "Product Name": "PANCREATE 25000 CAP",
         "Pack": "1X10C",
-        "Company Name": "STERIS HEALTHCARE"
-    },
-    {
-        "Product Name": "PANCRYTIN 10000 CAP",
-        "Pack": "1X10TAB",
         "Company Name": "STERIS HEALTHCARE"
     },
     {
@@ -34600,8 +35440,8 @@ const productData = [
         "Company Name": "TARUN PHARMACUTICAL"
     },
     {
-        "Product Name": "MANMOODS CONDOM 3PCS",
-        "Pack": "3PCS",
+        "Product Name": "MANMOODS CONDOM 10PCS",
+        "Pack": "10PCS",
         "Company Name": "TARUN PHARMACUTICAL"
     },
     {
@@ -34945,7 +35785,17 @@ const productData = [
         "Company Name": "TORRENT PHARMA(ETHICAL)"
     },
     {
+        "Product Name": "TORRENT STATIONARY SET OF 3",
+        "Pack": "PC",
+        "Company Name": "TORRENT PHARMA(ETHICAL)"
+    },
+    {
         "Product Name": "TORRENT STOOL MILTON BACKREST",
+        "Pack": "PC",
+        "Company Name": "TORRENT PHARMA(ETHICAL)"
+    },
+    {
+        "Product Name": "TORRENT WATER BOTTLE",
         "Pack": "PC",
         "Company Name": "TORRENT PHARMA(ETHICAL)"
     },
@@ -35647,12 +36497,22 @@ const productData = [
     {
         "Product Name": "ADULSA COMP SYP",
         "Pack": "100ML",
-        "Company Name": "V.L.P"
+        "Company Name": "V.L.PHARMA"
+    },
+    {
+        "Product Name": "V L COLD RUB",
+        "Pack": "1X10GM",
+        "Company Name": "V.L.PHARMA"
     },
     {
         "Product Name": "V L INHALER",
         "Pack": "PIC",
-        "Company Name": "V.L.P"
+        "Company Name": "V.L.PHARMA"
+    },
+    {
+        "Product Name": "V L.COLD RUB",
+        "Pack": "1X5GM",
+        "Company Name": "V.L.PHARMA"
     },
     {
         "Product Name": "NEBULISER MASK KIT ADULT",

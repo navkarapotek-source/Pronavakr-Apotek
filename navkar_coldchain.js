@@ -215,6 +215,11 @@ const navkarColdchainData = [
         "Company Name": "ALKEM LABORATORIES LIMITED"
     },
     {
+        "Product Name": "OBESEMA 1MG INJ",
+        "Pack": "INJ",
+        "Company Name": "ALKEM LABORATORIES LIMITED"
+    },
+    {
         "Product Name": "SEMASIZE 1MG INJ",
         "Pack": "1KIT",
         "Company Name": "ALKEM LABORATORIES LIMITED"
@@ -307,6 +312,11 @@ const navkarColdchainData = [
     {
         "Product Name": "HUCOG HP 5000 IU INJ",
         "Pack": "VIAL",
+        "Company Name": "BHARAT SERUMS WOMENS HEALTH"
+    },
+    {
+        "Product Name": "LEUPRONEX 3.75MG",
+        "Pack": "1VIAL",
         "Company Name": "BHARAT SERUMS WOMENS HEALTH"
     },
     {
@@ -411,6 +421,11 @@ const navkarColdchainData = [
     },
     {
         "Product Name": "SUNDAE PRO 0.5 INJ",
+        "Pack": "1'S",
+        "Company Name": "INSUGEN R 40IU INJ 10ML"
+    },
+    {
+        "Product Name": "SUNDAE PRO 1",
         "Pack": "1'S",
         "Company Name": "INSUGEN R 40IU INJ 10ML"
     },
@@ -590,6 +605,11 @@ const navkarColdchainData = [
         "Company Name": "CIPLA RESPI NEB2"
     },
     {
+        "Product Name": "AFREZZA 8 U CARTRIDGES INHALER",
+        "Pack": "1UNIT",
+        "Company Name": "CIPLA VITALIS 3"
+    },
+    {
         "Product Name": "TYVENZA 1MG (4MG/3ML) PEN",
         "Pack": "3ML",
         "Company Name": "CORONA LABORATORIES"
@@ -767,6 +787,11 @@ const navkarColdchainData = [
     {
         "Product Name": "BLUVIAL 4MG/3ML",
         "Pack": "1VIAL",
+        "Company Name": "ERIS LIFE SCIENCES (NIKKOS)"
+    },
+    {
+        "Product Name": "BLUVIAL 8MG/3ML",
+        "Pack": "3ML",
         "Company Name": "ERIS LIFE SCIENCES (NIKKOS)"
     },
     {
@@ -1095,6 +1120,11 @@ const navkarColdchainData = [
         "Company Name": "LUPIN NEW METABOLICS"
     },
     {
+        "Product Name": "HUMINSULIN 50/50 CART 100IU",
+        "Pack": "5*3ML",
+        "Company Name": "LUPIN NEW METABOLICS"
+    },
+    {
         "Product Name": "HUMINSULIN NPH 100IU",
         "Pack": "10 ML",
         "Company Name": "LUPIN NEW METABOLICS"
@@ -1263,6 +1293,11 @@ const navkarColdchainData = [
         "Product Name": "BUVALOR 5 MCG PATCH 2`S",
         "Pack": "TAB",
         "Company Name": "MODI MUNDI PHARMA PAIN MANAGMA"
+    },
+    {
+        "Product Name": "SEMABEST 8MG INJ",
+        "Pack": "8MG",
+        "Company Name": "MSN LABORATORIES LTD (OMM)"
     },
     {
         "Product Name": "FIASP PENFILL 100IU INJ 3ML",

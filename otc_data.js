@@ -420,13 +420,73 @@ const otcData = [
         "Company Name": "AMRUT PHARMACEUTICALS"
     },
     {
+        "Product Name": "AMRUTANJAN  COUGH & COLD JAR [MRP 200]",
+        "Pack": "1JAR",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
+        "Product Name": "AMRUTANJAN BACK PAIN ROLL ON 50ML",
+        "Pack": "50ML",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
+        "Product Name": "AMRUTANJAN BALM (YELLOW)",
+        "Pack": "8ML",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
+        "Product Name": "AMRUTANJAN BALM (YELLOW) 4ML",
+        "Pack": "4ML",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
         "Product Name": "AMRUTANJAN BALM [50ML](YELLOW)",
         "Pack": "50GM",
         "Company Name": "AMRUTANJAN LIMITED"
     },
     {
+        "Product Name": "AMRUTANJAN BALM [RED]",
+        "Pack": "8ML",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
         "Product Name": "AMRUTANJAN BALM[27.5GM](YELLOW)",
         "Pack": "27.5GM",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
+        "Product Name": "AMRUTANJAN INHEALER",
+        "Pack": "PC",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
+        "Product Name": "AMRUTANJAN JOINT MUSCLE SPRAY (JMS) 30GM",
+        "Pack": "30GM",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
+        "Product Name": "AMRUTANJAN ROLL ON [10ML]",
+        "Pack": "10ML",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
+        "Product Name": "AMRUTANJAN ROLL ON [5ML]",
+        "Pack": "5ML",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
+        "Product Name": "AMRUTANJAN SWASMINT ASSORTED POUCH[MRP30]",
+        "Pack": "PC",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
+        "Product Name": "SMOOTHE RAZOR MEN'S [2+1] MRP 400",
+        "Pack": "2+1PCS",
+        "Company Name": "AMRUTANJAN LIMITED"
+    },
+    {
+        "Product Name": "SMOOTHE RAZOR MEN'S [4+2] MRP 100",
+        "Pack": "4+2PCS",
         "Company Name": "AMRUTANJAN LIMITED"
     },
     {
@@ -1102,6 +1162,16 @@ const otcData = [
     {
         "Product Name": "AB HAIR REMOVER SPRAY WOMEN",
         "Pack": "200GM",
+        "Company Name": "CIPLA OTC"
+    },
+    {
+        "Product Name": "AB HAIR REMOVER WINE",
+        "Pack": "60GM",
+        "Company Name": "CIPLA OTC"
+    },
+    {
+        "Product Name": "AB HYDRA NOURISH GEL",
+        "Pack": "100ML",
         "Company Name": "CIPLA OTC"
     },
     {
@@ -2540,6 +2610,11 @@ const otcData = [
         "Company Name": "GLAXO SMITHKLINE (CONSUMER HC)"
     },
     {
+        "Product Name": "PARODONTAX TOOTH PASTE",
+        "Pack": "75GM",
+        "Company Name": "GLAXO SMITHKLINE (CONSUMER HC)"
+    },
+    {
         "Product Name": "SENSODYNE DAILY PROT [RS.20]",
         "Pack": "20GM",
         "Company Name": "GLAXO SMITHKLINE (CONSUMER HC)"
@@ -3360,6 +3435,11 @@ const otcData = [
         "Company Name": "HINDUSTAN LEVER LIMITED"
     },
     {
+        "Product Name": "DOVE CONDITIONER DRYNESS CARE",
+        "Pack": "75ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
         "Product Name": "DOVE DAILY SHINE CONDITIONER",
         "Pack": "75ML",
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
@@ -3377,6 +3457,11 @@ const otcData = [
     {
         "Product Name": "DOVE HAIRFALL SHAMPOO",
         "Pack": "75ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "DOVE INTENSE  REPAIR S&C 5ML",
+        "Pack": "5ML",
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
     },
     {
@@ -3450,6 +3535,11 @@ const otcData = [
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
     },
     {
+        "Product Name": "LAKME BLUSH & GLOW F/W STRWA",
+        "Pack": "50GM",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
         "Product Name": "PEARS SOAP RS20",
         "Pack": "60GM",
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
@@ -3510,6 +3600,26 @@ const otcData = [
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
     },
     {
+        "Product Name": "PONDS BODY LOTION 275ML",
+        "Pack": "275ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "PONDS BODY LOTION 90ML",
+        "Pack": "90ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "PONDS BRIGHT BEAUTY BODY LOTION",
+        "Pack": "275ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "PONDS HYDRA LIGHT GEL F/W 50GM",
+        "Pack": "50GM",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
         "Product Name": "PONDS HYDRA MOIST  30ML",
         "Pack": "30ML",
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
@@ -3550,6 +3660,36 @@ const otcData = [
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
     },
     {
+        "Product Name": "REXONA WOMEN ROLL ON ALOEVERA",
+        "Pack": "50ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "REXONA WOMEN ROLL ON ALOEVERA 25ML",
+        "Pack": "25ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "REXONA WOMEN ROLL ON POWDER DRY 25ML",
+        "Pack": "25ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "REXONA WOMEN ROLL ON POWDER DRY 50ML",
+        "Pack": "50ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "REXONA WOMEN ROLL ON SHOWER FRESH 25ML",
+        "Pack": "25ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "REXONA WOMEN ROLL ON SHOWER FRESH 50ML",
+        "Pack": "50ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
         "Product Name": "TRESMME HAIRFALL CONDITIONER",
         "Pack": "80ML",
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
@@ -3570,6 +3710,21 @@ const otcData = [
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
     },
     {
+        "Product Name": "VASELINE ALOE FRESH 85ML",
+        "Pack": "85ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "VASELINE COCOA GLOW LOTION 200ML",
+        "Pack": "200ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "VASELINE COCOA GLOW LOTION 400ML",
+        "Pack": "400ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
         "Product Name": "VASELINE COCOA GLOW LOTION 40ML",
         "Pack": "40ML",
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
@@ -3577,6 +3732,11 @@ const otcData = [
     {
         "Product Name": "VASELINE COCOA GLOW LOTION 90ML",
         "Pack": "90ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "VASELINE DAILY BRIGHTENING LOTION 38ML",
+        "Pack": "38ML",
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
     },
     {
@@ -3592,6 +3752,36 @@ const otcData = [
     {
         "Product Name": "VASELINE DEEP MOISTURE LOTION [RS.49]",
         "Pack": "40ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "VASELINE DEEP MOISTURE LOTION 200ML",
+        "Pack": "200ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "VASELINE DEEP MOISTURE LOTION 400ML",
+        "Pack": "400ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "VASELINE GLUTA HYA RADIANCE 70ML",
+        "Pack": "70ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "VASELINE HEALTHY BRIGHT 85ML",
+        "Pack": "85ML",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "VASELINE JEELY (RS 190)",
+        "Pack": "85GM",
+        "Company Name": "HINDUSTAN UNILEVER LIMITED"
+    },
+    {
+        "Product Name": "VASELINE JELLY (RS104)",
+        "Pack": "40GM",
         "Company Name": "HINDUSTAN UNILEVER LIMITED"
     },
     {
@@ -4260,6 +4450,11 @@ const otcData = [
         "Company Name": "NUTRICIA INTERNATIONAL PVT LTD"
     },
     {
+        "Product Name": "AIR POKET FOR FREE",
+        "Pack": "1",
+        "Company Name": "OTHERS"
+    },
+    {
         "Product Name": "HAWABAN HARDE [JAR] 30POUCH",
         "Pack": "1JAR",
         "Company Name": "OTHERS"
@@ -4545,212 +4740,217 @@ const otcData = [
         "Company Name": "PARAS CHEMICAL"
     },
     {
-        "Product Name": "ALOEVERA GEL (PATANJALI)(2+1 F/W FREE)",
+        "Product Name": "PAT ALOEVERA GEL (PATANJALI)(2+1 F/W FREE)",
         "Pack": "150ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "ALOEVERA KANTI BODY CLEANSER",
+        "Product Name": "PAT ALOEVERA KANTI BODY CLEANSER",
         "Pack": "150GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "ALOEVERA KANTI BODY CLEANSER 75GM",
+        "Product Name": "PAT ALOEVERA KANTI BODY CLEANSER 75GM",
         "Pack": "75GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "ANTI WRINKLE CREAM",
+        "Product Name": "PAT ANTI WRINKLE CREAM",
         "Pack": "50GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "BALM 10GM",
+        "Product Name": "PAT BALM 10GM",
         "Pack": "10GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "BALM 25GM",
+        "Product Name": "PAT BALM 25GM",
         "Pack": "25GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "BEAUTY ADVANCE CREAM 50GM",
+        "Product Name": "PAT BEAUTY ADVANCE CREAM 50GM",
         "Pack": "50GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "DANTKANTI 100GM",
+        "Product Name": "PAT DANTKANTI 100GM",
         "Pack": "100GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "DANTKANTI 18GM",
+        "Product Name": "PAT DANTKANTI 18GM",
         "Pack": "18GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "DANTKANTI 40GM",
+        "Product Name": "PAT DANTKANTI 40GM",
         "Pack": "40GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "DANTKANTI ADVANCE 100GM",
+        "Product Name": "PAT DANTKANTI ADVANCE 100GM",
         "Pack": "100GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "DANTKANTI MEDICATED O GEL",
+        "Product Name": "PAT DANTKANTI MEDICATED O GEL",
         "Pack": "PC",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "DANTKANTI NAT 200GM",
+        "Product Name": "PAT DANTKANTI NAT 200GM",
         "Pack": "200GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "HAIR COND.COLOUR PROTECTION",
+        "Product Name": "PAT HAIR COND.COLOUR PROTECTION",
         "Pack": "PC",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "HAIR CONDITIONER ALMOND 100GM",
+        "Product Name": "PAT HAIR CONDITIONER ALMOND 100GM",
         "Pack": "100GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "HAIR CONDITIONER DAMAGE CONTROL",
+        "Product Name": "PAT HAIR CONDITIONER DAMAGE CONTROL",
         "Pack": "100GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "HAIR CONDITIONER PROTIEN",
+        "Product Name": "PAT HAIR CONDITIONER PROTIEN",
         "Pack": "100GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "HALDI CHANDAN 75GM",
+        "Product Name": "PAT HALDI CHANDAN 75GM",
         "Pack": "75GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "HALDI CHANDAN BODY CLEANSER",
+        "Product Name": "PAT HALDI CHANDAN BODY CLEANSER",
         "Pack": "150ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "HERBAL FACIAL FOAM",
+        "Product Name": "PAT HERBAL FACIAL FOAM",
         "Pack": "60GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "KESHKANTI ALOEVERA H.C.",
+        "Product Name": "PAT KESHKANTI ALOEVERA H.C.",
         "Pack": "180ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "KESHKANTI ALOEVERA+NEEM H.C.",
+        "Product Name": "PAT KESHKANTI ALOEVERA+NEEM H.C.",
         "Pack": "5.5ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "KESHKANTI H.C.NATURAL",
+        "Product Name": "PAT KESHKANTI H.C.NATURAL",
         "Pack": "180ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "KESHKANTI NATURAL H.C",
+        "Product Name": "PAT KESHKANTI NATURAL H.C",
         "Pack": "5.5ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "KESHKANTI SHIKAKAI H.C.",
+        "Product Name": "PAT KESHKANTI REETHA H.C.",
         "Pack": "180ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "KESHKANTI SILK SHINE H.C.",
+        "Product Name": "PAT KESHKANTI SHIKAKAI H.C.",
         "Pack": "180ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "KESHKANTI TEL",
+        "Product Name": "PAT KESHKANTI SILK SHINE H.C.",
+        "Pack": "180ML",
+        "Company Name": "PATANJALI COMPANY"
+    },
+    {
+        "Product Name": "PAT KESHKANTI TEL",
         "Pack": "120ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "MULTANI MITTI F.P(PATANJALI)",
+        "Product Name": "PAT MULTANI MITTI F.P(PATANJALI)",
         "Pack": "100GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "NEEMKANTI BODY CLEANSER",
+        "Product Name": "PAT NEEMKANTI BODY CLEANSER",
         "Pack": "150GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "NEEMKANTI BODY CLEANSER 75GM",
+        "Product Name": "PAT NEEMKANTI BODY CLEANSER 75GM",
         "Pack": "75GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "ORANGE ALOEVERA F/W",
+        "Product Name": "PAT ORANGE ALOEVERA F/W",
         "Pack": "60ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "ORANGE HONEY F/W",
+        "Product Name": "PAT ORANGE HONEY F/W",
         "Pack": "60ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "ROSE FACE WASH",
+        "Product Name": "PAT ROSE FACE WASH",
         "Pack": "60ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "ROSE KANTI B.C. 150GM",
+        "Product Name": "PAT ROSE KANTI B.C. 150GM",
         "Pack": "150GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "ROSE KANTI B.C.75GM",
+        "Product Name": "PAT ROSE KANTI B.C.75GM",
         "Pack": "75GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "SAUNDRYA A.GEL KESAR CHANDAN",
+        "Product Name": "PAT SAUNDRYA A.GEL KESAR CHANDAN",
         "Pack": "60ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "SAUNDRYA ALOEVERA GEL",
+        "Product Name": "PAT SAUNDRYA ALOEVERA GEL",
         "Pack": "60GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "SAUNDRYA FACE WASH (5+1 GEL FREE)",
+        "Product Name": "PAT SAUNDRYA FACE WASH (5+1 GEL FREE)",
         "Pack": "60ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "SAUNDRYA NEEM TULSI F/W",
+        "Product Name": "PAT SAUNDRYA NEEM TULSI F/W",
         "Pack": "60ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "SAUNDRYA.A.GEL KEASAR CHANDAN 150ML",
+        "Product Name": "PAT SAUNDRYA.A.GEL KEASAR CHANDAN 150ML",
         "Pack": "150ML",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "SUN SCREEN SPF 30 (PATANJALI)",
+        "Product Name": "PAT SUN SCREEN SPF 30 (PATANJALI)",
         "Pack": "50GM",
         "Company Name": "PATANJALI COMPANY"
     },
     {
-        "Product Name": "UBTAN F/W (PATANJALI)",
+        "Product Name": "PAT UBTAN F/W (PATANJALI)",
         "Pack": "60GM",
         "Company Name": "PATANJALI COMPANY"
     },
@@ -6325,31 +6525,6 @@ const otcData = [
         "Company Name": "SHETH BROS."
     },
     {
-        "Product Name": "AMRUTANJAN BACK PAIN ROLL ON 50ML",
-        "Pack": "50ML",
-        "Company Name": "SHRIRAMA STORES YELLAPUR"
-    },
-    {
-        "Product Name": "AMRUTANJAN BALM (YELLOW)",
-        "Pack": "8ML",
-        "Company Name": "SHRIRAMA STORES YELLAPUR"
-    },
-    {
-        "Product Name": "AMRUTANJAN BALM [RED]",
-        "Pack": "8ML",
-        "Company Name": "SHRIRAMA STORES YELLAPUR"
-    },
-    {
-        "Product Name": "AMRUTANJAN ROLL ON [10ML]",
-        "Pack": "10ML",
-        "Company Name": "SHRIRAMA STORES YELLAPUR"
-    },
-    {
-        "Product Name": "AMRUTANJAN ROLL ON [5ML]",
-        "Pack": "5ML",
-        "Company Name": "SHRIRAMA STORES YELLAPUR"
-    },
-    {
         "Product Name": "ASWINI OIL 45ML",
         "Pack": "45ML",
         "Company Name": "SHRIRAMA STORES YELLAPUR"
@@ -6587,6 +6762,11 @@ const otcData = [
     {
         "Product Name": "OSTOCALCIUM TOTAL TAB",
         "Pack": "30TAB",
+        "Company Name": "SHRIRAMA STORES YELLAPUR"
+    },
+    {
+        "Product Name": "OTRIVIN  BABY SALINE 20ML",
+        "Pack": "20ML",
         "Company Name": "SHRIRAMA STORES YELLAPUR"
     },
     {
@@ -7275,16 +7455,6 @@ const otcData = [
         "Company Name": "WIPRO CONSUMER CARE"
     },
     {
-        "Product Name": "NITYAM TAB",
-        "Pack": "10TAB",
-        "Company Name": "ZANDU"
-    },
-    {
-        "Product Name": "NITYAM TAB [30TAB]",
-        "Pack": "30TAB",
-        "Company Name": "ZANDU"
-    },
-    {
         "Product Name": "SATAVAREX GRANUELS",
         "Pack": "250GM",
         "Company Name": "ZANDU"
@@ -7310,28 +7480,98 @@ const otcData = [
         "Company Name": "ZANDU"
     },
     {
-        "Product Name": "ZANDU PANCHARISHTA [200ML]",
-        "Pack": "200ML",
-        "Company Name": "ZANDU"
-    },
-    {
-        "Product Name": "ZANDU PANCHARISHTA [450ML]",
-        "Pack": "450ML",
-        "Company Name": "ZANDU"
-    },
-    {
-        "Product Name": "ZANDU PANCHARISHTA [650ML]",
-        "Pack": "650ML",
-        "Company Name": "ZANDU"
-    },
-    {
         "Product Name": "ZANDU ROLL ON 9ML",
         "Pack": "9ML",
         "Company Name": "ZANDU"
     },
     {
+        "Product Name": "ZANDU ALOEVERA JUICE 1LTR",
+        "Pack": "1LITER",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU COUGH SYP 100ML",
+        "Pack": "100ML",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU COUGH SYP 8ML",
+        "Pack": "8ML",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU KARELA JAMUN JUICE 1LTR",
+        "Pack": "1LITER",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU NITYAM TAB",
+        "Pack": "10TAB",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU NITYAM TAB [30TAB]",
+        "Pack": "30TAB",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU PANCHARISHTA [200ML]",
+        "Pack": "200ML",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU PANCHARISHTA [450ML]",
+        "Pack": "450ML",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU PANCHARISHTA [650ML]",
+        "Pack": "650ML",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU PANCHARISHTA SF 450ML [MRP 170]",
+        "Pack": "450ML",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU PANCHARISHTA SF 650ML [MRP 233]",
+        "Pack": "650ML",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU ROGHAN BADAM SHIREEN 25ML",
+        "Pack": "25ML",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU ROGHAN BADAM SHIREEN 50ML",
+        "Pack": "50ML",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU SHUDH MADHU 100GM",
+        "Pack": "100GM",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU SHUDH MADHU 20GM",
+        "Pack": "20GM",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU SHUDH MADHU 250GM",
+        "Pack": "250GM",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
+        "Product Name": "ZANDU TRIPHALA CHURN 180GM",
+        "Pack": "180GM",
+        "Company Name": "ZANDU AYURVEDIC"
+    },
+    {
         "Product Name": "Grand Total",
         "Pack": "-",
-        "Company Name": "ZANDU"
+        "Company Name": "ZANDU AYURVEDIC"
     }
 ];
